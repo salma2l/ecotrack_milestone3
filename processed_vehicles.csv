@@ -1,0 +1,1742 @@
+make,model,year,fuel_type,engine_size,fuel_efficiency,co2_emissions_gkm,vehicle_class,transmission,cylinders,data_source
+Acura,Ilx,2020,gasoline,2.0,8.5,196,compact,AS5,4,canadian_gov
+Acura,Ilx Hybrid,2020,gasoline,1.5,5.9,136,compact,AV7,4,canadian_gov
+Acura,Mdx 4Wd,2020,gasoline,3.5,11.1,255,suv_small,AS6,6,canadian_gov
+Acura,Rdx Awd,2020,gasoline,3.5,10.6,244,suv_small,AS6,6,canadian_gov
+Acura,Rlx,2020,gasoline,3.5,10.0,230,mid-size,AS6,6,canadian_gov
+Acura,Tl,2020,gasoline,3.5,10.1,232,mid-size,AS6,6,canadian_gov
+Acura,Tl Awd,2020,gasoline,3.7,11.1,255,mid-size,AS6,6,canadian_gov
+Acura,Tsx,2020,gasoline,2.4,9.2,212,compact,AS5,4,canadian_gov
+Alfa Romeo,4C,2020,gasoline,1.8,8.4,193,two-seater,AM6,4,canadian_gov
+Aston Martin,Db9,2020,gasoline,5.9,15.6,359,minicompact,A6,12,canadian_gov
+Aston Martin,Rapide,2020,gasoline,5.9,15.6,359,subcompact,A6,12,canadian_gov
+Aston Martin,V8 Vantage,2020,gasoline,4.7,14.7,338,two-seater,AM7,8,canadian_gov
+Aston Martin,V8 Vantage S,2020,gasoline,4.7,14.7,338,two-seater,AM7,8,canadian_gov
+Aston Martin,Vanquish,2020,gasoline,5.9,15.6,359,minicompact,A6,12,canadian_gov
+Audi,A4,2020,gasoline,2.0,8.8,202,compact,AV8,4,canadian_gov
+Audi,A4 Quattro,2020,gasoline,2.0,10.0,230,compact,AS8,4,canadian_gov
+Audi,A5 Cabriolet Quattro,2020,gasoline,2.0,10.0,230,subcompact,AS8,4,canadian_gov
+Audi,A5 Quattro,2020,gasoline,2.0,10.0,230,subcompact,AS8,4,canadian_gov
+Audi,A6 Quattro,2020,gasoline,2.0,10.2,235,mid-size,AS8,4,canadian_gov
+Audi,A6 Quattro Tdi (Modified),2020,diesel,3.0,8.1,217,mid-size,AS8,6,canadian_gov
+Audi,A7 Quattro,2020,gasoline,3.0,11.2,262,mid-size,AS8,6,canadian_gov
+Audi,A7 Quattro Tdi (Modified),2020,diesel,3.0,8.1,217,mid-size,AS8,6,canadian_gov
+Audi,A8,2020,gasoline,3.0,11.2,258,mid-size,AS8,6,canadian_gov
+Audi,A8 Tdi (Modified),2020,diesel,3.0,8.4,224,mid-size,AS8,6,canadian_gov
+Audi,A8L,2020,gasoline,3.0,11.2,258,full-size,AS8,6,canadian_gov
+Audi,A8L Tdi (Modified),2020,diesel,3.0,8.4,224,full-size,AS8,6,canadian_gov
+Audi,Allroad Quattro,2020,gasoline,2.0,10.5,242,station wagon_small,AS8,4,canadian_gov
+Audi,Q5,2020,gasoline,2.0,10.4,239,suv_small,AS8,4,canadian_gov
+Audi,Q5 Tdi (Modified),2020,diesel,3.0,9.0,244,suv_small,AS8,6,canadian_gov
+Audi,Q5 Hybrid,2020,gasoline,2.0,9.2,212,suv_small,AS8,4,canadian_gov
+Audi,Q7,2020,gasoline,3.0,13.2,304,suv_standard,AS8,6,canadian_gov
+Audi,Q7 Tdi (Modified),2020,diesel,3.0,10.7,290,suv_standard,AS8,6,canadian_gov
+Audi,R8,2020,gasoline,4.2,14.6,336,two-seater,A7,8,canadian_gov
+Audi,R8 Spyder,2020,gasoline,4.2,14.6,336,two-seater,A7,8,canadian_gov
+Audi,Rs 5,2020,gasoline,4.2,13.3,306,subcompact,A7,8,canadian_gov
+Audi,Rs 5 Cabriolet,2020,gasoline,4.2,13.4,308,subcompact,A7,8,canadian_gov
+Audi,Rs 7,2020,gasoline,4.0,12.5,293,mid-size,AS8,8,canadian_gov
+Audi,S4,2020,gasoline,3.0,11.4,262,compact,A7,6,canadian_gov
+Audi,S5,2020,gasoline,3.0,11.4,262,subcompact,A7,6,canadian_gov
+Audi,S5 Cabriolet,2020,gasoline,3.0,11.6,267,subcompact,A7,6,canadian_gov
+Audi,S6,2020,gasoline,4.0,12.2,281,mid-size,A7,8,canadian_gov
+Audi,S7,2020,gasoline,4.0,12.2,281,mid-size,A7,8,canadian_gov
+Audi,S8,2020,gasoline,4.0,12.8,300,mid-size,AS8,8,canadian_gov
+Audi,Sq5,2020,gasoline,3.0,12.7,292,suv_small,AS8,6,canadian_gov
+Audi,Tt Coupe Quattro,2020,gasoline,2.0,9.1,209,subcompact,A6,4,canadian_gov
+Audi,Tt Roadster Quattro,2020,gasoline,2.0,9.1,209,two-seater,A6,4,canadian_gov
+Audi,Tts Coupe Quattro,2020,gasoline,2.0,10.3,237,subcompact,A6,4,canadian_gov
+Audi,Tts Roadster Quattro,2020,gasoline,2.0,10.3,237,two-seater,A6,4,canadian_gov
+Bentley,Continental Gt,2020,gasoline,4.0,13.4,314,subcompact,AS8,8,canadian_gov
+Bentley,Continental Gtc,2020,gasoline,4.0,14.2,332,subcompact,AS8,8,canadian_gov
+Bentley,Continental Gt Speed Convertible,2020,gasoline,6.0,16.5,380,subcompact,AS8,12,canadian_gov
+Bentley,Flying Spur,2020,gasoline,6.0,16.5,388,mid-size,AS8,12,canadian_gov
+Bentley,Mulsanne,2020,gasoline,6.8,19.0,437,mid-size,AS8,8,canadian_gov
+Bmw,320I,2020,gasoline,2.0,8.4,193,compact,A8,4,canadian_gov
+Bmw,320I Xdrive,2020,gasoline,2.0,8.8,202,compact,A8,4,canadian_gov
+Bmw,328D Xdrive,2020,diesel,2.0,6.7,181,compact,A8,4,canadian_gov
+Bmw,328D Xdrive Touring,2020,diesel,2.0,6.7,181,station wagon_small,A8,4,canadian_gov
+Bmw,328I,2020,gasoline,2.0,8.4,193,compact,A8,4,canadian_gov
+Bmw,328I Xdrive,2020,gasoline,2.0,9.1,209,compact,A8,4,canadian_gov
+Bmw,328I Xdrive Gran Turismo,2020,gasoline,2.0,9.1,209,full-size,A8,4,canadian_gov
+Bmw,328I Xdrive Touring,2020,gasoline,2.0,9.1,209,station wagon_small,A8,4,canadian_gov
+Bmw,335I,2020,gasoline,3.0,9.6,221,compact,A8,6,canadian_gov
+Bmw,335I Xdrive,2020,gasoline,3.0,9.9,228,compact,A8,6,canadian_gov
+Bmw,335I Xdrive Gran Turismo,2020,gasoline,3.0,10.1,232,full-size,A8,6,canadian_gov
+Bmw,428I Coupe,2020,gasoline,2.0,8.4,193,compact,A8,4,canadian_gov
+Bmw,428I Xdrive Coupe,2020,gasoline,2.0,9.1,209,compact,A8,4,canadian_gov
+Bmw,435I Coupe,2020,gasoline,3.0,9.6,221,compact,A8,6,canadian_gov
+Bmw,435I Xdrive Coupe,2020,gasoline,3.0,9.9,228,compact,A8,6,canadian_gov
+Bmw,528I,2020,gasoline,2.0,8.8,202,mid-size,A8,4,canadian_gov
+Bmw,528I Xdrive,2020,gasoline,2.0,9.1,209,mid-size,A8,4,canadian_gov
+Bmw,535D Xdrive,2020,diesel,3.0,7.9,213,mid-size,A8,6,canadian_gov
+Bmw,535I Xdrive,2020,gasoline,3.0,10.1,232,mid-size,A8,6,canadian_gov
+Bmw,535I Xdrive Gran Turismo,2020,gasoline,3.0,10.7,246,full-size,A8,6,canadian_gov
+Bmw,550I Xdrive,2020,gasoline,4.4,12.2,281,mid-size,A8,8,canadian_gov
+Bmw,550I Xdrive Gran Turismo,2020,gasoline,4.4,12.7,292,full-size,A8,8,canadian_gov
+Bmw,640I Xdrive Gran Coupe,2020,gasoline,3.0,10.1,232,compact,A8,6,canadian_gov
+Bmw,650I Xdrive Cabriolet,2020,gasoline,4.4,12.7,292,subcompact,A8,8,canadian_gov
+Bmw,650I Xdrive Coupe,2020,gasoline,4.4,12.2,281,compact,A8,8,canadian_gov
+Bmw,650I Xdrive Gran Coupe,2020,gasoline,4.4,12.7,292,compact,A8,8,canadian_gov
+Bmw,740Li Xdrive,2020,gasoline,3.0,10.7,246,full-size,A8,6,canadian_gov
+Bmw,750I Xdrive,2020,gasoline,4.4,12.7,292,full-size,A8,8,canadian_gov
+Bmw,750Li Xdrive,2020,gasoline,4.4,12.7,292,full-size,A8,8,canadian_gov
+Bmw,760Li,2020,gasoline,6.0,15.5,356,full-size,A8,12,canadian_gov
+Bmw,Activehybrid 3,2020,gasoline,3.0,8.3,191,compact,A8,6,canadian_gov
+Bmw,Activehybrid 5,2020,gasoline,3.0,9.3,214,mid-size,A8,6,canadian_gov
+Bmw,Activehybrid 7L,2020,gasoline,3.0,9.2,212,full-size,A8,6,canadian_gov
+Bmw,Alpina B7 Xdrive Lwb,2020,gasoline,4.4,12.7,292,full-size,A8,8,canadian_gov
+Bmw,Alpina B7 Xdrive Swb,2020,gasoline,4.4,12.7,292,full-size,A8,8,canadian_gov
+Bmw,M5,2020,gasoline,4.4,14.7,338,mid-size,AM7,8,canadian_gov
+Bmw,M6,2020,gasoline,4.4,14.7,338,compact,AM7,8,canadian_gov
+Bmw,M6 Cabriolet,2020,gasoline,4.4,14.7,338,subcompact,AM7,8,canadian_gov
+Bmw,M6 Gran Coupe,2020,gasoline,4.4,14.7,338,compact,AM7,8,canadian_gov
+Bmw,X1 Xdrive28I,2020,gasoline,2.0,9.1,209,suv_small,A8,4,canadian_gov
+Bmw,X1 Xdrive35I,2020,gasoline,3.0,11.3,260,suv_small,A6,6,canadian_gov
+Bmw,X3 Xdrive28I,2020,gasoline,2.0,10.0,230,suv_small,A8,4,canadian_gov
+Bmw,X3 Xdrive35I,2020,gasoline,3.0,11.0,253,suv_small,A8,6,canadian_gov
+Bmw,X5 Xdrive35I,2020,gasoline,3.0,11.1,255,suv_standard,A8,6,canadian_gov
+Bmw,X5 Xdrive50I,2020,gasoline,4.4,13.9,320,suv_standard,A8,8,canadian_gov
+Bmw,X6 M,2020,gasoline,4.4,16.1,370,suv_standard,A6,8,canadian_gov
+Bmw,X6 Xdrive35I,2020,gasoline,3.0,11.9,274,suv_standard,A8,6,canadian_gov
+Bmw,X6 Xdrive50I,2020,gasoline,4.4,14.1,324,suv_standard,A8,8,canadian_gov
+Bmw,Z4 Sdrive28I,2020,gasoline,2.0,9.1,209,two-seater,A8,4,canadian_gov
+Bmw,Z4 Sdrive35I,2020,gasoline,3.0,12.1,278,two-seater,AM7,6,canadian_gov
+Bmw,Z4 Sdrive35Is,2020,gasoline,3.0,12.1,278,two-seater,AM7,6,canadian_gov
+Buick,Enclave,2020,gasoline,3.6,12.3,283,suv_standard,A6,6,canadian_gov
+Buick,Enclave Awd,2020,gasoline,3.6,12.6,290,suv_standard,A6,6,canadian_gov
+Buick,Encore,2020,gasoline,1.4,8.5,196,suv_small,AS6,4,canadian_gov
+Buick,Encore Awd,2020,gasoline,1.4,9.2,212,suv_small,AS6,4,canadian_gov
+Buick,Lacrosse,2020,gasoline,3.6,11.5,264,mid-size,AS6,6,canadian_gov
+Buick,Lacrosse,2020,ethanol,3.6,15.6,250,mid-size,AS6,6,canadian_gov
+Buick,Lacrosse Awd,2020,gasoline,3.6,11.5,264,mid-size,AS6,6,canadian_gov
+Buick,Lacrosse Awd,2020,ethanol,3.6,16.5,264,mid-size,AS6,6,canadian_gov
+Buick,Lacrosse Eassist,2020,gasoline,2.4,8.2,189,mid-size,AS6,4,canadian_gov
+Buick,Regal,2020,gasoline,2.0,9.9,228,mid-size,AS6,4,canadian_gov
+Buick,Regal Awd,2020,gasoline,2.0,10.7,246,mid-size,AS6,4,canadian_gov
+Buick,Regal Eassist,2020,gasoline,2.4,8.2,189,mid-size,AS6,4,canadian_gov
+Buick,Verano,2020,gasoline,2.0,9.9,228,compact,AS6,4,canadian_gov
+Cadillac,Ats,2020,gasoline,2.0,9.6,221,compact,AS6,4,canadian_gov
+Cadillac,Ats Awd,2020,gasoline,2.0,10.1,232,compact,AS6,4,canadian_gov
+Cadillac,Cts Coupe,2020,gasoline,3.6,11.2,258,mid-size,AS6,6,canadian_gov
+Cadillac,Cts Coupe Awd,2020,gasoline,3.6,11.4,262,mid-size,AS6,6,canadian_gov
+Cadillac,Cts Sedan,2020,gasoline,2.0,10.1,232,mid-size,AS6,4,canadian_gov
+Cadillac,Cts Sedan Awd,2020,gasoline,2.0,10.8,248,mid-size,AS6,4,canadian_gov
+Cadillac,Cts Sedan Vsport,2020,gasoline,3.6,12.8,294,mid-size,AS8,6,canadian_gov
+Cadillac,Cts Sport Wagon,2020,gasoline,3.0,11.0,253,station wagon_small,AS6,6,canadian_gov
+Cadillac,Cts Sport Wagon Awd,2020,gasoline,3.0,11.1,255,station wagon_small,AS6,6,canadian_gov
+Cadillac,Cts-V Coupe,2020,gasoline,6.2,16.6,382,mid-size,AS6,8,canadian_gov
+Cadillac,Cts-V Sedan,2020,gasoline,6.2,16.6,382,mid-size,AS6,8,canadian_gov
+Cadillac,Cts-V Sport Wagon,2020,gasoline,6.2,16.6,382,station wagon_small,AS6,8,canadian_gov
+Cadillac,Escalade Awd,2020,gasoline,6.2,14.7,338,suv_standard,A6,8,canadian_gov
+Cadillac,Escalade Awd,2020,ethanol,6.2,20.1,322,suv_standard,A6,8,canadian_gov
+Cadillac,Escalade Esv Awd,2020,gasoline,6.2,16.4,377,suv_standard,A6,8,canadian_gov
+Cadillac,Escalade Esv Awd,2020,ethanol,6.2,22.1,354,suv_standard,A6,8,canadian_gov
+Cadillac,Srx,2020,gasoline,3.6,12.3,283,suv_standard,AS6,6,canadian_gov
+Cadillac,Srx Awd,2020,gasoline,3.6,12.8,294,suv_standard,AS6,6,canadian_gov
+Cadillac,Xts,2020,gasoline,3.6,11.4,262,full-size,AS6,6,canadian_gov
+Cadillac,Xts Awd,2020,gasoline,3.6,11.8,271,full-size,AS6,6,canadian_gov
+Cadillac,Xts Vsport Awd,2020,gasoline,3.6,12.6,290,full-size,AS6,6,canadian_gov
+Chevrolet,Camaro,2020,gasoline,3.6,11.2,258,compact,AS6,6,canadian_gov
+Chevrolet,Camaro 2Ls,2020,gasoline,3.6,10.5,242,compact,AS6,6,canadian_gov
+Chevrolet,Camaro Ss,2020,gasoline,6.2,12.8,294,compact,AS6,8,canadian_gov
+Chevrolet,Camaro Zl1,2020,gasoline,6.2,16.6,382,compact,AS6,8,canadian_gov
+Chevrolet,Corvette,2020,gasoline,6.2,12.0,276,two-seater,AS6,8,canadian_gov
+Chevrolet,Cruze,2020,gasoline,1.4,7.8,179,mid-size,AS6,4,canadian_gov
+Chevrolet,Cruze Diesel,2020,diesel,2.0,7.1,192,mid-size,AS6,4,canadian_gov
+Chevrolet,Cruze Eco,2020,gasoline,1.4,7.7,177,mid-size,A6,4,canadian_gov
+Chevrolet,Equinox,2020,gasoline,2.4,9.1,209,suv_small,A6,4,canadian_gov
+Chevrolet,Equinox,2020,ethanol,3.6,16.2,259,suv_small,A6,6,canadian_gov
+Chevrolet,Equinox Awd,2020,gasoline,2.4,10.0,230,suv_small,A6,4,canadian_gov
+Chevrolet,Equinox Awd,2020,ethanol,3.6,17.0,272,suv_small,A6,6,canadian_gov
+Chevrolet,Express 1500 Cargo,2020,gasoline,4.3,15.1,347,van_cargo,A4,6,canadian_gov
+Chevrolet,Express 1500 Cargo,2020,ethanol,5.3,20.9,334,van_cargo,A4,8,canadian_gov
+Chevrolet,Express 1500 Cargo Awd,2020,gasoline,5.3,16.5,380,van_cargo,A4,8,canadian_gov
+Chevrolet,Express 1500 Cargo Awd,2020,ethanol,5.3,21.5,344,van_cargo,A4,8,canadian_gov
+Chevrolet,Express 1500 Cargo Conv,2020,gasoline,5.3,16.5,380,van_cargo,A4,8,canadian_gov
+Chevrolet,Express 1500 Cargo Conv,2020,ethanol,5.3,21.5,344,van_cargo,A4,8,canadian_gov
+Chevrolet,Express 1500 Cargo Conv Awd,2020,gasoline,5.3,16.5,380,van_cargo,A4,8,canadian_gov
+Chevrolet,Express 1500 Cargo Conv Awd,2020,ethanol,5.3,22.6,362,van_cargo,A4,8,canadian_gov
+Chevrolet,Express 1500 Passenger,2020,gasoline,5.3,16.5,380,van_passenger,A4,8,canadian_gov
+Chevrolet,Express 1500 Passenger,2020,ethanol,5.3,21.5,344,van_passenger,A4,8,canadian_gov
+Chevrolet,Express 1500 Passenger Awd,2020,gasoline,5.3,16.5,380,van_passenger,A4,8,canadian_gov
+Chevrolet,Express 1500 Passenger Awd,2020,ethanol,5.3,22.6,362,van_passenger,A4,8,canadian_gov
+Chevrolet,Express 2500 Passenger,2020,gasoline,4.8,18.0,414,van_passenger,A6,8,canadian_gov
+Chevrolet,Express 2500 Passenger,2020,ethanol,6.0,25.7,411,van_passenger,A6,8,canadian_gov
+Chevrolet,Express 3500 Passenger,2020,gasoline,4.8,18.2,419,van_passenger,A6,8,canadian_gov
+Chevrolet,Express 3500 Passenger,2020,ethanol,6.0,25.8,413,van_passenger,A6,8,canadian_gov
+Chevrolet,Impala,2020,gasoline,2.5,9.6,221,full-size,AS6,4,canadian_gov
+Chevrolet,Impala,2020,ethanol,3.6,14.3,229,full-size,AS6,6,canadian_gov
+Chevrolet,Impala Eco,2020,gasoline,2.4,8.7,200,full-size,AS6,4,canadian_gov
+Chevrolet,Malibu,2020,gasoline,2.0,9.9,228,mid-size,AS6,4,canadian_gov
+Chevrolet,Orlando,2020,gasoline,2.4,10.6,244,suv_small,AS6,4,canadian_gov
+Chevrolet,Silverado,2020,gasoline,4.3,11.8,271,pickup truck_standard,A6,6,canadian_gov
+Chevrolet,Silverado,2020,ethanol,4.3,16.8,269,pickup truck_standard,A6,6,canadian_gov
+Chevrolet,Silverado 4Wd,2020,gasoline,4.3,12.6,290,pickup truck_standard,A6,6,canadian_gov
+Chevrolet,Silverado 4Wd,2020,ethanol,4.3,17.8,285,pickup truck_standard,A6,6,canadian_gov
+Chevrolet,Sonic,2020,gasoline,1.4,8.0,184,compact,AS6,4,canadian_gov
+Chevrolet,Sonic Rs,2020,gasoline,1.4,8.3,191,compact,AS6,4,canadian_gov
+Chevrolet,Sonic 5,2020,gasoline,1.4,8.0,184,mid-size,AS6,4,canadian_gov
+Chevrolet,Sonic 5 Rs,2020,gasoline,1.4,8.3,191,mid-size,AS6,4,canadian_gov
+Chevrolet,Spark,2020,gasoline,1.2,6.9,159,subcompact,AV,4,canadian_gov
+Chevrolet,Suburban,2020,gasoline,5.3,13.8,317,suv_standard,A6,8,canadian_gov
+Chevrolet,Suburban,2020,ethanol,5.3,18.4,294,suv_standard,A6,8,canadian_gov
+Chevrolet,Suburban 4Wd,2020,gasoline,5.3,13.8,317,suv_standard,A6,8,canadian_gov
+Chevrolet,Suburban 4Wd,2020,ethanol,5.3,18.4,294,suv_standard,A6,8,canadian_gov
+Chevrolet,Tahoe,2020,gasoline,5.3,13.8,317,suv_standard,A6,8,canadian_gov
+Chevrolet,Tahoe,2020,ethanol,5.3,18.4,294,suv_standard,A6,8,canadian_gov
+Chevrolet,Tahoe 4Wd,2020,gasoline,5.3,13.8,317,suv_standard,A6,8,canadian_gov
+Chevrolet,Tahoe 4Wd,2020,ethanol,5.3,18.4,294,suv_standard,A6,8,canadian_gov
+Chevrolet,Traverse,2020,gasoline,3.6,12.3,283,suv_standard,A6,6,canadian_gov
+Chevrolet,Traverse Awd,2020,gasoline,3.6,12.6,290,suv_standard,A6,6,canadian_gov
+Chevrolet,Trax,2020,gasoline,1.4,8.4,193,suv_small,AS6,4,canadian_gov
+Chevrolet,Trax Awd,2020,gasoline,1.4,9.0,207,suv_small,AS6,4,canadian_gov
+Chrysler,300,2020,gasoline,3.6,10.3,237,full-size,A8,6,canadian_gov
+Chrysler,200 Convertible,2020,gasoline,2.4,10.1,232,compact,A4,4,canadian_gov
+Chrysler,200 Convertible Ffv,2020,gasoline,3.6,10.5,242,compact,A6,6,canadian_gov
+Chrysler,200 Convertible Ffv,2020,ethanol,3.6,14.4,230,compact,A6,6,canadian_gov
+Chrysler,200 Sedan,2020,gasoline,2.4,9.8,225,mid-size,A4,4,canadian_gov
+Chrysler,200 Sedan Ffv,2020,gasoline,3.6,10.5,242,mid-size,A6,6,canadian_gov
+Chrysler,200 Sedan Ffv,2020,ethanol,3.6,14.4,230,mid-size,A6,6,canadian_gov
+Chrysler,300 (Mds),2020,gasoline,5.7,12.8,294,full-size,A5,8,canadian_gov
+Chrysler,300 Awd,2020,gasoline,3.6,10.9,251,full-size,A8,6,canadian_gov
+Chrysler,300 Awd (Mds),2020,gasoline,5.7,13.4,308,full-size,A5,8,canadian_gov
+Chrysler,300 Awd Ffv,2020,gasoline,3.6,10.9,251,full-size,A8,6,canadian_gov
+Chrysler,300 Awd Ffv,2020,ethanol,3.6,14.8,237,full-size,A8,6,canadian_gov
+Chrysler,300 Ffv,2020,gasoline,3.6,10.3,237,full-size,A8,6,canadian_gov
+Chrysler,300 Ffv,2020,ethanol,3.6,13.9,222,full-size,A8,6,canadian_gov
+Chrysler,300 Srt (Mds),2020,gasoline,6.4,13.8,317,full-size,A5,8,canadian_gov
+Chrysler,Town & Country Ffv,2020,gasoline,3.6,12.0,276,minivan,A6,6,canadian_gov
+Chrysler,Town & Country Ffv,2020,ethanol,3.6,16.8,269,minivan,A6,6,canadian_gov
+Dodge,Avenger,2020,gasoline,2.4,9.8,225,mid-size,A4,4,canadian_gov
+Dodge,Avenger Ffv,2020,gasoline,3.6,10.5,242,mid-size,A6,6,canadian_gov
+Dodge,Avenger Ffv,2020,ethanol,3.6,14.4,230,mid-size,A6,6,canadian_gov
+Dodge,Challenger,2020,gasoline,3.6,11.2,258,mid-size,A5,6,canadian_gov
+Dodge,Challenger (Mds),2020,gasoline,5.7,12.8,294,mid-size,A5,8,canadian_gov
+Dodge,Challenger Srt,2020,gasoline,6.4,13.9,320,mid-size,M6,8,canadian_gov
+Dodge,Challenger Srt (Mds),2020,gasoline,6.4,13.8,317,mid-size,A5,8,canadian_gov
+Dodge,Charger,2020,gasoline,3.6,11.2,258,full-size,A5,6,canadian_gov
+Dodge,Charger (Mds),2020,gasoline,5.7,12.8,294,full-size,A5,8,canadian_gov
+Dodge,Charger Awd,2020,gasoline,3.6,10.9,251,full-size,A8,6,canadian_gov
+Dodge,Charger Awd (Mds),2020,gasoline,5.7,13.4,308,full-size,A5,8,canadian_gov
+Dodge,Charger Awd Ffv,2020,gasoline,3.6,10.9,251,full-size,A8,6,canadian_gov
+Dodge,Charger Awd Ffv,2020,ethanol,3.6,14.8,237,full-size,A8,6,canadian_gov
+Dodge,Charger Ffv,2020,gasoline,3.6,11.2,258,full-size,A5,6,canadian_gov
+Dodge,Charger Ffv,2020,ethanol,3.6,15.7,251,full-size,A5,6,canadian_gov
+Dodge,Charger Srt (Mds),2020,gasoline,6.4,13.8,317,full-size,A5,8,canadian_gov
+Dodge,Dart,2020,gasoline,2.0,8.1,186,mid-size,M6,4,canadian_gov
+Dodge,Dart Ffv,2020,gasoline,2.0,8.6,198,mid-size,A6,4,canadian_gov
+Dodge,Dart Ffv,2020,ethanol,2.0,12.2,195,mid-size,A6,4,canadian_gov
+Dodge,Dart Gt,2020,gasoline,2.4,9.2,212,mid-size,A6,4,canadian_gov
+Dodge,Dart Turbo Aero,2020,gasoline,1.4,7.3,168,mid-size,AM6,4,canadian_gov
+Dodge,Durango Awd (Mds),2020,gasoline,5.7,14.4,331,suv_standard,A8,8,canadian_gov
+Dodge,Durango Awd Ffv,2020,gasoline,3.6,12.1,278,suv_standard,A8,6,canadian_gov
+Dodge,Durango Awd Ffv,2020,ethanol,3.6,15.6,250,suv_standard,A8,6,canadian_gov
+Dodge,Grand Caravan Ffv,2020,gasoline,3.6,11.8,271,minivan,A6,6,canadian_gov
+Dodge,Grand Caravan Ffv,2020,ethanol,3.6,16.5,264,minivan,A6,6,canadian_gov
+Dodge,Journey,2020,gasoline,2.4,11.1,255,suv_small,A4,4,canadian_gov
+Dodge,Journey Awd,2020,gasoline,3.6,12.4,285,suv_small,A6,6,canadian_gov
+Dodge,Journey Ffv,2020,gasoline,3.6,12.0,276,suv_small,A6,6,canadian_gov
+Dodge,Journey Ffv,2020,ethanol,3.6,16.2,259,suv_small,A6,6,canadian_gov
+Fiat,500 Abarth Cabrio,2020,gasoline,1.4,7.8,179,minicompact,M5,4,canadian_gov
+Fiat,500 Abarth Hatchback,2020,gasoline,1.4,7.8,179,minicompact,M5,4,canadian_gov
+Fiat,500 Cabrio,2020,gasoline,1.4,7.9,182,minicompact,A6,4,canadian_gov
+Fiat,500 Cabrio Turbo,2020,gasoline,1.4,7.8,179,minicompact,M5,4,canadian_gov
+Fiat,500 Hatchback,2020,gasoline,1.4,7.9,182,minicompact,A6,4,canadian_gov
+Fiat,500 Hatchback Turbo,2020,gasoline,1.4,7.8,179,minicompact,M5,4,canadian_gov
+Fiat,500L Turbo,2020,gasoline,1.4,8.7,200,station wagon_small,AM6,4,canadian_gov
+Ford,C-Max Hybrid,2020,gasoline,2.0,6.0,138,full-size,AV,4,canadian_gov
+Ford,E150 Van Ffv,2020,gasoline,4.6,16.2,373,van_cargo,A4,8,canadian_gov
+Ford,E150 Van Ffv,2020,ethanol,4.6,21.9,350,van_cargo,A4,8,canadian_gov
+Ford,E150 Wagon Ffv,2020,gasoline,4.6,16.8,386,van_passenger,A4,8,canadian_gov
+Ford,E150 Wagon Ffv,2020,ethanol,4.6,23.0,368,van_passenger,A4,8,canadian_gov
+Ford,E350 Wagon,2020,gasoline,6.8,21.2,488,van_passenger,A5,10,canadian_gov
+Ford,E350 Wagon Ffv,2020,gasoline,5.4,18.3,421,van_passenger,A4,8,canadian_gov
+Ford,E350 Wagon Ffv,2020,ethanol,5.4,23.9,382,van_passenger,A4,8,canadian_gov
+Ford,Edge,2020,gasoline,2.0,9.8,225,suv_small,A6,4,canadian_gov
+Ford,Edge Awd,2020,gasoline,3.5,11.5,264,suv_small,AS6,6,canadian_gov
+Ford,Escape,2020,gasoline,1.6,9.1,209,suv_small,AS6,4,canadian_gov
+Ford,Escape Awd,2020,gasoline,1.6,9.3,214,suv_small,AS6,4,canadian_gov
+Ford,Expedition 4X4 Ffv,2020,gasoline,5.4,16.0,368,suv_standard,A6,8,canadian_gov
+Ford,Expedition 4X4 Ffv,2020,ethanol,5.4,21.6,346,suv_standard,A6,8,canadian_gov
+Ford,Explorer,2020,gasoline,2.0,10.2,235,suv_standard,A6,4,canadian_gov
+Ford,Explorer Awd,2020,gasoline,3.5,13.0,299,suv_standard,AS6,6,canadian_gov
+Ford,Explorer Ffv,2020,gasoline,3.5,11.9,274,suv_standard,AS6,6,canadian_gov
+Ford,Explorer Ffv,2020,ethanol,3.5,15.9,254,suv_standard,AS6,6,canadian_gov
+Ford,Explorer Ffv Awd,2020,gasoline,3.5,12.5,288,suv_standard,AS6,6,canadian_gov
+Ford,Explorer Ffv Awd,2020,ethanol,3.5,16.7,267,suv_standard,AS6,6,canadian_gov
+Ford,F-150,2020,gasoline,3.5,12.7,292,pickup truck_standard,A6,6,canadian_gov
+Ford,F-150 4X4,2020,gasoline,3.5,13.8,317,pickup truck_standard,A6,6,canadian_gov
+Ford,F-150 Ffv,2020,gasoline,3.7,12.3,283,pickup truck_standard,A6,6,canadian_gov
+Ford,F-150 Ffv,2020,ethanol,3.7,16.5,264,pickup truck_standard,A6,6,canadian_gov
+Ford,F-150 Ffv 4X4,2020,gasoline,3.7,13.4,308,pickup truck_standard,A6,6,canadian_gov
+Ford,F-150 Ffv 4X4,2020,ethanol,3.7,18.0,288,pickup truck_standard,A6,6,canadian_gov
+Ford,F-150 Raptor 4X4,2020,gasoline,6.2,18.0,414,pickup truck_standard,AS6,8,canadian_gov
+Ford,Fiesta,2020,gasoline,1.6,7.6,175,subcompact,AS6,4,canadian_gov
+Ford,Fiesta Sfe,2020,gasoline,1.0,6.6,152,subcompact,M5,4,canadian_gov
+Ford,Fiesta St,2020,gasoline,1.6,8.0,184,compact,M6,4,canadian_gov
+Ford,Flex,2020,gasoline,3.5,11.5,264,suv_standard,AS6,6,canadian_gov
+Ford,Flex Awd,2020,gasoline,3.5,12.1,278,suv_standard,AS6,6,canadian_gov
+Ford,Flex Awd (Ecoboost),2020,gasoline,3.5,12.8,294,suv_standard,AS6,6,canadian_gov
+Ford,Focus,2020,gasoline,2.0,8.9,205,compact,M6,4,canadian_gov
+Ford,Focus Ffv,2020,gasoline,2.0,7.7,177,compact,A6,4,canadian_gov
+Ford,Focus Ffv,2020,ethanol,2.0,10.3,165,compact,A6,4,canadian_gov
+Ford,Focus Sfe Ffv,2020,gasoline,2.0,7.2,166,compact,A6,4,canadian_gov
+Ford,Focus Sfe Ffv,2020,ethanol,2.0,10.1,162,compact,A6,4,canadian_gov
+Ford,Fusion,2020,gasoline,1.5,8.5,196,mid-size,AS6,4,canadian_gov
+Ford,Fusion (Start/Stop),2020,gasoline,1.5,8.1,186,mid-size,AS6,4,canadian_gov
+Ford,Fusion Awd,2020,gasoline,2.0,9.4,216,mid-size,AS6,4,canadian_gov
+Ford,Fusion Hybrid,2020,gasoline,2.0,5.5,126,mid-size,AV,4,canadian_gov
+Ford,Mustang,2020,gasoline,3.7,10.2,235,subcompact,A6,6,canadian_gov
+Ford,Mustang Convertible,2020,gasoline,3.7,10.6,244,subcompact,A6,6,canadian_gov
+Ford,Taurus,2020,gasoline,2.0,9.1,209,full-size,AS6,4,canadian_gov
+Ford,Taurus Awd,2020,gasoline,3.5,11.8,271,full-size,AS6,6,canadian_gov
+Ford,Taurus Ffv,2020,gasoline,3.5,10.3,237,full-size,AS6,6,canadian_gov
+Ford,Taurus Ffv,2020,ethanol,3.5,14.3,229,full-size,AS6,6,canadian_gov
+Ford,Taurus Ffv Awd,2020,gasoline,3.5,11.2,258,full-size,AS6,6,canadian_gov
+Ford,Taurus Ffv Awd,2020,ethanol,3.5,15.7,251,full-size,AS6,6,canadian_gov
+Ford,Transit Connect,2020,gasoline,1.6,9.5,218,special purpose vehicle,AS6,4,canadian_gov
+Ford,Transit Connect Taxi,2020,gasoline,1.6,10.1,232,special purpose vehicle,AS6,4,canadian_gov
+Ford,Transit Connect Wagon,2020,gasoline,2.5,10.4,239,special purpose vehicle,AS6,4,canadian_gov
+Gmc,Acadia,2020,gasoline,3.6,12.3,283,suv_standard,A6,6,canadian_gov
+Gmc,Acadia Awd,2020,gasoline,3.6,12.9,297,suv_standard,A6,6,canadian_gov
+Gmc,Savana 1500 Cargo,2020,gasoline,4.3,15.1,347,van_cargo,A4,6,canadian_gov
+Gmc,Savana 1500 Cargo,2020,ethanol,5.3,20.9,334,van_cargo,A4,8,canadian_gov
+Gmc,Savana 1500 Cargo Awd,2020,gasoline,5.3,16.5,380,van_cargo,A4,8,canadian_gov
+Gmc,Savana 1500 Cargo Awd,2020,ethanol,5.3,21.5,344,van_cargo,A4,8,canadian_gov
+Gmc,Savana 1500 Cargo Conv,2020,gasoline,5.3,16.5,380,van_cargo,A4,8,canadian_gov
+Gmc,Savana 1500 Cargo Conv,2020,ethanol,5.3,21.5,344,van_cargo,A4,8,canadian_gov
+Gmc,Savana 1500 Cargo Conv Awd,2020,gasoline,5.3,16.5,380,van_cargo,A4,8,canadian_gov
+Gmc,Savana 1500 Cargo Conv Awd,2020,ethanol,5.3,22.6,362,van_cargo,A4,8,canadian_gov
+Gmc,Savana 1500 Passenger,2020,gasoline,5.3,16.5,380,van_passenger,A4,8,canadian_gov
+Gmc,Savana 1500 Passenger,2020,ethanol,5.3,21.5,344,van_passenger,A4,8,canadian_gov
+Gmc,Savana 1500 Passenger Awd,2020,gasoline,5.3,16.5,380,van_passenger,A4,8,canadian_gov
+Gmc,Savana 1500 Passenger Awd,2020,ethanol,5.3,22.6,362,van_passenger,A4,8,canadian_gov
+Gmc,Savana 2500 Passenger,2020,gasoline,4.8,18.0,414,van_passenger,A6,8,canadian_gov
+Gmc,Savana 2500 Passenger,2020,ethanol,6.0,25.7,411,van_passenger,A6,8,canadian_gov
+Gmc,Savana 3500 Passenger,2020,gasoline,4.8,18.2,419,van_passenger,A6,8,canadian_gov
+Gmc,Savana 3500 Passenger,2020,ethanol,6.0,25.8,413,van_passenger,A6,8,canadian_gov
+Gmc,Sierra,2020,gasoline,4.3,11.8,271,pickup truck_standard,A6,6,canadian_gov
+Gmc,Sierra,2020,ethanol,4.3,16.8,269,pickup truck_standard,A6,6,canadian_gov
+Gmc,Sierra 4Wd,2020,gasoline,4.3,12.6,290,pickup truck_standard,A6,6,canadian_gov
+Gmc,Sierra 4Wd,2020,ethanol,4.3,17.8,285,pickup truck_standard,A6,6,canadian_gov
+Gmc,Terrain,2020,gasoline,2.4,9.1,209,suv_small,A6,4,canadian_gov
+Gmc,Terrain,2020,ethanol,3.6,16.2,259,suv_small,A6,6,canadian_gov
+Gmc,Terrain Awd,2020,gasoline,2.4,10.0,230,suv_small,A6,4,canadian_gov
+Gmc,Terrain Awd,2020,ethanol,3.6,17.0,272,suv_small,A6,6,canadian_gov
+Gmc,Yukon,2020,gasoline,5.3,13.8,317,suv_standard,A6,8,canadian_gov
+Gmc,Yukon,2020,ethanol,5.3,18.4,294,suv_standard,A6,8,canadian_gov
+Gmc,Yukon 4Wd,2020,gasoline,5.3,13.8,317,suv_standard,A6,8,canadian_gov
+Gmc,Yukon 4Wd,2020,ethanol,5.3,18.4,294,suv_standard,A6,8,canadian_gov
+Gmc,Yukon Denali Awd,2020,gasoline,6.2,14.7,338,suv_standard,A6,8,canadian_gov
+Gmc,Yukon Denali Awd,2020,ethanol,6.2,20.1,322,suv_standard,A6,8,canadian_gov
+Gmc,Yukon Denali Xl Awd,2020,gasoline,6.2,16.4,377,suv_standard,A6,8,canadian_gov
+Gmc,Yukon Denali Xl Awd,2020,ethanol,6.2,22.1,354,suv_standard,A6,8,canadian_gov
+Gmc,Yukon Xl,2020,gasoline,5.3,13.8,317,suv_standard,A6,8,canadian_gov
+Gmc,Yukon Xl,2020,ethanol,5.3,18.4,294,suv_standard,A6,8,canadian_gov
+Gmc,Yukon Xl 4Wd,2020,gasoline,5.3,13.8,317,suv_standard,A6,8,canadian_gov
+Gmc,Yukon Xl 4Wd,2020,ethanol,5.3,18.4,294,suv_standard,A6,8,canadian_gov
+Honda,Accord,2020,gasoline,2.4,7.9,182,mid-size,AV,4,canadian_gov
+Honda,Accord Hybrid,2020,gasoline,2.0,4.8,110,mid-size,AV,4,canadian_gov
+Honda,Civic,2020,gasoline,1.8,7.0,161,compact,AV,4,canadian_gov
+Honda,Crosstour Awd,2020,gasoline,3.5,10.7,246,suv_small,A6,6,canadian_gov
+Honda,Cr-V,2020,gasoline,2.4,9.1,209,suv_small,A5,4,canadian_gov
+Honda,Cr-V Awd,2020,gasoline,2.4,9.4,216,suv_small,A5,4,canadian_gov
+Honda,Cr-Z,2020,gasoline,1.5,6.3,145,two-seater,AV7,4,canadian_gov
+Honda,Fit,2020,gasoline,1.5,7.5,172,station wagon_small,A5,4,canadian_gov
+Honda,Odyssey,2020,gasoline,3.5,10.6,244,minivan,A6,6,canadian_gov
+Honda,Pilot,2020,gasoline,3.5,11.5,265,suv_small,A5,6,canadian_gov
+Honda,Pilot Awd,2020,gasoline,3.5,12.0,276,suv_small,A5,6,canadian_gov
+Honda,Ridgeline Awd,2020,gasoline,3.5,13.4,308,pickup truck_standard,A5,6,canadian_gov
+Hyundai,Accent,2020,gasoline,1.6,7.7,177,compact,A6,4,canadian_gov
+Hyundai,Elantra Gt,2020,gasoline,2.0,8.6,198,mid-size,A6,4,canadian_gov
+Hyundai,Equus,2020,gasoline,5.0,13.2,304,full-size,A8,8,canadian_gov
+Hyundai,Genesis,2020,gasoline,3.8,11.1,255,full-size,A8,6,canadian_gov
+Hyundai,Santa Fe,2020,gasoline,3.3,11.2,258,suv_small,A6,6,canadian_gov
+Hyundai,Santa Fe 4Wd,2020,gasoline,3.3,11.6,267,suv_small,A6,6,canadian_gov
+Hyundai,Santa Fe Sport,2020,gasoline,2.4,10.3,237,suv_small,A6,4,canadian_gov
+Hyundai,Santa Fe Sport 4Wd,2020,gasoline,2.0,11.5,264,suv_small,A6,4,canadian_gov
+Hyundai,Sonata,2020,gasoline,2.0,9.6,221,full-size,A6,4,canadian_gov
+Hyundai,Sonata Hybrid,2020,gasoline,2.4,6.2,143,mid-size,AS6,4,canadian_gov
+Hyundai,Sonata Hybrid Limited,2020,gasoline,2.4,6.3,145,mid-size,AS6,4,canadian_gov
+Hyundai,Tucson,2020,gasoline,2.0,9.3,214,suv_small,A6,4,canadian_gov
+Hyundai,Tucson 4Wd,2020,gasoline,2.0,10.5,242,suv_small,A6,4,canadian_gov
+Hyundai,Veloster,2020,gasoline,1.6,7.7,177,compact,AM6,4,canadian_gov
+Hyundai,Veloster Turbo,2020,gasoline,1.6,8.8,202,compact,A6,4,canadian_gov
+Infiniti,Q50,2020,gasoline,3.7,10.2,235,mid-size,AS7,6,canadian_gov
+Infiniti,Q50 Awd,2020,gasoline,3.7,10.8,248,mid-size,AS7,6,canadian_gov
+Infiniti,Q50 Hybrid,2020,gasoline,3.5,7.5,172,compact,AS7,6,canadian_gov
+Infiniti,Q50 Hybrid Awd,2020,gasoline,3.5,8.2,189,compact,AS7,6,canadian_gov
+Infiniti,Q60 Awd Coupe,2020,gasoline,3.7,11.5,265,subcompact,AS7,6,canadian_gov
+Infiniti,Q60 Convertible,2020,gasoline,3.7,11.7,269,subcompact,AS7,6,canadian_gov
+Infiniti,Q60 Coupe,2020,gasoline,3.7,11.1,255,subcompact,AS7,6,canadian_gov
+Infiniti,Q70,2020,gasoline,3.7,11.0,253,mid-size,AS7,6,canadian_gov
+Infiniti,Q70 Awd,2020,gasoline,3.7,11.6,267,mid-size,AS7,6,canadian_gov
+Infiniti,Q70 Hybrid,2020,gasoline,3.5,7.6,175,mid-size,AS7,6,canadian_gov
+Infiniti,Qx50 Awd,2020,gasoline,3.7,11.8,271,station wagon_small,AS7,6,canadian_gov
+Infiniti,Qx60,2020,gasoline,3.5,10.6,244,suv_small,AV,6,canadian_gov
+Infiniti,Qx60 Awd,2020,gasoline,3.5,11.0,253,suv_small,AV,6,canadian_gov
+Infiniti,Qx60 Hybrid Awd,2020,gasoline,2.5,8.5,196,suv_standard,AV,4,canadian_gov
+Infiniti,Qx70 Awd,2020,gasoline,3.7,12.8,294,suv_small,AS7,6,canadian_gov
+Infiniti,Qx80 4Wd,2020,gasoline,5.6,15.0,345,suv_standard,AS7,8,canadian_gov
+Jaguar,F-Type Convertible,2020,gasoline,3.0,10.3,237,two-seater,AS8,6,canadian_gov
+Jaguar,F-Type S Convertible,2020,gasoline,3.0,10.6,244,two-seater,AS8,6,canadian_gov
+Jaguar,F-Type V8 S Convertible,2020,gasoline,5.0,12.8,294,two-seater,AS8,8,canadian_gov
+Jaguar,Xf,2020,gasoline,2.0,10.5,242,mid-size,AS8,4,canadian_gov
+Jaguar,Xf 3.0L Awd,2020,gasoline,3.0,12.2,281,mid-size,AS8,6,canadian_gov
+Jaguar,Xfr,2020,gasoline,5.0,13.3,306,mid-size,AS8,8,canadian_gov
+Jaguar,Xfr,2020,ethanol,5.0,18.1,290,mid-size,AS8,8,canadian_gov
+Jaguar,Xfr-S,2020,gasoline,5.0,13.3,306,mid-size,AS8,8,canadian_gov
+Jaguar,Xj Awd,2020,gasoline,3.0,12.4,285,full-size,AS8,6,canadian_gov
+Jaguar,Xj Supercharged,2020,gasoline,5.0,13.3,306,full-size,AS8,8,canadian_gov
+Jaguar,Xj Supercharged,2020,ethanol,5.0,17.5,280,full-size,AS8,8,canadian_gov
+Jaguar,Xjl Awd Portfolio,2020,gasoline,3.0,12.4,285,full-size,AS8,6,canadian_gov
+Jaguar,Xjl Supercharged,2020,gasoline,5.0,13.3,306,full-size,AS8,8,canadian_gov
+Jaguar,Xjl Supercharged,2020,ethanol,5.0,17.5,280,full-size,AS8,8,canadian_gov
+Jaguar,Xjr,2020,gasoline,5.0,13.3,306,full-size,AS8,8,canadian_gov
+Jaguar,Xjr Lwb,2020,gasoline,5.0,13.3,306,full-size,AS8,8,canadian_gov
+Jaguar,Xk Convertible,2020,gasoline,5.0,13.1,301,minicompact,AS6,8,canadian_gov
+Jaguar,Xk Coupe,2020,gasoline,5.0,12.6,290,minicompact,AS6,8,canadian_gov
+Jaguar,Xkr Convertible,2020,gasoline,5.0,13.7,315,minicompact,AS6,8,canadian_gov
+Jaguar,Xkr Coupe,2020,gasoline,5.0,13.5,310,minicompact,AS6,8,canadian_gov
+Jaguar,Xkr-S Convertible,2020,gasoline,5.0,13.7,315,minicompact,AS6,8,canadian_gov
+Jaguar,Xkr-S Coupe,2020,gasoline,5.0,13.5,310,minicompact,AS6,8,canadian_gov
+Jeep,Cherokee,2020,gasoline,2.4,9.5,218,suv_small,A9,4,canadian_gov
+Jeep,Cherokee 4X4,2020,gasoline,2.4,10.0,230,suv_small,A9,4,canadian_gov
+Jeep,Cherokee 4X4 Active Drive Ii,2020,gasoline,2.4,10.1,232,suv_small,A9,4,canadian_gov
+Jeep,Cherokee Trailhawk 4X4,2020,gasoline,2.4,10.9,251,suv_small,A9,4,canadian_gov
+Jeep,Compass,2020,gasoline,2.0,9.9,228,suv_small,AV,4,canadian_gov
+Jeep,Compass 4X4,2020,gasoline,2.4,10.2,235,suv_small,A6,4,canadian_gov
+Jeep,Compass 4X4 Trail Rated,2020,gasoline,2.4,11.1,255,suv_small,AV,4,canadian_gov
+Jeep,Grand Cherokee 4X4 (Mds),2020,gasoline,5.7,14.8,340,suv_standard,A8,8,canadian_gov
+Jeep,Grand Cherokee 4X4 Diesel,2020,diesel,3.0,9.9,267,suv_standard,A8,6,canadian_gov
+Jeep,Grand Cherokee 4X4 Ffv,2020,gasoline,3.6,12.1,278,suv_standard,A8,6,canadian_gov
+Jeep,Grand Cherokee 4X4 Ffv,2020,ethanol,3.6,15.6,250,suv_standard,A8,6,canadian_gov
+Jeep,Grand Cherokee Srt 4X4 (Mds),2020,gasoline,6.4,15.8,363,suv_standard,A8,8,canadian_gov
+Jeep,Patriot,2020,gasoline,2.0,9.9,228,suv_small,AV,4,canadian_gov
+Jeep,Patriot 4X4,2020,gasoline,2.4,10.2,235,suv_small,A6,4,canadian_gov
+Jeep,Patriot 4X4 Trail Rated,2020,gasoline,2.4,11.1,255,suv_small,AV,4,canadian_gov
+Jeep,Wrangler 4X4 (2-Door),2020,gasoline,3.6,12.8,294,suv_small,A5,6,canadian_gov
+Jeep,Wrangler Unlimited 4X4 (4-Door),2020,gasoline,3.6,13.4,308,suv_small,A5,6,canadian_gov
+Kia,Cadenza,2020,gasoline,3.3,10.9,251,full-size,A6,6,canadian_gov
+Kia,Forte,2020,gasoline,1.8,8.3,191,mid-size,A6,4,canadian_gov
+Kia,Forte 5,2020,gasoline,1.6,9.7,223,full-size,A6,4,canadian_gov
+Kia,Forte Koup,2020,gasoline,1.6,9.4,216,compact,A6,4,canadian_gov
+Kia,Optima,2020,gasoline,2.0,9.9,228,mid-size,A6,4,canadian_gov
+Kia,Optima Hybrid,2020,gasoline,2.4,6.2,143,mid-size,AS6,4,canadian_gov
+Kia,Optima Hybrid Ex,2020,gasoline,2.4,6.4,147,mid-size,AS6,4,canadian_gov
+Kia,Rio,2020,gasoline,1.6,7.6,175,compact,A6,4,canadian_gov
+Kia,Rio Eco,2020,gasoline,1.6,7.6,175,compact,A6,4,canadian_gov
+Kia,Rondo,2020,gasoline,2.0,9.2,212,station wagon_mid-size,A6,4,canadian_gov
+Kia,Sedona,2020,gasoline,3.5,12.0,276,minivan,A6,6,canadian_gov
+Kia,Sorento,2020,gasoline,2.4,10.3,237,suv_small,A6,4,canadian_gov
+Kia,Sorento 4Wd,2020,gasoline,2.4,11.0,253,suv_small,A6,4,canadian_gov
+Kia,Soul,2020,gasoline,1.6,8.9,205,station wagon_small,A6,4,canadian_gov
+Kia,Soul Eco Dynamics,2020,gasoline,2.0,8.8,202,station wagon_small,A6,4,canadian_gov
+Kia,Sportage,2020,gasoline,2.4,10.0,230,suv_small,A6,4,canadian_gov
+Kia,Sportage Awd,2020,gasoline,2.0,11.4,262,suv_small,A6,4,canadian_gov
+Lamborghini,Aventador Coupe,2020,gasoline,6.5,18.3,421,two-seater,A7,12,canadian_gov
+Lamborghini,Gallardo Coupe,2020,gasoline,5.2,15.7,361,two-seater,A6,10,canadian_gov
+Land Rover,Lr2,2020,gasoline,2.0,11.9,274,suv_small,AS6,4,canadian_gov
+Land Rover,Lr4,2020,gasoline,3.0,14.5,334,suv_standard,AS8,6,canadian_gov
+Land Rover,Range Rover Evoque,2020,gasoline,2.0,9.8,225,suv_small,AS9,4,canadian_gov
+Land Rover,Range Rover Evoque Coupe,2020,gasoline,2.0,9.8,225,suv_small,AS9,4,canadian_gov
+Land Rover,Range Rover Lwb V8 5.0 Sc,2020,gasoline,5.0,15.4,354,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover Lwb V8 5.0 Sc Ffv,2020,gasoline,5.0,15.1,347,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover Lwb V8 5.0 Sc Ffv,2020,ethanol,5.0,21.4,342,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover Sport V6 3.0 Sc,2020,gasoline,3.0,12.4,285,suv_standard,AS8,6,canadian_gov
+Land Rover,Range Rover Sport V6 3.0 Sc Ffv,2020,gasoline,3.0,12.4,285,suv_standard,AS8,6,canadian_gov
+Land Rover,Range Rover Sport V6 3.0 Sc Ffv,2020,ethanol,3.0,17.4,278,suv_standard,AS8,6,canadian_gov
+Land Rover,Range Rover Sport V8 5.0 Sc,2020,gasoline,5.0,15.0,345,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover Sport V8 5.0 Sc Ffv,2020,gasoline,5.0,14.7,338,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover Sport V8 5.0 Sc Ffv,2020,ethanol,5.0,20.7,331,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover V6 3.0 Sc,2020,gasoline,3.0,12.3,283,suv_standard,AS8,6,canadian_gov
+Land Rover,Range Rover V6 3.0 Sc Ffv,2020,gasoline,3.0,12.3,283,suv_standard,AS8,6,canadian_gov
+Land Rover,Range Rover V6 3.0 Sc Ffv,2020,ethanol,3.0,17.3,277,suv_standard,AS8,6,canadian_gov
+Land Rover,Range Rover V8 5.0 Sc,2020,gasoline,5.0,15.4,354,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover V8 5.0 Sc Ffv,2020,gasoline,5.0,15.1,347,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover V8 5.0 Sc Ffv,2020,ethanol,5.0,21.4,342,suv_standard,AS8,8,canadian_gov
+Lexus,Ct 200H,2020,gasoline,1.8,5.6,129,compact,AV,4,canadian_gov
+Lexus,Es 300H,2020,gasoline,2.5,6.0,138,mid-size,AV6,4,canadian_gov
+Lexus,Es 350,2020,gasoline,3.5,9.6,221,mid-size,AS6,6,canadian_gov
+Lexus,Gs 350,2020,gasoline,3.5,10.4,239,mid-size,AS8,6,canadian_gov
+Lexus,Gs 350 Awd,2020,gasoline,3.5,11.0,253,mid-size,AS6,6,canadian_gov
+Lexus,Gs 450H,2020,gasoline,3.5,7.6,175,mid-size,AV8,6,canadian_gov
+Lexus,Gx 460,2020,gasoline,4.6,13.9,320,suv_standard,AS6,8,canadian_gov
+Lexus,Is 250,2020,gasoline,2.5,9.7,223,compact,AS6,6,canadian_gov
+Lexus,Is 250 Awd,2020,gasoline,2.5,10.4,239,compact,AS6,6,canadian_gov
+Lexus,Is 250 C,2020,gasoline,2.5,9.7,223,subcompact,AS6,6,canadian_gov
+Lexus,Is 350,2020,gasoline,3.5,10.6,244,compact,AS8,6,canadian_gov
+Lexus,Is 350 Awd,2020,gasoline,3.5,11.0,253,compact,AS6,6,canadian_gov
+Lexus,Is 350 C,2020,gasoline,3.5,10.6,244,subcompact,AS6,6,canadian_gov
+Lexus,Is F,2020,gasoline,5.0,12.6,290,subcompact,AS8,8,canadian_gov
+Lexus,Ls 460,2020,gasoline,4.6,12.3,283,mid-size,AS8,8,canadian_gov
+Lexus,Ls 460 Awd,2020,gasoline,4.6,12.9,297,mid-size,AS8,8,canadian_gov
+Lexus,Ls 460 L Awd,2020,gasoline,4.6,12.9,297,mid-size,AS8,8,canadian_gov
+Lexus,Ls 600H L,2020,gasoline,5.0,11.4,262,mid-size,AV8,8,canadian_gov
+Lexus,Lx 570,2020,gasoline,5.7,16.5,380,suv_standard,AS6,8,canadian_gov
+Lexus,Rx 350 Awd,2020,gasoline,3.5,11.7,269,suv_small,AS6,6,canadian_gov
+Lexus,Rx 450H Awd,2020,gasoline,3.5,8.2,189,suv_small,AV6,6,canadian_gov
+Lincoln,Mks Awd,2020,gasoline,3.5,11.8,271,full-size,AS6,6,canadian_gov
+Lincoln,Mkt Awd,2020,gasoline,3.5,12.8,294,suv_standard,AS6,6,canadian_gov
+Lincoln,Mkt Livery,2020,gasoline,2.0,10.2,235,special purpose vehicle,AS6,4,canadian_gov
+Lincoln,Mkt Livery Awd,2020,gasoline,3.7,12.2,281,special purpose vehicle,A6,6,canadian_gov
+Lincoln,Mkx Awd,2020,gasoline,3.7,12.2,281,suv_small,AS6,6,canadian_gov
+Lincoln,Mkz,2020,gasoline,2.0,9.0,207,mid-size,AS6,4,canadian_gov
+Lincoln,Mkz Awd,2020,gasoline,3.7,11.4,262,mid-size,AS6,6,canadian_gov
+Lincoln,Mkz Hybrid,2020,gasoline,2.0,6.3,145,mid-size,AV,4,canadian_gov
+Lincoln,Navigator 4X4 Ffv,2020,gasoline,5.4,16.0,368,suv_standard,A6,8,canadian_gov
+Lincoln,Navigator 4X4 Ffv,2020,ethanol,5.4,21.6,346,suv_standard,A6,8,canadian_gov
+Maserati,Ghibli,2020,gasoline,3.0,12.7,292,mid-size,AS8,6,canadian_gov
+Maserati,Ghibli Awd,2020,gasoline,3.0,12.7,292,mid-size,AS8,6,canadian_gov
+Maserati,Granturismo,2020,gasoline,4.7,15.1,347,subcompact,AS6,8,canadian_gov
+Maserati,Granturismo Convertible,2020,gasoline,4.7,15.3,352,subcompact,AS6,8,canadian_gov
+Maserati,Quattroporte Gts,2020,gasoline,3.8,14.5,334,full-size,AS8,8,canadian_gov
+Maserati,Quattroporte Sq4,2020,gasoline,3.0,13.1,301,full-size,AS8,6,canadian_gov
+Mazda,Cx-5,2020,gasoline,2.0,8.2,189,suv_small,AS6,4,canadian_gov
+Mazda,Cx-5 4Wd,2020,gasoline,2.0,8.5,196,suv_small,AS6,4,canadian_gov
+Mazda,Cx-9,2020,gasoline,3.7,12.3,283,suv_small,AS6,6,canadian_gov
+Mazda,Cx-9 4Wd,2020,gasoline,3.7,12.6,290,suv_small,AS6,6,canadian_gov
+Mazda,Mazda2,2020,gasoline,1.5,7.7,177,compact,A4,4,canadian_gov
+Mazda,Mazda3 4-Door,2020,gasoline,2.0,6.9,159,compact,AS6,4,canadian_gov
+Mazda,Mazda3 4-Door (I-Eloop),2020,gasoline,2.5,7.3,168,compact,AS6,4,canadian_gov
+Mazda,Mazda3 4-Door (Sil),2020,gasoline,2.0,7.0,161,compact,M6,4,canadian_gov
+Mazda,Mazda3 5-Door,2020,gasoline,2.0,7.1,163,mid-size,AS6,4,canadian_gov
+Mazda,Mazda3 5-Door (I-Eloop),2020,gasoline,2.5,7.3,168,mid-size,AS6,4,canadian_gov
+Mazda,Mazda3 5-Door (Sil),2020,gasoline,2.0,7.2,166,mid-size,M6,4,canadian_gov
+Mazda,Mazda5,2020,gasoline,2.5,9.7,223,minivan,AS5,4,canadian_gov
+Mazda,Mazda6,2020,gasoline,2.5,7.6,175,mid-size,AS6,4,canadian_gov
+Mazda,Mazda6 (I-Eloop),2020,gasoline,2.5,7.3,168,mid-size,AS6,4,canadian_gov
+Mazda,Mx-5,2020,gasoline,2.0,10.2,235,two-seater,AS6,4,canadian_gov
+Mercedes-Benz,B 250,2020,gasoline,2.0,8.0,184,station wagon_small,AS7,4,canadian_gov
+Mercedes-Benz,C 250,2020,gasoline,1.8,9.4,216,compact,AS7,4,canadian_gov
+Mercedes-Benz,C 250 Coupe,2020,gasoline,1.8,9.4,216,subcompact,AS7,4,canadian_gov
+Mercedes-Benz,C 300 4Matic Ffv,2020,gasoline,3.5,10.5,242,compact,AS7,6,canadian_gov
+Mercedes-Benz,C 300 4Matic Ffv,2020,ethanol,3.5,14.0,224,compact,AS7,6,canadian_gov
+Mercedes-Benz,C 350,2020,gasoline,3.5,10.5,242,compact,AS7,6,canadian_gov
+Mercedes-Benz,C 350 4Matic,2020,gasoline,3.5,10.4,239,compact,AS7,6,canadian_gov
+Mercedes-Benz,C 350 4Matic Coupe,2020,gasoline,3.5,10.6,244,subcompact,AS7,6,canadian_gov
+Mercedes-Benz,C 350 Coupe,2020,gasoline,3.5,10.5,242,subcompact,AS7,6,canadian_gov
+Mercedes-Benz,C 63 Amg,2020,gasoline,6.2,15.1,347,compact,AS7,8,canadian_gov
+Mercedes-Benz,C 63 Amg Coupe,2020,gasoline,6.2,15.3,352,subcompact,AS7,8,canadian_gov
+Mercedes-Benz,Cl 550 4Matic,2020,gasoline,4.7,13.2,304,compact,AS7,8,canadian_gov
+Mercedes-Benz,Cl 63 Amg,2020,gasoline,5.5,13.4,308,compact,AS7,8,canadian_gov
+Mercedes-Benz,Cla 250,2020,gasoline,2.0,7.8,179,compact,AS7,4,canadian_gov
+Mercedes-Benz,Cla 45 Amg 4Matic,2020,gasoline,2.0,9.2,212,compact,AS7,4,canadian_gov
+Mercedes-Benz,Cls 550 4Matic,2020,gasoline,4.7,11.5,264,compact,AS7,8,canadian_gov
+Mercedes-Benz,Cls 63 Amg 4Matic,2020,gasoline,5.5,13.1,301,compact,AS7,8,canadian_gov
+Mercedes-Benz,Cls 63 Amg S 4Matic,2020,gasoline,5.5,13.1,301,compact,AS7,8,canadian_gov
+Mercedes-Benz,E 250 Bluetec 4Matic,2020,diesel,2.1,7.2,194,mid-size,AS7,4,canadian_gov
+Mercedes-Benz,E 300 4Matic,2020,gasoline,3.5,10.2,235,mid-size,AS7,6,canadian_gov
+Mercedes-Benz,E 350 4Matic,2020,gasoline,3.5,10.0,230,mid-size,AS7,6,canadian_gov
+Mercedes-Benz,E 350 4Matic Coupe,2020,gasoline,3.5,10.4,239,subcompact,AS7,6,canadian_gov
+Mercedes-Benz,E 350 4Matic Wagon,2020,gasoline,3.5,10.5,242,station wagon_mid-size,AS7,6,canadian_gov
+Mercedes-Benz,E 350 Cabriolet,2020,gasoline,3.5,10.4,239,subcompact,AS7,6,canadian_gov
+Mercedes-Benz,E 350 Coupe,2020,gasoline,3.5,10.2,235,subcompact,AS7,6,canadian_gov
+Mercedes-Benz,E 400 Hybrid,2020,gasoline,3.5,8.8,202,mid-size,AS7,6,canadian_gov
+Mercedes-Benz,E 550 4Matic,2020,gasoline,4.7,11.6,267,mid-size,AS7,8,canadian_gov
+Mercedes-Benz,E 550 Cabriolet,2020,gasoline,4.7,11.7,269,subcompact,AS7,8,canadian_gov
+Mercedes-Benz,E 550 Coupe,2020,gasoline,4.7,11.4,262,subcompact,AS7,8,canadian_gov
+Mercedes-Benz,E 63 Amg 4Matic,2020,gasoline,5.5,12.9,297,mid-size,AS7,8,canadian_gov
+Mercedes-Benz,E 63 Amg 4Matic Wagon,2020,gasoline,5.5,13.5,310,station wagon_mid-size,AS7,8,canadian_gov
+Mercedes-Benz,E 63 Amg S 4Matic,2020,gasoline,5.5,12.9,297,mid-size,AS7,8,canadian_gov
+Mercedes-Benz,E 63 Amg S 4Matic Wagon,2020,gasoline,5.5,13.5,310,station wagon_mid-size,AS7,8,canadian_gov
+Mercedes-Benz,G 550,2020,gasoline,5.5,18.2,419,suv_standard,AS7,8,canadian_gov
+Mercedes-Benz,G 63 Amg,2020,gasoline,5.5,17.7,407,suv_standard,AS7,8,canadian_gov
+Mercedes-Benz,Gl 350 Bluetec 4Matic,2020,diesel,3.0,12.0,324,suv_standard,AS7,6,canadian_gov
+Mercedes-Benz,Gl 450 4Matic,2020,gasoline,4.7,15.2,350,suv_standard,AS7,8,canadian_gov
+Mercedes-Benz,Gl 550 4Matic,2020,gasoline,4.7,15.6,359,suv_standard,AS7,8,canadian_gov
+Mercedes-Benz,Gl 63 Amg,2020,gasoline,5.5,15.8,363,suv_standard,AS7,8,canadian_gov
+Mercedes-Benz,Glk 250 Bluetec 4Matic,2020,diesel,2.1,8.5,230,suv_small,AS7,4,canadian_gov
+Mercedes-Benz,Glk 350 4Matic,2020,gasoline,3.5,11.3,260,suv_small,AS7,6,canadian_gov
+Mercedes-Benz,Ml 350 4Matic Ffv,2020,gasoline,3.5,12.1,278,suv_standard,AS7,6,canadian_gov
+Mercedes-Benz,Ml 350 4Matic Ffv,2020,ethanol,3.5,16.0,256,suv_standard,AS7,6,canadian_gov
+Mercedes-Benz,Ml 350 Bluetec 4Matic,2020,diesel,3.0,10.3,278,suv_standard,AS7,6,canadian_gov
+Mercedes-Benz,Ml 550 4Matic,2020,gasoline,4.7,14.2,327,suv_standard,AS7,8,canadian_gov
+Mercedes-Benz,Ml 63 Amg 4Matic,2020,gasoline,5.5,15.5,356,suv_standard,AS7,8,canadian_gov
+Mercedes-Benz,S 550 4Matic Lwb,2020,gasoline,4.7,12.1,278,full-size,AS7,8,canadian_gov
+Mercedes-Benz,S 550 4Matic Swb,2020,gasoline,4.7,12.0,276,full-size,AS7,8,canadian_gov
+Mercedes-Benz,S 63 Amg 4Matic,2020,gasoline,5.5,13.2,304,full-size,AS7,8,canadian_gov
+Mercedes-Benz,Sl 550,2020,gasoline,4.7,11.7,269,two-seater,AS7,8,canadian_gov
+Mercedes-Benz,Sl 63 Amg,2020,gasoline,5.5,12.7,292,two-seater,AS7,8,canadian_gov
+Mercedes-Benz,Sl 65 Amg,2020,gasoline,6.0,14.2,327,two-seater,AS7,8,canadian_gov
+Mercedes-Benz,Slk 250,2020,gasoline,1.8,8.9,205,two-seater,AS7,4,canadian_gov
+Mercedes-Benz,Slk 350,2020,gasoline,3.5,9.8,225,two-seater,AS7,6,canadian_gov
+Mercedes-Benz,Slk 55 Amg,2020,gasoline,5.5,10.7,246,two-seater,AS7,8,canadian_gov
+Mercedes-Benz,Sls Amg Black Series Coupe,2020,gasoline,6.2,16.5,380,two-seater,AS7,8,canadian_gov
+Mercedes-Benz,Sls Amg Gt Coupe,2020,gasoline,6.2,15.7,361,two-seater,AS7,8,canadian_gov
+Mercedes-Benz,Sls Amg Roadster,2020,gasoline,6.2,15.7,361,two-seater,AS7,8,canadian_gov
+Mini,Cooper Clubman,2020,gasoline,1.6,7.8,179,subcompact,A6,4,canadian_gov
+Mini,Cooper Convertible,2020,gasoline,1.6,7.8,179,minicompact,A6,4,canadian_gov
+Mini,Cooper Countryman,2020,gasoline,1.6,8.7,200,compact,A6,4,canadian_gov
+Mini,Cooper Coupe,2020,gasoline,1.6,7.6,175,two-seater,A6,4,canadian_gov
+Mini,Cooper Paceman,2020,gasoline,1.6,8.7,200,compact,A6,4,canadian_gov
+Mini,Cooper Roadster,2020,gasoline,1.6,7.8,179,two-seater,A6,4,canadian_gov
+Mini,Cooper S Clubman,2020,gasoline,1.6,8.3,191,subcompact,A6,4,canadian_gov
+Mini,Cooper S Convertible,2020,gasoline,1.6,8.3,191,minicompact,A6,4,canadian_gov
+Mini,Cooper S Countryman All4,2020,gasoline,1.6,9.0,207,compact,A6,4,canadian_gov
+Mini,Cooper S Coupe,2020,gasoline,1.6,8.3,191,two-seater,A6,4,canadian_gov
+Mini,Cooper S Paceman All4,2020,gasoline,1.6,9.0,207,compact,A6,4,canadian_gov
+Mini,Cooper S Roadster,2020,gasoline,1.6,8.3,191,two-seater,A6,4,canadian_gov
+Mini,John Cooper Works Clubman,2020,gasoline,1.6,8.3,191,subcompact,A6,4,canadian_gov
+Mini,John Cooper Works Convertible,2020,gasoline,1.6,8.3,191,minicompact,A6,4,canadian_gov
+Mini,John Cooper Works Countryman All4,2020,gasoline,1.6,9.0,207,compact,A6,4,canadian_gov
+Mini,John Cooper Works Coupe,2020,gasoline,1.6,8.3,191,two-seater,A6,4,canadian_gov
+Mini,John Cooper Works Paceman All4,2020,gasoline,1.6,9.0,207,compact,A6,4,canadian_gov
+Mini,John Cooper Works Roadster,2020,gasoline,1.6,8.3,191,two-seater,A6,4,canadian_gov
+Mitsubishi,Lancer,2020,gasoline,2.0,8.2,189,compact,AV6,4,canadian_gov
+Mitsubishi,Lancer Awd,2020,gasoline,2.4,9.5,218,compact,AV6,4,canadian_gov
+Mitsubishi,Lancer Evolution,2020,gasoline,2.0,12.5,288,compact,AM6,4,canadian_gov
+Mitsubishi,Lancer Ralliart,2020,gasoline,2.0,11.6,267,compact,AM6,4,canadian_gov
+Mitsubishi,Lancer Sportback,2020,gasoline,2.0,8.6,198,station wagon_small,AV6,4,canadian_gov
+Mitsubishi,Mirage,2020,gasoline,1.2,6.0,138,compact,AV,3,canadian_gov
+Mitsubishi,Outlander,2020,gasoline,2.4,8.6,198,suv_small,AV6,4,canadian_gov
+Mitsubishi,Outlander 4Wd,2020,gasoline,2.4,9.1,209,suv_small,AV6,4,canadian_gov
+Mitsubishi,Rvr,2020,gasoline,2.0,8.7,200,suv_small,AV6,4,canadian_gov
+Mitsubishi,Rvr 4Wd,2020,gasoline,2.0,9.0,207,suv_small,AV6,4,canadian_gov
+Nissan,370Z,2020,gasoline,3.7,11.0,253,two-seater,AS7,6,canadian_gov
+Nissan,370Z Roadster,2020,gasoline,3.7,11.4,262,two-seater,AS7,6,canadian_gov
+Nissan,Altima,2020,gasoline,2.5,7.6,175,mid-size,AV,4,canadian_gov
+Nissan,Armada 4Wd,2020,gasoline,5.6,16.5,380,suv_standard,A5,8,canadian_gov
+Nissan,Frontier,2020,gasoline,2.5,12.3,283,pickup truck_small,A5,4,canadian_gov
+Nissan,Frontier 4Wd,2020,gasoline,4.0,13.7,315,pickup truck_small,A5,6,canadian_gov
+Nissan,Gt-R,2020,gasoline,3.8,12.9,297,subcompact,AM6,6,canadian_gov
+Nissan,Juke,2020,gasoline,1.6,8.1,186,station wagon_small,AV,4,canadian_gov
+Nissan,Juke Awd,2020,gasoline,1.6,8.7,200,station wagon_small,AV,4,canadian_gov
+Nissan,Maxima,2020,gasoline,3.5,10.9,251,mid-size,AV,6,canadian_gov
+Nissan,Murano Awd,2020,gasoline,3.5,11.8,271,suv_small,AV,6,canadian_gov
+Nissan,Nv200 Cargo Van,2020,gasoline,2.0,9.3,214,special purpose vehicle,AV,4,canadian_gov
+Nissan,Pathfinder,2020,gasoline,3.5,10.6,244,suv_small,AV,6,canadian_gov
+Nissan,Pathfinder 4Wd,2020,gasoline,3.5,11.0,253,suv_small,AV,6,canadian_gov
+Nissan,Pathfinder Hybrid 4Wd,2020,gasoline,2.5,8.8,202,suv_standard,AV,4,canadian_gov
+Nissan,Quest,2020,gasoline,3.5,11.1,255,minivan,AV,6,canadian_gov
+Nissan,Rogue,2020,gasoline,2.5,8.3,191,suv_small,AV,4,canadian_gov
+Nissan,Rogue Awd,2020,gasoline,2.5,8.6,198,suv_small,AV,4,canadian_gov
+Nissan,Sentra,2020,gasoline,1.8,7.0,161,mid-size,AV,4,canadian_gov
+Nissan,Titan,2020,gasoline,5.6,15.6,359,pickup truck_standard,A5,8,canadian_gov
+Nissan,Titan 4Wd,2020,gasoline,5.6,17.3,398,pickup truck_standard,A5,8,canadian_gov
+Nissan,Versa,2020,gasoline,1.6,6.6,152,compact,AV,4,canadian_gov
+Nissan,Xterra 4Wd,2020,gasoline,4.0,14.2,327,suv_small,A5,6,canadian_gov
+Porsche,911 Carrera,2020,gasoline,3.4,10.1,232,minicompact,AM7,6,canadian_gov
+Porsche,911 Carrera 4,2020,gasoline,3.4,10.3,237,minicompact,AM7,6,canadian_gov
+Porsche,911 Carrera 4 Cabriolet,2020,gasoline,3.4,10.5,242,minicompact,AM7,6,canadian_gov
+Porsche,911 Carrera 4S,2020,gasoline,3.8,10.8,248,minicompact,AM7,6,canadian_gov
+Porsche,911 Carrera 4S Cabriolet,2020,gasoline,3.8,11.0,253,minicompact,AM7,6,canadian_gov
+Porsche,911 Carrera Cabriolet,2020,gasoline,3.4,10.1,232,minicompact,AM7,6,canadian_gov
+Porsche,911 Carrera S,2020,gasoline,3.8,10.6,244,minicompact,AM7,6,canadian_gov
+Porsche,911 Carrera S Cabriolet,2020,gasoline,3.8,10.7,246,minicompact,AM7,6,canadian_gov
+Porsche,911 Gt3,2020,gasoline,3.8,14.0,322,two-seater,AM7,6,canadian_gov
+Porsche,911 Turbo,2020,gasoline,3.8,11.9,274,minicompact,AM7,6,canadian_gov
+Porsche,911 Turbo Cabriolet,2020,gasoline,3.8,11.9,274,minicompact,AM7,6,canadian_gov
+Porsche,911 Turbo S,2020,gasoline,3.8,11.9,274,minicompact,AM7,6,canadian_gov
+Porsche,911 Turbo S Cabriolet,2020,gasoline,3.8,11.9,274,minicompact,AM7,6,canadian_gov
+Porsche,Boxster,2020,gasoline,2.7,9.2,212,two-seater,AM7,6,canadian_gov
+Porsche,Boxster S,2020,gasoline,3.4,9.8,225,two-seater,AM7,6,canadian_gov
+Porsche,Cayenne,2020,gasoline,3.6,12.4,290,suv_standard,A8,6,canadian_gov
+Porsche,Cayenne Diesel (Modified),2020,diesel,3.0,10.2,277,suv_standard,A8,6,canadian_gov
+Porsche,Cayenne Gts,2020,gasoline,4.8,14.4,338,suv_standard,A8,8,canadian_gov
+Porsche,Cayenne S,2020,gasoline,4.8,13.2,310,suv_standard,A8,8,canadian_gov
+Porsche,Cayenne S Hybrid,2020,gasoline,3.0,10.9,251,suv_standard,A8,6,canadian_gov
+Porsche,Cayenne Turbo,2020,gasoline,4.8,13.9,326,suv_standard,A8,8,canadian_gov
+Porsche,Cayenne Turbo S,2020,gasoline,4.8,15.2,358,suv_standard,A8,8,canadian_gov
+Porsche,Cayman,2020,gasoline,2.7,9.2,212,two-seater,AM7,6,canadian_gov
+Porsche,Cayman S,2020,gasoline,3.4,9.8,225,two-seater,AM7,6,canadian_gov
+Porsche,Panamera,2020,gasoline,3.6,10.9,251,full-size,AM7,6,canadian_gov
+Porsche,Panamera 4,2020,gasoline,3.6,11.1,255,full-size,AM7,6,canadian_gov
+Porsche,Panamera 4S,2020,gasoline,3.0,11.3,260,full-size,AM7,6,canadian_gov
+Porsche,Panamera 4S Executive,2020,gasoline,3.0,11.5,264,full-size,AM7,6,canadian_gov
+Porsche,Panamera Gts,2020,gasoline,4.8,12.7,292,full-size,AM7,8,canadian_gov
+Porsche,Panamera S,2020,gasoline,3.0,11.3,260,full-size,AM7,6,canadian_gov
+Porsche,Panamera Turbo,2020,gasoline,4.8,12.8,294,full-size,AM7,8,canadian_gov
+Porsche,Panamera Turbo Executive,2020,gasoline,4.8,12.9,297,full-size,AM7,8,canadian_gov
+Ram,1500 (Mds),2020,gasoline,5.7,14.8,340,pickup truck_standard,A6,8,canadian_gov
+Ram,1500 4X4 (Mds),2020,gasoline,5.7,15.4,354,pickup truck_standard,A6,8,canadian_gov
+Ram,1500 4X4 Diesel,2020,diesel,3.0,10.6,286,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 4X4 Ffv,2020,gasoline,3.6,12.6,290,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 4X4 Ffv,2020,ethanol,3.6,17.8,285,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 Diesel,2020,diesel,3.0,10.2,275,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 Ffv,2020,gasoline,3.6,11.9,274,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 Ffv,2020,ethanol,3.6,16.8,269,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 Hfe,2020,gasoline,3.6,11.3,260,pickup truck_standard,A8,6,canadian_gov
+Ram,Cargo Van Ffv,2020,gasoline,3.6,11.4,262,minivan,A6,6,canadian_gov
+Ram,Cargo Van Ffv,2020,ethanol,3.6,15.9,254,minivan,A6,6,canadian_gov
+Rolls-Royce,Ghost,2020,gasoline,6.6,16.0,368,full-size,A8,12,canadian_gov
+Rolls-Royce,Ghost Ewb,2020,gasoline,6.6,16.0,368,full-size,A8,12,canadian_gov
+Rolls-Royce,Phantom,2020,gasoline,6.7,17.1,393,full-size,A8,12,canadian_gov
+Rolls-Royce,Phantom Coupe,2020,gasoline,6.7,17.1,393,compact,A8,12,canadian_gov
+Rolls-Royce,Phantom Drophead Coupe,2020,gasoline,6.7,17.1,393,compact,A8,12,canadian_gov
+Rolls-Royce,Phantom Ewb,2020,gasoline,6.7,17.1,393,full-size,A8,12,canadian_gov
+Rolls-Royce,Wraith,2020,gasoline,6.6,15.6,359,mid-size,A8,12,canadian_gov
+Scion,Fr-S,2020,gasoline,2.0,8.4,193,minicompact,AS6,4,canadian_gov
+Scion,Iq,2020,gasoline,1.3,6.2,143,minicompact,AV,4,canadian_gov
+Scion,Tc,2020,gasoline,2.5,9.0,207,compact,AS6,4,canadian_gov
+Scion,Xb,2020,gasoline,2.4,9.9,228,station wagon_small,AS4,4,canadian_gov
+Scion,Xd,2020,gasoline,1.8,8.0,184,subcompact,A4,4,canadian_gov
+Smart,Fortwo Cabriolet,2020,gasoline,1.0,6.4,147,two-seater,AM5,3,canadian_gov
+Smart,Fortwo Coupe,2020,gasoline,1.0,6.4,147,two-seater,AM5,3,canadian_gov
+Srt,Viper Coupe,2020,gasoline,8.4,16.9,389,two-seater,M6,10,canadian_gov
+Srt,Viper Gts Coupe,2020,gasoline,8.4,16.9,389,two-seater,M6,10,canadian_gov
+Subaru,Brz,2020,gasoline,2.0,8.5,196,minicompact,AS6,4,canadian_gov
+Subaru,Forester Awd,2020,gasoline,2.0,9.5,218,suv_small,AV,4,canadian_gov
+Subaru,Impreza Awd,2020,gasoline,2.0,7.8,179,compact,AV,4,canadian_gov
+Subaru,Impreza Wagon Awd,2020,gasoline,2.0,7.8,179,station wagon_small,AV,4,canadian_gov
+Subaru,Legacy Awd,2020,gasoline,2.5,8.6,198,mid-size,AV,4,canadian_gov
+Subaru,Outback Awd,2020,gasoline,2.5,9.0,207,suv_small,AV,4,canadian_gov
+Subaru,Tribeca Awd,2020,gasoline,3.6,13.1,301,suv_small,AS5,6,canadian_gov
+Subaru,Xv Crosstrek Awd,2020,gasoline,2.0,8.5,196,suv_small,AV,4,canadian_gov
+Subaru,Xv Crosstrek Hybrid Awd,2020,gasoline,2.0,7.7,177,suv_small,AV,4,canadian_gov
+Toyota,4Runner (Part-Time 4Wd),2020,gasoline,4.0,12.9,297,suv_standard,AS5,6,canadian_gov
+Toyota,4Runner 4Wd,2020,gasoline,4.0,12.9,297,suv_standard,AS5,6,canadian_gov
+Toyota,Avalon,2020,gasoline,3.5,9.6,221,mid-size,AS6,6,canadian_gov
+Toyota,Camry,2020,gasoline,2.5,8.2,189,mid-size,AS6,4,canadian_gov
+Toyota,Camry Hybrid Le,2020,gasoline,2.5,5.7,131,mid-size,AV,4,canadian_gov
+Toyota,Camry Hybrid Xle/Se,2020,gasoline,2.5,6.0,138,mid-size,AV,4,canadian_gov
+Toyota,Corolla,2020,gasoline,1.8,7.7,177,mid-size,A4,4,canadian_gov
+Toyota,Corolla Le Eco (1-Mode),2020,gasoline,1.8,6.8,156,mid-size,AV,4,canadian_gov
+Toyota,Corolla Le Eco (2-Mode),2020,gasoline,1.8,6.9,159,mid-size,AV,4,canadian_gov
+Toyota,Corolla Matrix,2020,gasoline,1.8,8.5,196,station wagon_small,A4,4,canadian_gov
+Toyota,Fj Cruiser 4Wd,2020,gasoline,4.0,12.9,297,suv_small,A5,6,canadian_gov
+Toyota,Highlander,2020,gasoline,2.7,10.3,237,suv_small,AS6,4,canadian_gov
+Toyota,Highlander Awd,2020,gasoline,3.5,11.5,264,suv_standard,AS6,6,canadian_gov
+Toyota,Highlander Hybrid Awd,2020,gasoline,3.5,8.3,191,suv_standard,AV6,6,canadian_gov
+Toyota,Highlander Hybrid Awd Le,2020,gasoline,3.5,8.2,189,suv_standard,AV6,6,canadian_gov
+Toyota,Prius,2020,gasoline,1.8,4.8,110,mid-size,AV,4,canadian_gov
+Toyota,Prius C,2020,gasoline,1.5,4.7,108,compact,AV,4,canadian_gov
+Toyota,Prius V,2020,gasoline,1.8,5.5,126,station wagon_mid-size,AV,4,canadian_gov
+Toyota,Rav4,2020,gasoline,2.5,8.9,205,suv_small,AS6,4,canadian_gov
+Toyota,Rav4 Awd,2020,gasoline,2.5,9.4,216,suv_small,AS6,4,canadian_gov
+Toyota,Rav4 Limited Awd,2020,gasoline,2.5,9.5,218,suv_small,AS6,4,canadian_gov
+Toyota,Sequoia 4Wd,2020,gasoline,5.7,16.7,384,suv_standard,AS6,8,canadian_gov
+Toyota,Sienna,2020,gasoline,3.5,11.3,260,minivan,AS6,6,canadian_gov
+Toyota,Sienna Awd,2020,gasoline,3.5,12.4,285,minivan,AS6,6,canadian_gov
+Toyota,Tacoma,2020,gasoline,2.7,10.9,251,pickup truck_small,A4,4,canadian_gov
+Toyota,Tacoma 4Wd,2020,gasoline,2.7,11.9,274,pickup truck_small,A4,4,canadian_gov
+Toyota,Tundra,2020,gasoline,4.0,13.5,310,pickup truck_standard,AS5,6,canadian_gov
+Toyota,Tundra 4Wd,2020,gasoline,4.6,15.1,347,pickup truck_standard,AS6,8,canadian_gov
+Toyota,Venza,2020,gasoline,2.7,10.0,230,suv_small,AS6,4,canadian_gov
+Toyota,Venza 4Wd,2020,gasoline,2.7,10.2,235,suv_small,AS6,4,canadian_gov
+Toyota,Yaris,2020,gasoline,1.5,7.3,168,compact,A4,4,canadian_gov
+Volkswagen,Beetle,2020,gasoline,1.8,8.5,196,compact,A6,4,canadian_gov
+Volkswagen,Beetle Tdi (Modified),2020,diesel,2.0,7.4,200,compact,A6,4,canadian_gov
+Volkswagen,Beetle Convertible,2020,gasoline,1.8,8.7,200,subcompact,A6,4,canadian_gov
+Volkswagen,Cc,2020,gasoline,2.0,9.7,223,compact,A6,4,canadian_gov
+Volkswagen,Cc 4Motion,2020,gasoline,3.6,12.3,283,compact,A6,6,canadian_gov
+Volkswagen,Eos,2020,gasoline,2.0,9.6,221,subcompact,A6,4,canadian_gov
+Volkswagen,Golf Wagon,2020,gasoline,2.5,9.5,218,station wagon_small,A6,5,canadian_gov
+Volkswagen,Golf Wagon Tdi (Modified),2020,diesel,2.0,7.4,198,station wagon_small,A6,4,canadian_gov
+Volkswagen,Jetta,2020,gasoline,1.8,8.2,189,compact,A6,4,canadian_gov
+Volkswagen,Jetta Tdi (Modified),2020,diesel,2.0,7.4,198,compact,A6,4,canadian_gov
+Volkswagen,Jetta Gli,2020,gasoline,2.0,9.0,207,compact,A6,4,canadian_gov
+Volkswagen,Jetta Turbo Hybrid,2020,gasoline,1.4,5.4,124,compact,AM7,4,canadian_gov
+Volkswagen,Passat,2020,gasoline,1.8,8.6,198,mid-size,A6,4,canadian_gov
+Volkswagen,Passat Tdi (Modified),2020,diesel,2.0,6.9,180,mid-size,A6,4,canadian_gov
+Volkswagen,Routan,2020,gasoline,3.6,12.1,278,minivan,A6,6,canadian_gov
+Volkswagen,Tiguan,2020,gasoline,2.0,10.7,246,suv_small,A6,4,canadian_gov
+Volkswagen,Tiguan 4Motion,2020,gasoline,2.0,10.7,246,suv_small,A6,4,canadian_gov
+Volkswagen,Touareg,2020,gasoline,3.6,12.6,296,suv_standard,AS8,6,canadian_gov
+Volkswagen,Touareg Tdi (Modified),2020,diesel,3.0,10.2,277,suv_standard,AS8,6,canadian_gov
+Volvo,S60,2020,gasoline,2.5,9.7,223,compact,AS6,5,canadian_gov
+Volvo,S60 Awd,2020,gasoline,2.5,10.1,232,compact,AS6,5,canadian_gov
+Volvo,S80,2020,gasoline,3.2,10.2,235,mid-size,AS6,6,canadian_gov
+Volvo,S80 Awd,2020,gasoline,3.0,11.5,264,mid-size,AS6,6,canadian_gov
+Volvo,Xc60,2020,gasoline,3.2,11.2,258,suv_small,AS6,6,canadian_gov
+Volvo,Xc60 Awd,2020,gasoline,3.0,11.8,271,suv_small,AS6,6,canadian_gov
+Volvo,Xc70 Awd,2020,gasoline,3.0,11.8,271,suv_small,AS6,6,canadian_gov
+Volvo,Xc90 Awd,2020,gasoline,3.2,12.8,294,suv_standard,AS6,6,canadian_gov
+Acura,Mdx Sh-Awd,2020,gasoline,3.5,11.1,255,suv_small,AS6,6,canadian_gov
+Acura,Rlx Hybrid,2020,gasoline,3.5,7.7,177,mid-size,AM7,6,canadian_gov
+Acura,Tlx,2020,gasoline,2.4,8.3,191,compact,AM8,4,canadian_gov
+Acura,Tlx Sh-Awd,2020,gasoline,3.5,9.6,221,compact,AS9,6,canadian_gov
+Aston Martin,Rapide S,2020,gasoline,6.0,14.2,327,subcompact,A8,12,canadian_gov
+Aston Martin,V12 Vantage S,2020,gasoline,6.0,16.5,379,two-seater,AM7,12,canadian_gov
+Aston Martin,Vantage Gt,2020,gasoline,4.7,14.7,338,two-seater,AM7,8,canadian_gov
+Audi,A3,2020,gasoline,1.8,8.7,200,subcompact,AM6,4,canadian_gov
+Audi,A3 Tdi (Modified),2020,diesel,2.0,6.5,177,subcompact,AM6,4,canadian_gov
+Audi,A3 Quattro,2020,gasoline,2.0,8.6,198,subcompact,AM6,4,canadian_gov
+Audi,A3 Cabriolet Quattro,2020,gasoline,2.0,8.9,205,subcompact,AM6,4,canadian_gov
+Audi,A4 Allroad Quattro,2020,gasoline,2.0,9.9,228,station wagon_small,AS8,4,canadian_gov
+Audi,Q3,2020,gasoline,2.0,10.3,237,compact,AS6,4,canadian_gov
+Audi,Q3 Quattro,2020,gasoline,2.0,10.3,237,compact,AS6,4,canadian_gov
+Audi,S3,2020,gasoline,2.0,9.0,207,subcompact,AM6,4,canadian_gov
+Bentley,Continental Gt Convertible,2020,gasoline,4.0,14.4,337,subcompact,AS8,8,canadian_gov
+Bentley,Continental Gt3-R,2020,gasoline,4.0,14.2,327,two-seater,AS8,8,canadian_gov
+Bmw,228I Cabriolet,2020,gasoline,2.0,8.9,205,subcompact,AS8,4,canadian_gov
+Bmw,228I Coupe,2020,gasoline,2.0,8.4,193,subcompact,AS8,4,canadian_gov
+Bmw,228I Xdrive Cabriolet,2020,gasoline,2.0,9.1,209,subcompact,AS8,4,canadian_gov
+Bmw,228I Xdrive Coupe,2020,gasoline,2.0,8.7,200,subcompact,AS8,4,canadian_gov
+Bmw,320I Sedan,2020,gasoline,2.0,8.4,193,compact,AS8,4,canadian_gov
+Bmw,320I Xdrive Sedan,2020,gasoline,2.0,8.7,200,compact,AS8,4,canadian_gov
+Bmw,328D Xdrive Sedan,2020,diesel,2.0,6.7,181,compact,AS8,4,canadian_gov
+Bmw,328I Sedan,2020,gasoline,2.0,8.4,193,compact,AS8,4,canadian_gov
+Bmw,328I Xdrive Sedan,2020,gasoline,2.0,9.1,209,compact,AS8,4,canadian_gov
+Bmw,335I Sedan,2020,gasoline,3.0,9.6,221,compact,AS8,6,canadian_gov
+Bmw,335I Xdrive Sedan,2020,gasoline,3.0,10.0,230,compact,AS8,6,canadian_gov
+Bmw,428I Cabriolet,2020,gasoline,2.0,8.9,205,subcompact,AS8,4,canadian_gov
+Bmw,428I Gran Coupe,2020,gasoline,2.0,8.9,205,compact,AS8,4,canadian_gov
+Bmw,428I Xdrive Cabriolet,2020,gasoline,2.0,9.6,221,subcompact,AS8,4,canadian_gov
+Bmw,428I Xdrive Gran Coupe,2020,gasoline,2.0,9.1,209,compact,AS8,4,canadian_gov
+Bmw,435I Cabriolet,2020,gasoline,3.0,9.9,228,subcompact,AS8,6,canadian_gov
+Bmw,435I Gran Coupe,2020,gasoline,3.0,9.6,221,compact,AS8,6,canadian_gov
+Bmw,435I Xdrive Cabriolet,2020,gasoline,3.0,10.3,237,subcompact,AS8,6,canadian_gov
+Bmw,435I Xdrive Gran Coupe,2020,gasoline,3.0,10.0,230,compact,AS8,6,canadian_gov
+Bmw,528I Sedan,2020,gasoline,2.0,8.9,205,mid-size,AS8,4,canadian_gov
+Bmw,528I Xdrive Sedan,2020,gasoline,2.0,9.1,209,mid-size,AS8,4,canadian_gov
+Bmw,535D Xdrive Sedan,2020,diesel,3.0,7.9,213,mid-size,AS8,6,canadian_gov
+Bmw,535I Xdrive Sedan,2020,gasoline,3.0,10.3,237,mid-size,AS8,6,canadian_gov
+Bmw,550I Xdrive Sedan,2020,gasoline,4.4,12.3,283,mid-size,AS8,8,canadian_gov
+Bmw,640I Xdrive Cabriolet,2020,gasoline,3.0,10.3,237,subcompact,AS8,6,canadian_gov
+Bmw,740Ld Xdrive Sedan,2020,diesel,3.0,8.8,238,full-size,AS8,6,canadian_gov
+Bmw,740Li Xdrive Sedan,2020,gasoline,3.0,10.3,237,full-size,AS8,6,canadian_gov
+Bmw,750I Xdrive Sedan,2020,gasoline,4.4,12.8,294,full-size,AS8,8,canadian_gov
+Bmw,750Li Xdrive Sedan,2020,gasoline,4.4,12.8,294,full-size,AS8,8,canadian_gov
+Bmw,760Li Sedan,2020,gasoline,6.0,15.5,356,full-size,AS8,12,canadian_gov
+Bmw,Alpina B6 Xdrive Gran Coupe,2020,gasoline,4.4,12.8,294,compact,AS8,8,canadian_gov
+Bmw,M235I Cabriolet,2020,gasoline,3.0,10.2,235,subcompact,AS8,6,canadian_gov
+Bmw,M235I Coupe,2020,gasoline,3.0,10.2,235,subcompact,AS8,6,canadian_gov
+Bmw,M235I Xdrive Coupe,2020,gasoline,3.0,10.0,230,subcompact,AS8,6,canadian_gov
+Bmw,M3 Sedan,2020,gasoline,3.0,12.1,278,compact,AM7,6,canadian_gov
+Bmw,M4 Cabriolet,2020,gasoline,3.0,12.1,278,subcompact,AM7,6,canadian_gov
+Bmw,M4 Coupe,2020,gasoline,3.0,12.1,278,compact,AM7,6,canadian_gov
+Bmw,M5 Sedan,2020,gasoline,4.4,14.7,338,mid-size,AM7,8,canadian_gov
+Bmw,M6 Coupe,2020,gasoline,4.4,14.7,338,compact,AM7,8,canadian_gov
+Bmw,X3 Xdrive28D,2020,diesel,2.0,7.9,213,suv_small,AS8,4,canadian_gov
+Bmw,X4 Xdrive28I,2020,gasoline,2.0,10.2,235,suv_small,AS8,4,canadian_gov
+Bmw,X4 Xdrive35I,2020,gasoline,3.0,10.9,251,suv_small,AS8,6,canadian_gov
+Bmw,X5 M,2020,gasoline,4.4,14.6,336,suv_standard,AS8,8,canadian_gov
+Bmw,X5 Xdrive35D,2020,diesel,3.0,8.7,235,suv_standard,AS8,6,canadian_gov
+Cadillac,Cts,2020,gasoline,2.0,9.9,228,mid-size,AS6,4,canadian_gov
+Cadillac,Cts Awd,2020,gasoline,2.0,10.6,244,mid-size,AS6,4,canadian_gov
+Cadillac,Cts Vsport,2020,gasoline,3.6,12.7,292,mid-size,AS8,6,canadian_gov
+Cadillac,Escalade 4Wd,2020,gasoline,6.2,14.0,322,suv_standard,A6,8,canadian_gov
+Cadillac,Escalade Esv 4Wd,2020,gasoline,6.2,14.5,334,suv_standard,A6,8,canadian_gov
+Chevrolet,Camaro Z/28,2020,gasoline,6.2,15.5,357,compact,M6,8,canadian_gov
+Chevrolet,City Express,2020,gasoline,2.0,9.4,216,special purpose vehicle,AV,4,canadian_gov
+Chevrolet,Colorado,2020,gasoline,2.5,10.5,242,pickup truck_small,A6,4,canadian_gov
+Chevrolet,Colorado 4Wd,2020,gasoline,2.5,11.3,260,pickup truck_small,A6,4,canadian_gov
+Chevrolet,Corvette Z06,2020,gasoline,6.2,14.3,329,two-seater,AS8,8,canadian_gov
+Chevrolet,Equinox Ffv,2020,gasoline,2.4,9.1,209,suv_small,A6,4,canadian_gov
+Chevrolet,Equinox Ffv,2020,ethanol,2.4,13.4,214,suv_small,A6,4,canadian_gov
+Chevrolet,Equinox Awd Ffv,2020,gasoline,2.4,10.0,230,suv_small,A6,4,canadian_gov
+Chevrolet,Equinox Awd Ffv,2020,ethanol,2.4,14.2,227,suv_small,A6,4,canadian_gov
+Chevrolet,Express 2500 Passenger Ffv,2020,gasoline,6.0,18.8,432,van_passenger,A6,8,canadian_gov
+Chevrolet,Express 2500 Passenger Ffv,2020,ethanol,6.0,25.9,414,van_passenger,A6,8,canadian_gov
+Chevrolet,Express 3500 Passenger Ffv,2020,gasoline,6.0,19.0,437,van_passenger,A6,8,canadian_gov
+Chevrolet,Express 3500 Passenger Ffv,2020,ethanol,6.0,26.1,418,van_passenger,A6,8,canadian_gov
+Chrysler,200,2020,gasoline,2.4,8.5,196,mid-size,A9,4,canadian_gov
+Chrysler,200 Ffv,2020,gasoline,2.4,8.5,196,mid-size,A9,4,canadian_gov
+Chrysler,200 Ffv,2020,ethanol,2.4,11.3,181,mid-size,A9,4,canadian_gov
+Chrysler,200 Awd,2020,gasoline,3.6,10.7,246,mid-size,A9,6,canadian_gov
+Chrysler,200 Awd Ffv,2020,gasoline,3.6,10.7,246,mid-size,A9,6,canadian_gov
+Chrysler,200 Awd Ffv,2020,ethanol,3.6,14.1,226,mid-size,A9,6,canadian_gov
+Dodge,Challenger Srt Hellcat,2020,gasoline,6.2,14.7,338,mid-size,A8,8,canadian_gov
+Dodge,Charger Srt 392 Hemi,2020,gasoline,6.4,12.9,297,full-size,A8,8,canadian_gov
+Dodge,Charger Srt Hellcat,2020,gasoline,6.2,14.7,338,full-size,A8,8,canadian_gov
+Dodge,Viper Srt Coupe,2020,gasoline,8.4,15.8,363,two-seater,M6,10,canadian_gov
+Fiat,500L,2020,gasoline,1.4,9.4,216,station wagon_small,A6,4,canadian_gov
+Ford,Edge (Start/Stop),2020,gasoline,2.0,9.8,225,suv_small,AS6,4,canadian_gov
+Ford,Edge Sport Awd,2020,gasoline,2.7,11.9,274,suv_small,AS6,6,canadian_gov
+Ford,Expedition 4X4,2020,gasoline,3.5,14.2,327,suv_standard,AS6,6,canadian_gov
+Ford,Expedition Max 4X4,2020,gasoline,3.5,14.4,331,suv_standard,AS6,6,canadian_gov
+Ford,Explorer Awd (Ecoboost),2020,gasoline,3.5,13.0,299,suv_standard,AS6,6,canadian_gov
+Ford,T-150 Wagon,2020,gasoline,3.5,14.7,338,van_passenger,AS6,6,canadian_gov
+Ford,T-150 Wagon Ffv,2020,gasoline,3.7,14.8,340,van_passenger,AS6,6,canadian_gov
+Ford,T-150 Wagon Ffv,2020,ethanol,3.7,19.7,315,van_passenger,AS6,6,canadian_gov
+Ford,Transit Connect Van,2020,gasoline,1.6,9.4,216,special purpose vehicle,AS6,4,canadian_gov
+Ford,Transit Connect Wagon Taxi,2020,gasoline,2.5,10.4,239,special purpose vehicle,AS6,4,canadian_gov
+Gmc,Canyon,2020,gasoline,2.5,10.5,242,pickup truck_small,A6,4,canadian_gov
+Gmc,Canyon 4Wd,2020,gasoline,2.5,11.3,260,pickup truck_small,A6,4,canadian_gov
+Gmc,Savana 2500 Passenger Ffv,2020,gasoline,6.0,18.8,432,van_passenger,A6,8,canadian_gov
+Gmc,Savana 2500 Passenger Ffv,2020,ethanol,6.0,25.9,414,van_passenger,A6,8,canadian_gov
+Gmc,Savana 3500 Passenger Ffv,2020,gasoline,6.0,19.0,437,van_passenger,A6,8,canadian_gov
+Gmc,Savana 3500 Passenger Ffv,2020,ethanol,6.0,26.1,418,van_passenger,A6,8,canadian_gov
+Gmc,Terrain Ffv,2020,gasoline,2.4,9.1,209,suv_small,A6,4,canadian_gov
+Gmc,Terrain Ffv,2020,ethanol,2.4,13.4,214,suv_small,A6,4,canadian_gov
+Gmc,Yukon Denali 4Wd,2020,gasoline,6.2,14.0,322,suv_standard,A6,8,canadian_gov
+Gmc,Yukon Xl Denali 4Wd,2020,gasoline,6.2,14.5,334,suv_standard,A6,8,canadian_gov
+Honda,Civic Si,2020,gasoline,2.4,9.4,216,compact,M6,4,canadian_gov
+Honda,Civic Hybrid,2020,gasoline,1.5,5.2,120,compact,AV,4,canadian_gov
+Honda,Pilot 4Wd,2020,gasoline,3.5,12.0,276,suv_small,A5,6,canadian_gov
+Hyundai,Elantra,2020,gasoline,1.8,7.5,172,mid-size,AS6,4,canadian_gov
+Hyundai,Elantra Coupe,2020,gasoline,2.0,8.3,191,mid-size,AS6,4,canadian_gov
+Hyundai,Genesis Awd,2020,gasoline,3.8,12.1,278,full-size,AS8,6,canadian_gov
+Hyundai,Genesis Coupe,2020,gasoline,3.8,12.3,283,subcompact,AS8,6,canadian_gov
+Hyundai,Santa Fe Awd,2020,gasoline,3.3,11.5,264,suv_small,AS6,6,canadian_gov
+Hyundai,Santa Fe Sport Awd,2020,gasoline,2.0,11.5,264,suv_small,AS6,4,canadian_gov
+Hyundai,Santa Fe Ultimate Awd,2020,gasoline,3.3,12.5,287,suv_small,AS6,6,canadian_gov
+Hyundai,Sonata Sport/Limited,2020,gasoline,2.4,8.4,193,full-size,AS6,4,canadian_gov
+Hyundai,Tucson Awd,2020,gasoline,2.0,10.4,239,suv_small,AS6,4,canadian_gov
+Infiniti,Q60,2020,gasoline,3.7,10.7,246,subcompact,AS7,6,canadian_gov
+Infiniti,Q60 Awd,2020,gasoline,3.7,11.5,264,subcompact,AS7,6,canadian_gov
+Jaguar,F-Type Coupe,2020,gasoline,3.0,10.3,237,two-seater,AS8,6,canadian_gov
+Jaguar,F-Type S Coupe,2020,gasoline,3.0,10.6,244,two-seater,AS8,6,canadian_gov
+Jaguar,F-Type V8 R Coupe,2020,gasoline,5.0,12.8,294,two-seater,AS8,8,canadian_gov
+Jaguar,Xf Awd,2020,gasoline,3.0,11.6,267,mid-size,AS8,6,canadian_gov
+Jeep,Cherokee Ffv,2020,gasoline,2.4,9.5,218,suv_small,A9,4,canadian_gov
+Jeep,Cherokee Ffv,2020,ethanol,2.4,12.9,206,suv_small,A9,4,canadian_gov
+Jeep,Cherokee 4X4 Ffv,2020,gasoline,2.4,10.0,230,suv_small,A9,4,canadian_gov
+Jeep,Cherokee 4X4 Ffv,2020,ethanol,2.4,13.7,219,suv_small,A9,4,canadian_gov
+Jeep,Renegade,2020,gasoline,1.4,8.8,202,suv_small,M6,4,canadian_gov
+Jeep,Renegade Ffv,2020,gasoline,2.4,9.4,216,suv_small,A9,4,canadian_gov
+Jeep,Renegade Ffv,2020,ethanol,2.4,12.2,195,suv_small,A9,4,canadian_gov
+Jeep,Renegade 4X4,2020,gasoline,1.4,8.8,202,suv_small,M6,4,canadian_gov
+Jeep,Wrangler 4X4,2020,gasoline,3.6,12.8,294,suv_small,A5,6,canadian_gov
+Jeep,Wrangler Unlimited 4X4,2020,gasoline,3.6,13.4,308,suv_small,A5,6,canadian_gov
+Kia,K900,2020,gasoline,3.8,11.3,260,full-size,AS8,6,canadian_gov
+Kia,Sedona Sx,2020,gasoline,3.3,11.4,262,minivan,AS6,6,canadian_gov
+Kia,Sedona Sxl,2020,gasoline,3.3,12.5,288,minivan,AS6,6,canadian_gov
+Kia,Sorento Awd,2020,gasoline,2.4,10.9,251,suv_small,AS6,4,canadian_gov
+Lamborghini,Aventador Roadster,2020,gasoline,6.5,19.7,453,two-seater,AM7,12,canadian_gov
+Lamborghini,Huracan,2020,gasoline,5.2,14.5,334,two-seater,AM7,10,canadian_gov
+Lamborghini,Veneno Roadster,2020,gasoline,6.5,18.4,423,two-seater,AM7,12,canadian_gov
+Land Rover,Range Rover,2020,gasoline,3.0,12.3,283,suv_standard,AS8,6,canadian_gov
+Land Rover,Range Rover Supercharged,2020,gasoline,5.0,15.1,347,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover Supercharged,2020,ethanol,5.0,21.4,342,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover Supercharged Lwb,2020,gasoline,5.0,15.1,347,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover Supercharged Lwb,2020,ethanol,5.0,21.4,342,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover Sport,2020,gasoline,3.0,12.4,285,suv_standard,AS8,6,canadian_gov
+Land Rover,Range Rover Sport Supercharged,2020,gasoline,5.0,14.7,338,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover Sport Supercharged,2020,ethanol,5.0,20.7,331,suv_standard,AS8,8,canadian_gov
+Lexus,Nx 200T Awd,2020,gasoline,2.0,9.6,221,suv_small,AS6,4,canadian_gov
+Lexus,Nx 200T Awd F Sport,2020,gasoline,2.0,9.9,228,suv_small,AS6,4,canadian_gov
+Lexus,Nx 300H Awd,2020,gasoline,2.5,7.4,170,suv_small,AV6,4,canadian_gov
+Lexus,Rc 350,2020,gasoline,3.5,10.6,244,subcompact,AS8,6,canadian_gov
+Lexus,Rc 350 Awd,2020,gasoline,3.5,11.0,253,subcompact,AS6,6,canadian_gov
+Lexus,Rc F,2020,gasoline,5.0,12.6,290,subcompact,AS8,8,canadian_gov
+Lincoln,Mkc Awd,2020,gasoline,2.0,10.9,251,suv_small,AS6,4,canadian_gov
+Lincoln,Navigator 4X4,2020,gasoline,3.5,14.2,327,suv_standard,AS6,6,canadian_gov
+Lincoln,Navigator L 4X4,2020,gasoline,3.5,14.4,331,suv_standard,AS6,6,canadian_gov
+Mercedes-Benz,B 250 4Matic,2020,gasoline,2.0,8.9,205,station wagon_small,AS7,4,canadian_gov
+Mercedes-Benz,C 300 4Matic,2020,gasoline,2.0,9.0,207,compact,AS7,4,canadian_gov
+Mercedes-Benz,C 400 4Matic,2020,gasoline,3.0,9.9,228,compact,AS7,6,canadian_gov
+Mercedes-Benz,Cla 250 4Matic,2020,gasoline,2.0,8.8,202,subcompact,AS7,4,canadian_gov
+Mercedes-Benz,Cla 45 Amg,2020,gasoline,2.0,9.1,209,compact,AS7,4,canadian_gov
+Mercedes-Benz,Cls 400 4Matic,2020,gasoline,3.0,10.5,242,compact,AS7,6,canadian_gov
+Mercedes-Benz,E 400 4Matic,2020,gasoline,3.0,10.4,239,mid-size,AS7,6,canadian_gov
+Mercedes-Benz,E 400 4Matic Wagon,2020,gasoline,3.5,10.8,248,station wagon_mid-size,AS7,6,canadian_gov
+Mercedes-Benz,E 400 Cabriolet,2020,gasoline,3.5,10.0,230,subcompact,AS7,6,canadian_gov
+Mercedes-Benz,E 400 Coupe,2020,gasoline,3.5,10.2,235,subcompact,AS7,6,canadian_gov
+Mercedes-Benz,Gla 250 4Matic,2020,gasoline,2.0,8.7,200,suv_small,AS7,4,canadian_gov
+Mercedes-Benz,Gla 45 Amg 4Matic,2020,gasoline,2.0,9.4,216,station wagon_mid-size,AS7,4,canadian_gov
+Mercedes-Benz,Ml 400 4Matic,2020,gasoline,3.0,12.0,276,suv_standard,AS7,6,canadian_gov
+Mercedes-Benz,S 400 4Matic,2020,gasoline,4.7,10.8,248,mid-size,AS7,6,canadian_gov
+Mercedes-Benz,S 550 4Matic Coupe,2020,gasoline,4.7,12.3,283,compact,AS7,8,canadian_gov
+Mercedes-Benz,S 600,2020,gasoline,6.0,14.9,343,full-size,AS7,12,canadian_gov
+Mercedes-Benz,S 63 Amg Coupe,2020,gasoline,5.5,13.2,304,compact,AS7,8,canadian_gov
+Mercedes-Benz,S 65 Amg,2020,gasoline,6.0,15.5,357,full-size,AS7,12,canadian_gov
+Mercedes-Benz,S 65 Amg Coupe,2020,gasoline,6.0,15.0,345,compact,AS7,12,canadian_gov
+Mercedes-Benz,Sls Amg Gt Roadster,2020,gasoline,6.2,15.6,359,two-seater,AM7,8,canadian_gov
+Mini,Cooper 3 Door,2020,gasoline,1.5,7.5,172,subcompact,AS6,3,canadian_gov
+Mini,Cooper 5 Door,2020,gasoline,1.5,7.5,172,subcompact,AS6,3,canadian_gov
+Mini,Cooper S 3 Door,2020,gasoline,2.0,8.2,189,subcompact,AS6,4,canadian_gov
+Mini,Cooper S 5 Door,2020,gasoline,2.0,8.2,189,subcompact,AS6,4,canadian_gov
+Mini,John Cooper Works,2020,gasoline,2.0,8.4,193,subcompact,AS6,4,canadian_gov
+Nissan,370Z Coupe,2020,gasoline,3.7,11.1,255,two-seater,AS7,6,canadian_gov
+Nissan,Juke Nismo Rs,2020,gasoline,1.6,8.3,191,station wagon_small,M6,4,canadian_gov
+Nissan,Juke Nismo Rs Awd,2020,gasoline,1.6,8.8,202,station wagon_small,AV8,4,canadian_gov
+Nissan,Micra,2020,gasoline,1.6,7.8,179,compact,A4,4,canadian_gov
+Nissan,Murano,2020,gasoline,3.5,9.8,225,station wagon_mid-size,AV7,6,canadian_gov
+Nissan,Pathfinder 4Wd Platinum,2020,gasoline,3.5,11.0,253,suv_small,AV,6,canadian_gov
+Porsche,911 Carrera 4 Gts,2020,gasoline,3.8,11.1,255,minicompact,AM7,6,canadian_gov
+Porsche,911 Carrera 4 Gts Cabriolet,2020,gasoline,3.8,11.4,262,minicompact,AM7,6,canadian_gov
+Porsche,911 Carrera Gts,2020,gasoline,3.8,11.0,253,minicompact,AM7,6,canadian_gov
+Porsche,911 Carrera Gts Cabriolet,2020,gasoline,3.8,11.1,255,minicompact,AM7,6,canadian_gov
+Porsche,911 Targa 4,2020,gasoline,3.4,10.8,248,minicompact,AM7,6,canadian_gov
+Porsche,911 Targa 4S,2020,gasoline,3.8,11.2,258,minicompact,AM7,6,canadian_gov
+Porsche,Boxster Gts,2020,gasoline,3.4,9.5,218,two-seater,AM7,6,canadian_gov
+Porsche,Cayman Gts,2020,gasoline,3.4,9.5,218,two-seater,AM7,6,canadian_gov
+Porsche,Macan S,2020,gasoline,3.0,12.2,281,suv_small,A7,6,canadian_gov
+Porsche,Macan Turbo,2020,gasoline,3.6,12.3,283,suv_small,A7,6,canadian_gov
+Porsche,Panamera Turbo S,2020,gasoline,4.8,12.8,294,full-size,AM7,8,canadian_gov
+Porsche,Panamera Turbo S Executive,2020,gasoline,4.8,12.9,297,full-size,AM7,8,canadian_gov
+Ram,1500,2020,gasoline,3.6,11.9,274,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 Ecodiesel,2020,diesel,3.0,10.1,273,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 Ecodiesel Hfe,2020,diesel,3.0,9.8,265,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 4X4,2020,gasoline,3.6,12.6,290,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 4X4 Ecodiesel,2020,diesel,3.0,10.6,286,pickup truck_standard,A8,6,canadian_gov
+Ram,Promaster City,2020,gasoline,2.4,9.8,225,special purpose vehicle,A9,4,canadian_gov
+Subaru,Wrx,2020,gasoline,2.0,11.1,255,compact,AV8,4,canadian_gov
+Toyota,4Runner 4Wd (Part-Time 4Wd),2020,gasoline,4.0,12.8,294,suv_standard,AS5,6,canadian_gov
+Toyota,Rav4 Le/Xle,2020,gasoline,2.5,8.9,205,suv_small,AS6,4,canadian_gov
+Volkswagen,Golf,2020,gasoline,1.8,8.1,186,compact,AS6,4,canadian_gov
+Volkswagen,Golf Tdi (Modified),2020,diesel,2.0,6.5,177,compact,AM6,4,canadian_gov
+Volkswagen,Golf Gti,2020,gasoline,2.0,8.5,196,compact,AM6,4,canadian_gov
+Volkswagen,Golf Sportwagon,2020,gasoline,1.8,8.2,193,station wagon_small,AS6,4,canadian_gov
+Volkswagen,Golf Sportwagon Tdi (Modified),2020,diesel,2.0,6.7,180,station wagon_small,AM6,4,canadian_gov
+Volkswagen,Jetta Hybrid,2020,gasoline,1.4,5.3,122,compact,AM7,4,canadian_gov
+Volvo,S60 Polestar Awd,2020,gasoline,3.0,11.0,253,compact,AS6,6,canadian_gov
+Volvo,S60 T5 ,2020,gasoline,2.0,8.4,193,compact,AS8,4,canadian_gov
+Volvo,S60 T5 Awd,2020,gasoline,2.5,10.1,232,compact,AS6,5,canadian_gov
+Volvo,S60 T6   ,2020,gasoline,2.0,8.9,205,compact,AS8,4,canadian_gov
+Volvo,S60 T6 Awd,2020,gasoline,3.0,11.2,258,compact,AS6,6,canadian_gov
+Volvo,S80 T5,2020,gasoline,2.0,8.4,193,mid-size,AS8,4,canadian_gov
+Volvo,S80 T6 Awd,2020,gasoline,3.0,11.2,258,mid-size,AS6,6,canadian_gov
+Volvo,V60 Cc,2020,gasoline,2.0,8.8,202,suv_small,AS8,4,canadian_gov
+Volvo,V60 Cc Awd,2020,gasoline,2.5,10.3,237,suv_small,AS6,5,canadian_gov
+Volvo,V60 Polestar Awd,2020,gasoline,3.0,11.0,253,station wagon_small,AS6,6,canadian_gov
+Volvo,V60 T5,2020,gasoline,2.0,8.4,193,station wagon_small,AS8,4,canadian_gov
+Volvo,V60 T5 Awd,2020,gasoline,2.5,10.1,232,station wagon_small,AS6,5,canadian_gov
+Volvo,V60 T6 Awd,2020,gasoline,3.0,11.2,258,station wagon_small,AS6,6,canadian_gov
+Volvo,Xc60 3.2 Awd,2020,gasoline,3.2,11.5,264,suv_small,AS6,6,canadian_gov
+Volvo,Xc60 T5,2020,gasoline,2.0,8.8,202,suv_small,AS8,4,canadian_gov
+Volvo,Xc60 T5 Awd,2020,gasoline,2.5,11.4,262,suv_small,AS6,5,canadian_gov
+Volvo,Xc60 T6  ,2020,gasoline,2.0,9.4,216,suv_small,AS8,4,canadian_gov
+Volvo,Xc60 T6 Awd,2020,gasoline,3.0,11.9,274,suv_small,AS6,6,canadian_gov
+Volvo,Xc70 3.2 Awd,2020,gasoline,3.2,11.3,260,suv_small,AS6,6,canadian_gov
+Volvo,Xc70 T5,2020,gasoline,2.0,8.8,202,suv_small,AS8,4,canadian_gov
+Volvo,Xc70 T6 Awd,2020,gasoline,3.0,11.9,274,suv_small,AS6,6,canadian_gov
+Acura,Mdx Sh-Awd Elite,2020,gasoline,3.5,10.7,251,suv_small,AS9,6,canadian_gov
+Aston Martin,Db9 Gt,2020,gasoline,5.9,15.6,365,minicompact,A6,12,canadian_gov
+Audi,A8 Quattro,2020,gasoline,3.0,10.5,247,mid-size,AS8,6,canadian_gov
+Audi,A8 Quattro Tdi (Modified),2020,diesel,3.0,8.4,224,mid-size,AS8,6,canadian_gov
+Audi,A8L Quattro,2020,gasoline,4.0,10.9,255,full-size,AS8,8,canadian_gov
+Audi,Q5 Quattro,2020,gasoline,2.0,10.4,244,suv_small,AS8,4,canadian_gov
+Audi,Q5 Quattro Tdi (Modified),2020,diesel,3.0,9.0,244,suv_small,AS8,6,canadian_gov
+Audi,Q5 Hybrid Quattro,2020,gasoline,2.0,8.9,209,suv_small,AS8,4,canadian_gov
+Audi,Rs 7 Quattro,2020,gasoline,4.0,13.3,313,mid-size,AS8,8,canadian_gov
+Audi,S3 Quattro,2020,gasoline,2.0,9.0,211,subcompact,AM6,4,canadian_gov
+Audi,S4 Quattro,2020,gasoline,3.0,11.0,257,compact,AM7,6,canadian_gov
+Audi,S5 Quattro,2020,gasoline,3.0,11.0,257,subcompact,AM7,6,canadian_gov
+Audi,S5 Cabriolet Quattro,2020,gasoline,3.0,11.4,266,subcompact,AM7,6,canadian_gov
+Audi,S6 Quattro,2020,gasoline,4.0,11.3,263,mid-size,AM7,8,canadian_gov
+Audi,S7 Quattro,2020,gasoline,4.0,11.4,265,mid-size,AM7,8,canadian_gov
+Audi,S8 Quattro,2020,gasoline,4.0,12.8,300,mid-size,AS8,8,canadian_gov
+Audi,Sq5 Quattro,2020,gasoline,3.0,12.2,285,suv_small,AS8,6,canadian_gov
+Bmw,228I,2020,gasoline,2.0,8.4,197,subcompact,AS8,4,canadian_gov
+Bmw,228I Xdrive,2020,gasoline,2.0,8.8,207,subcompact,AS8,4,canadian_gov
+Bmw,340I,2020,gasoline,3.0,9.3,217,compact,AS8,6,canadian_gov
+Bmw,340I Xdrive,2020,gasoline,3.0,9.3,216,compact,AS8,6,canadian_gov
+Bmw,M2,2020,gasoline,3.0,10.4,244,subcompact,AM7,6,canadian_gov
+Bmw,M235I,2020,gasoline,3.0,9.9,232,subcompact,AS8,6,canadian_gov
+Bmw,M235I Xdrive,2020,gasoline,3.0,10.2,238,subcompact,AS8,6,canadian_gov
+Bmw,M235I Xdrive Cabriolet,2020,gasoline,3.0,10.2,238,subcompact,AS8,6,canadian_gov
+Bmw,M3,2020,gasoline,3.0,12.1,284,compact,AM7,6,canadian_gov
+Bmw,X4 M40I,2020,gasoline,3.0,11.3,264,suv_small,AS8,6,canadian_gov
+Buick,Encore Sport Touring,2020,gasoline,1.4,7.8,182,suv_small,AS6,4,canadian_gov
+Buick,Encore Sport Touring Awd,2020,gasoline,1.4,8.2,192,suv_small,AS6,4,canadian_gov
+Buick,Envision Awd,2020,gasoline,2.0,10.6,248,suv_small,A6,4,canadian_gov
+Buick,Lacrosse Ffv,2020,gasoline,3.6,11.4,268,mid-size,AS6,6,canadian_gov
+Buick,Lacrosse Ffv,2020,ethanol,3.6,15.8,260,mid-size,AS6,6,canadian_gov
+Buick,Lacrosse Awd Ffv,2020,gasoline,3.6,11.7,274,mid-size,AS6,6,canadian_gov
+Buick,Lacrosse Awd Ffv,2020,ethanol,3.6,15.8,263,mid-size,AS6,6,canadian_gov
+Cadillac,Ats-V,2020,gasoline,3.6,12.5,293,compact,AS8,6,canadian_gov
+Cadillac,Ct6,2020,gasoline,2.0,9.5,222,full-size,AS8,4,canadian_gov
+Cadillac,Ct6 Awd,2020,gasoline,3.0,11.2,263,full-size,AS8,6,canadian_gov
+Cadillac,Cts-V,2020,gasoline,6.2,14.1,332,mid-size,AS8,8,canadian_gov
+Chevrolet,Colorado,2020,diesel,2.8,9.4,252,pickup truck_small,A6,4,canadian_gov
+Chevrolet,Colorado 4Wd,2020,diesel,2.8,10.3,277,pickup truck_small,A6,4,canadian_gov
+Chevrolet,Cruze Premier,2020,gasoline,1.4,6.9,160,compact,AS6,4,canadian_gov
+Chevrolet,Cruze Limited,2020,gasoline,1.4,7.8,184,mid-size,AS6,4,canadian_gov
+Chevrolet,Cruze Limited Eco,2020,gasoline,1.4,7.7,181,mid-size,A6,4,canadian_gov
+Chevrolet,Impala Ffv,2020,gasoline,3.6,10.6,248,full-size,AS6,6,canadian_gov
+Chevrolet,Impala Ffv,2020,ethanol,3.6,14.5,239,full-size,AS6,6,canadian_gov
+Chevrolet,Impala Dual Fuel,2020,gasoline,3.6,11.9,272,mid-size,AS6,6,canadian_gov
+Chevrolet,Impala Dual Fuel,2020,natural_gas,3.6,12.7,213,mid-size,AS6,6,canadian_gov
+Chevrolet,Malibu Limited,2020,gasoline,2.5,8.6,202,mid-size,AS6,4,canadian_gov
+Chevrolet,Malibu Hybrid,2020,gasoline,1.8,5.1,122,mid-size,AV,4,canadian_gov
+Chevrolet,Silverado Ffv,2020,gasoline,4.3,11.9,280,pickup truck_standard,A6,6,canadian_gov
+Chevrolet,Silverado Ffv,2020,ethanol,4.3,17.1,284,pickup truck_standard,A6,6,canadian_gov
+Chevrolet,Silverado 4Wd Ffv,2020,gasoline,4.3,12.6,296,pickup truck_standard,A6,6,canadian_gov
+Chevrolet,Silverado 4Wd Ffv,2020,ethanol,4.3,18.1,301,pickup truck_standard,A6,6,canadian_gov
+Chevrolet,Silverado Eassist 4Wd,2020,gasoline,5.3,13.0,304,pickup truck_standard,A8,8,canadian_gov
+Chevrolet,Suburban Ffv,2020,gasoline,5.3,13.0,304,suv_standard,A6,8,canadian_gov
+Chevrolet,Suburban Ffv,2020,ethanol,5.3,17.6,288,suv_standard,A6,8,canadian_gov
+Chevrolet,Suburban 4Wd Ffv,2020,gasoline,5.3,13.3,312,suv_standard,A6,8,canadian_gov
+Chevrolet,Suburban 4Wd Ffv,2020,ethanol,5.3,19.1,317,suv_standard,A6,8,canadian_gov
+Chevrolet,Tahoe Ffv,2020,gasoline,5.3,13.0,304,suv_standard,A6,8,canadian_gov
+Chevrolet,Tahoe Ffv,2020,ethanol,5.3,17.6,288,suv_standard,A6,8,canadian_gov
+Chevrolet,Tahoe 4Wd Ffv,2020,gasoline,5.3,13.2,310,suv_standard,A6,8,canadian_gov
+Chevrolet,Tahoe 4Wd Ffv,2020,ethanol,5.3,18.0,300,suv_standard,A6,8,canadian_gov
+Chevrolet,Trax 4Wd,2020,gasoline,1.4,8.7,205,suv_small,AS6,4,canadian_gov
+Dodge,Durango Awd,2020,gasoline,3.6,11.3,265,suv_standard,A8,6,canadian_gov
+Dodge,Viper Srt,2020,gasoline,8.4,15.6,364,two-seater,M6,10,canadian_gov
+Fiat,500X,2020,gasoline,1.4,8.3,194,suv_small,M6,4,canadian_gov
+Fiat,500X Awd,2020,gasoline,2.4,9.6,224,suv_small,A9,4,canadian_gov
+Ford,Expedition El 4X4,2020,gasoline,3.5,14.4,338,suv_standard,AS6,6,canadian_gov
+Ford,F-150 (Payload Pkg),2020,gasoline,2.7,11.2,263,pickup truck_standard,AS6,6,canadian_gov
+Ford,F-150 Ffv (Payload Pkg),2020,gasoline,5.0,14.5,341,pickup truck_standard,AS6,8,canadian_gov
+Ford,F-150 Ffv (Payload Pkg),2020,ethanol,5.0,17.8,293,pickup truck_standard,AS6,8,canadian_gov
+Ford,F-150 4X4 (Payload Pkg),2020,gasoline,2.7,12.3,288,pickup truck_standard,AS6,6,canadian_gov
+Ford,F-150 Ffv 4X4 (Payload Pkg),2020,gasoline,5.0,14.8,347,pickup truck_standard,AS6,8,canadian_gov
+Ford,F-150 Ffv 4X4 (Payload Pkg),2020,ethanol,5.0,18.8,310,pickup truck_standard,AS6,8,canadian_gov
+Ford,Flex Awd Gtdi,2020,gasoline,3.5,13.7,322,suv_standard,AS6,6,canadian_gov
+Ford,Focus Rs Awd,2020,gasoline,2.3,10.9,255,mid-size,M6,4,canadian_gov
+Ford,Focus St,2020,gasoline,2.0,9.2,217,mid-size,M6,4,canadian_gov
+Ford,Shelby Gt350 Mustang,2020,gasoline,5.2,14.2,334,subcompact,M6,8,canadian_gov
+Ford,Transit Connect Van Ffv,2020,gasoline,2.5,10.4,243,special purpose vehicle,AS6,4,canadian_gov
+Ford,Transit Connect Van Ffv,2020,ethanol,2.5,14.2,233,special purpose vehicle,AS6,4,canadian_gov
+Ford,Transit Connect Wagon Ffv,2020,gasoline,2.5,10.7,252,special purpose vehicle,AS6,4,canadian_gov
+Ford,Transit Connect Wagon Ffv,2020,ethanol,2.5,14.6,240,special purpose vehicle,AS6,4,canadian_gov
+Ford,Transit Connect Wagon Lwb,2020,gasoline,2.5,10.7,252,special purpose vehicle,AS6,4,canadian_gov
+Ford,Transit Connect Wagon Lwb Ffv,2020,gasoline,2.5,10.7,252,special purpose vehicle,AS6,4,canadian_gov
+Ford,Transit Connect Wagon Lwb Ffv,2020,ethanol,2.5,14.6,240,special purpose vehicle,AS6,4,canadian_gov
+Gmc,Canyon,2020,diesel,2.8,9.4,252,pickup truck_small,A6,4,canadian_gov
+Gmc,Canyon 4Wd,2020,diesel,2.8,10.3,277,pickup truck_small,A6,4,canadian_gov
+Gmc,Sierra Ffv,2020,gasoline,4.3,11.9,280,pickup truck_standard,A6,6,canadian_gov
+Gmc,Sierra Ffv,2020,ethanol,4.3,17.1,284,pickup truck_standard,A6,6,canadian_gov
+Gmc,Sierra 4Wd Ffv,2020,gasoline,4.3,12.6,296,pickup truck_standard,A6,6,canadian_gov
+Gmc,Sierra 4Wd Ffv,2020,ethanol,4.3,18.1,301,pickup truck_standard,A6,6,canadian_gov
+Gmc,Sierra Eassist 4Wd,2020,gasoline,5.3,13.0,304,pickup truck_standard,A8,8,canadian_gov
+Gmc,Yukon Ffv,2020,gasoline,5.3,13.0,304,suv_standard,A6,8,canadian_gov
+Gmc,Yukon Ffv,2020,ethanol,5.3,17.6,288,suv_standard,A6,8,canadian_gov
+Gmc,Yukon 4Wd Ffv,2020,gasoline,5.3,13.2,310,suv_standard,A6,8,canadian_gov
+Gmc,Yukon 4Wd Ffv,2020,ethanol,5.3,18.0,300,suv_standard,A6,8,canadian_gov
+Gmc,Yukon Xl Ffv,2020,gasoline,5.3,13.0,304,suv_standard,A6,8,canadian_gov
+Gmc,Yukon Xl Ffv,2020,ethanol,5.3,17.6,288,suv_standard,A6,8,canadian_gov
+Gmc,Yukon Xl 4Wd Ffv,2020,gasoline,5.3,13.3,312,suv_standard,A6,8,canadian_gov
+Gmc,Yukon Xl 4Wd Ffv,2020,ethanol,5.3,19.1,317,suv_standard,A6,8,canadian_gov
+Honda,Accord Coupe,2020,gasoline,3.5,9.5,223,mid-size,AS6,6,canadian_gov
+Honda,Accord Sedan,2020,gasoline,2.4,7.6,177,mid-size,AV,4,canadian_gov
+Honda,Accord Sport,2020,gasoline,2.4,8.0,187,mid-size,AV7,4,canadian_gov
+Honda,Civic Coupe,2020,gasoline,1.5,6.7,155,compact,AV,4,canadian_gov
+Honda,Civic Sedan,2020,gasoline,1.5,6.7,157,mid-size,AV,4,canadian_gov
+Honda,Hr-V,2020,gasoline,1.8,7.6,177,suv_small,AV,4,canadian_gov
+Honda,Hr-V Awd,2020,gasoline,1.8,8.1,190,suv_small,AV,4,canadian_gov
+Infiniti,Q50S Awd,2020,gasoline,3.0,11.1,262,mid-size,AS7,6,canadian_gov
+Infiniti,Q50S Red Sport,2020,gasoline,3.0,10.5,247,mid-size,AS7,6,canadian_gov
+Infiniti,Q50S Red Sport Awd,2020,gasoline,3.0,10.8,256,mid-size,AS7,6,canadian_gov
+Jaguar,F-Type Project 7 Convertible,2020,gasoline,5.0,12.8,302,two-seater,AS8,8,canadian_gov
+Jaguar,F-Type R Awd Convertible,2020,gasoline,5.0,13.3,311,two-seater,AS8,8,canadian_gov
+Jaguar,F-Type R Awd Coupe,2020,gasoline,5.0,13.3,311,two-seater,AS6,8,canadian_gov
+Jaguar,F-Type S Convertible Awd,2020,gasoline,3.0,11.3,264,two-seater,AS8,6,canadian_gov
+Jaguar,F-Type S Coupe Awd,2020,gasoline,3.0,11.3,264,two-seater,AS8,6,canadian_gov
+Jaguar,Xf Awd ,2020,gasoline,3.0,10.3,241,mid-size,AS8,6,canadian_gov
+Jaguar,Xj R-Sport 3.0 Awd,2020,gasoline,3.0,11.7,275,full-size,AS8,6,canadian_gov
+Jaguar,Xjl 3.0 Awd Portfolio,2020,gasoline,3.0,11.9,279,full-size,AS8,6,canadian_gov
+Jeep,Grand Cherokee 4X4,2020,gasoline,3.6,11.3,265,suv_standard,A8,6,canadian_gov
+Lamborghini,Huracan Spyder,2020,gasoline,5.2,14.6,340,two-seater,AM7,10,canadian_gov
+Land Rover,Discovery Sport,2020,gasoline,2.0,10.6,248,suv_small,AS9,4,canadian_gov
+Land Rover,Range Rover Td6 Diesel,2020,diesel,3.0,9.4,254,suv_standard,AS8,6,canadian_gov
+Land Rover,Range Rover Sport Td6 Diesel,2020,diesel,3.0,9.4,254,suv_standard,AS8,6,canadian_gov
+Lexus,Gs 200T,2020,gasoline,2.0,9.0,212,mid-size,AS8,4,canadian_gov
+Lexus,Gs 200T F Sport,2020,gasoline,2.0,9.7,227,mid-size,AS8,4,canadian_gov
+Lexus,Gs 350 F Sport,2020,gasoline,3.5,10.7,251,mid-size,AS8,6,canadian_gov
+Lexus,Gs F,2020,gasoline,5.0,12.5,293,compact,AS8,8,canadian_gov
+Lexus,Is 200T,2020,gasoline,2.0,9.0,212,compact,AS8,4,canadian_gov
+Lexus,Is 300 Awd,2020,gasoline,3.5,11.1,258,compact,AS6,6,canadian_gov
+Lexus,Rc 200T,2020,gasoline,2.0,9.0,214,subcompact,AS8,4,canadian_gov
+Lexus,Rc 300 Awd,2020,gasoline,3.5,11.1,258,subcompact,AS6,6,canadian_gov
+Maserati,Ghibli S,2020,gasoline,3.0,12.5,293,mid-size,AS8,6,canadian_gov
+Maserati,Ghibli Sq4,2020,gasoline,3.0,12.6,295,mid-size,AS8,6,canadian_gov
+Maserati,Quattroporte S,2020,gasoline,3.0,12.9,300,full-size,AS8,6,canadian_gov
+Mazda,Cx-3,2020,gasoline,2.0,7.6,179,compact,AS6,4,canadian_gov
+Mazda,Cx-3 4Wd,2020,gasoline,2.0,8.1,189,compact,AS6,4,canadian_gov
+Mazda,Cx-5 (Sil),2020,gasoline,2.0,8.0,188,suv_small,M6,4,canadian_gov
+Mazda,Mazda6 (Sil),2020,gasoline,2.5,8.1,188,mid-size,M6,4,canadian_gov
+Mazda,Mx-5 (Sil),2020,gasoline,2.0,7.8,183,two-seater,M6,4,canadian_gov
+Mercedes-Benz,Amg C 63,2020,gasoline,4.0,11.7,268,compact,AS7,8,canadian_gov
+Mercedes-Benz,Amg C 63 S,2020,gasoline,4.0,11.7,268,compact,AS7,8,canadian_gov
+Mercedes-Benz,Amg Cla 45,2020,gasoline,2.0,9.1,214,compact,AS7,4,canadian_gov
+Mercedes-Benz,Amg Cls 63 S 4Matic,2020,gasoline,5.5,13.1,308,compact,AS7,8,canadian_gov
+Mercedes-Benz,Amg E 63 S 4Matic,2020,gasoline,5.5,13.3,310,mid-size,AS7,8,canadian_gov
+Mercedes-Benz,Amg E 63 S 4Matic Wagon,2020,gasoline,5.5,13.3,310,station wagon_mid-size,AS7,8,canadian_gov
+Mercedes-Benz,Amg G 63,2020,gasoline,5.5,18.5,417,suv_standard,AS7,8,canadian_gov
+Mercedes-Benz,Amg G 65,2020,gasoline,6.0,21.4,476,suv_standard,AS7,12,canadian_gov
+Mercedes-Benz,Amg Gl 63 S,2020,gasoline,5.5,16.3,369,suv_standard,AS7,8,canadian_gov
+Mercedes-Benz,Amg Gla 45,2020,gasoline,2.0,9.3,216,suv_small,AS7,4,canadian_gov
+Mercedes-Benz,Amg Gle 63 S 4Matic,2020,gasoline,5.5,15.6,366,suv_standard,AS7,8,canadian_gov
+Mercedes-Benz,Amg Gle 63 S Coupe 4Matic,2020,gasoline,5.5,15.2,363,suv_standard,AS7,8,canadian_gov
+Mercedes-Benz,Amg Gt S,2020,gasoline,4.0,12.8,303,two-seater,AM7,8,canadian_gov
+Mercedes-Benz,Amg S 63,2020,gasoline,5.5,13.2,313,full-size,AS7,8,canadian_gov
+Mercedes-Benz,Amg S 63 Coupe,2020,gasoline,5.5,13.0,313,compact,AS7,8,canadian_gov
+Mercedes-Benz,Amg S 65,2020,gasoline,6.0,15.5,361,full-size,AS7,12,canadian_gov
+Mercedes-Benz,Amg S 65 Coupe,2020,gasoline,6.0,15.0,355,compact,AS7,12,canadian_gov
+Mercedes-Benz,Amg Sl 63,2020,gasoline,5.5,12.4,298,two-seater,AS7,8,canadian_gov
+Mercedes-Benz,Amg Sl 65,2020,gasoline,6.0,14.2,335,two-seater,AS7,12,canadian_gov
+Mercedes-Benz,Amg Slk 55,2020,gasoline,5.5,10.6,252,two-seater,AS7,8,canadian_gov
+Mercedes-Benz,C 450 Amg Sport 4Matic,2020,gasoline,3.0,10.4,231,compact,AS7,6,canadian_gov
+Mercedes-Benz,Cla 250 4Matic Ffv,2020,gasoline,2.0,8.6,198,compact,AS7,4,canadian_gov
+Mercedes-Benz,Cla 250 4Matic Ffv,2020,ethanol,2.0,11.6,198,compact,AS7,4,canadian_gov
+Mercedes-Benz,E 400 4Matic Coupe,2020,gasoline,3.0,10.2,239,subcompact,AS7,6,canadian_gov
+Mercedes-Benz,Gle 350D 4Matic,2020,diesel,3.0,9.2,246,suv_standard,A9,6,canadian_gov
+Mercedes-Benz,Gle 350D 4Matic Coupe,2020,diesel,3.0,9.4,253,suv_standard,A9,6,canadian_gov
+Mercedes-Benz,Gle 400 4Matic,2020,gasoline,3.0,12.0,282,suv_standard,AS7,6,canadian_gov
+Mercedes-Benz,Gle 450 Amg Sport 4Matic Coupe,2020,gasoline,3.0,12.0,281,suv_standard,A9,6,canadian_gov
+Mercedes-Benz,Gle 550 4Matic,2020,gasoline,4.7,14.2,335,suv_standard,AS7,8,canadian_gov
+Mercedes-Benz,Maybach S 600,2020,gasoline,6.0,15.3,359,full-size,AS7,12,canadian_gov
+Mercedes-Benz,Metris Cargo,2020,gasoline,2.0,10.2,233,special purpose vehicle,AS7,4,canadian_gov
+Mercedes-Benz,Metris Passenger,2020,gasoline,2.0,10.9,248,special purpose vehicle,AS7,4,canadian_gov
+Mercedes-Benz,S 400 4Matic Swb,2020,gasoline,3.0,10.8,253,mid-size,AS7,6,canadian_gov
+Mercedes-Benz,Slk 300,2020,gasoline,2.0,8.5,199,two-seater,A9,4,canadian_gov
+Mitsubishi,Lancer 4Wd,2020,gasoline,2.4,9.1,210,compact,AV6,4,canadian_gov
+Nissan,Altima 3.5,2020,gasoline,3.5,9.0,212,mid-size,AV7,6,canadian_gov
+Nissan,Altima Sr,2020,gasoline,2.5,7.7,181,mid-size,AV7,4,canadian_gov
+Porsche,911 Gt3Rs,2020,gasoline,4.0,14.3,334,two-seater,AM7,6,canadian_gov
+Porsche,Boxster Spyder,2020,gasoline,3.8,11.6,272,two-seater,M6,6,canadian_gov
+Porsche,Cayman Gt4,2020,gasoline,3.8,11.8,277,two-seater,M6,6,canadian_gov
+Scion,Im,2020,gasoline,1.8,7.4,173,mid-size,AV7,4,canadian_gov
+Toyota,Rav4 Hybrid Awd,2020,gasoline,2.5,7.2,169,suv_small,AV6,4,canadian_gov
+Toyota,Rav4 Limited/Se Awd,2020,gasoline,2.5,9.4,220,suv_small,AS6,4,canadian_gov
+Toyota,Tacoma 4Wd D-Cab Off-Road,2020,gasoline,3.5,12.9,300,pickup truck_small,M6,6,canadian_gov
+Toyota,Yaris (Sil),2020,gasoline,1.5,6.7,157,compact,M6,4,canadian_gov
+Toyota,Yaris Hatchback,2020,gasoline,1.5,7.3,170,compact,A4,4,canadian_gov
+Volkswagen,Beetle Dune,2020,gasoline,1.8,8.7,203,compact,AS6,4,canadian_gov
+Volkswagen,Golf R,2020,gasoline,2.0,9.3,216,compact,AM6,4,canadian_gov
+Volvo,S60 Cc T5 Awd,2020,gasoline,2.5,10.3,239,compact,AS6,5,canadian_gov
+Volvo,S60 Inscription,2020,gasoline,2.0,8.3,193,compact,AS8,4,canadian_gov
+Volvo,S60 Inscription T5 Awd,2020,gasoline,2.5,10.1,233,compact,AS6,5,canadian_gov
+Volvo,S60 T5,2020,gasoline,2.0,8.3,193,compact,AS8,4,canadian_gov
+Volvo,S60 T6,2020,gasoline,2.0,9.3,218,compact,AS8,4,canadian_gov
+Volvo,S60 3.0T Awd,2020,gasoline,3.0,11.2,259,compact,AS6,6,canadian_gov
+Volvo,S60 Polestar,2020,gasoline,3.0,11.2,259,compact,AS6,6,canadian_gov
+Volvo,V60 Cc T5 Awd,2020,gasoline,2.5,10.3,239,station wagon_small,AS6,5,canadian_gov
+Volvo,V60 3.0T Awd,2020,gasoline,3.0,11.2,259,station wagon_small,AS6,6,canadian_gov
+Volvo,V60 Polestar,2020,gasoline,3.0,11.2,259,station wagon_small,AS6,6,canadian_gov
+Volvo,Xc60 T6,2020,gasoline,2.0,9.7,226,suv_small,AS8,4,canadian_gov
+Volvo,Xc60 3.0T Awd,2020,gasoline,3.0,12.0,276,suv_small,AS6,6,canadian_gov
+Volvo,Xc70 T5 Awd,2020,gasoline,2.5,11.0,254,suv_small,AS6,5,canadian_gov
+Volvo,Xc90 T5,2020,gasoline,2.0,10.0,232,suv_standard,AS8,4,canadian_gov
+Volvo,Xc90 T5 Awd,2020,gasoline,2.0,10.2,239,suv_standard,AS8,4,canadian_gov
+Volvo,Xc90 T6 Awd,2020,gasoline,2.0,10.6,247,suv_standard,AS8,4,canadian_gov
+Acura,Mdx Hybrid Awd,2020,gasoline,3.0,9.0,210,suv_small,AM7,6,canadian_gov
+Acura,Nsx,2020,gasoline,3.5,11.0,261,two-seater,AM9,6,canadian_gov
+Alfa Romeo,4C Spider,2020,gasoline,1.8,8.4,197,two-seater,AM6,4,canadian_gov
+Alfa Romeo,Giulia,2020,gasoline,2.0,8.7,205,mid-size,A8,4,canadian_gov
+Alfa Romeo,Giulia Awd,2020,gasoline,2.0,9.2,217,mid-size,A8,4,canadian_gov
+Alfa Romeo,Giulia Quadrifoglio,2020,gasoline,2.9,11.9,280,mid-size,A8,6,canadian_gov
+Aston Martin,Db11 V12,2020,gasoline,5.2,13.7,322,minicompact,A8,12,canadian_gov
+Audi,A4 Ultra,2020,gasoline,2.0,7.6,177,compact,AM7,4,canadian_gov
+Bentley,Bentayga,2020,gasoline,6.0,15.9,370,suv_standard,AS8,12,canadian_gov
+Bentley,Mulsanne Ewb,2020,gasoline,6.8,18.3,430,mid-size,AS8,8,canadian_gov
+Bmw,230I Cabriolet,2020,gasoline,2.0,8.7,207,subcompact,AS8,4,canadian_gov
+Bmw,230I Coupe,2020,gasoline,2.0,8.4,197,subcompact,AS8,4,canadian_gov
+Bmw,230I Xdrive Cabriolet,2020,gasoline,2.0,9.1,213,subcompact,AS8,4,canadian_gov
+Bmw,230I Xdrive Coupe,2020,gasoline,2.0,9.0,210,subcompact,AS8,4,canadian_gov
+Bmw,330I Xdrive,2020,gasoline,2.0,9.1,213,compact,AS8,4,canadian_gov
+Bmw,330I Xdrive Gran Turismo,2020,gasoline,2.0,9.1,213,full-size,AS8,4,canadian_gov
+Bmw,330I Xdrive Touring,2020,gasoline,2.0,9.1,213,station wagon_small,AS8,4,canadian_gov
+Bmw,340I Xdrive Gran Turismo,2020,gasoline,3.0,10.2,238,full-size,AS8,6,canadian_gov
+Bmw,430I Xdrive Cabriolet,2020,gasoline,2.0,9.1,211,subcompact,AS8,4,canadian_gov
+Bmw,430I Xdrive Coupe,2020,gasoline,2.0,9.1,213,compact,AS8,4,canadian_gov
+Bmw,430I Xdrive Gran Coupe,2020,gasoline,2.0,9.1,213,compact,AS8,4,canadian_gov
+Bmw,440I Coupe,2020,gasoline,3.0,9.6,224,compact,AS8,6,canadian_gov
+Bmw,440I Xdrive Cabriolet,2020,gasoline,3.0,10.2,238,subcompact,AS8,6,canadian_gov
+Bmw,440I Xdrive Coupe,2020,gasoline,3.0,9.8,228,compact,AS8,6,canadian_gov
+Bmw,440I Xdrive Gran Coupe,2020,gasoline,3.0,9.8,228,compact,AS8,6,canadian_gov
+Bmw,530I Xdrive,2020,gasoline,2.0,9.1,213,mid-size,AS8,4,canadian_gov
+Bmw,540I Xdrive,2020,gasoline,3.0,9.8,228,mid-size,AS8,6,canadian_gov
+Bmw,Alpina B7 Xdrive,2020,gasoline,4.4,12.5,292,full-size,AS8,8,canadian_gov
+Bmw,M240I Cabriolet,2020,gasoline,3.0,9.6,224,subcompact,AS8,6,canadian_gov
+Bmw,M240I Coupe,2020,gasoline,3.0,9.6,224,subcompact,AS8,6,canadian_gov
+Bmw,M240I Xdrive Cabriolet,2020,gasoline,3.0,9.8,228,subcompact,AS8,6,canadian_gov
+Bmw,M240I Xdrive Coupe,2020,gasoline,3.0,9.8,228,subcompact,AS8,6,canadian_gov
+Bmw,M760I Xdrive,2020,gasoline,6.6,15.1,355,full-size,AS8,12,canadian_gov
+Buick,Encore (Luv Engine),2020,gasoline,1.4,8.3,194,suv_small,AS6,4,canadian_gov
+Buick,Encore (Le2 Engine),2020,gasoline,1.4,7.9,185,suv_small,AS6,4,canadian_gov
+Buick,Encore Awd (Luv Engine),2020,gasoline,1.4,8.8,208,suv_small,AS6,4,canadian_gov
+Buick,Encore Awd (Le2 Engine),2020,gasoline,1.4,8.3,196,suv_small,AS6,4,canadian_gov
+Cadillac,Xt5,2020,gasoline,3.6,10.5,245,suv_small,AS8,6,canadian_gov
+Cadillac,Xt5 Awd,2020,gasoline,3.6,11.1,260,suv_small,AS8,6,canadian_gov
+Chevrolet,Colorado Zr2 4Wd,2020,diesel,2.8,11.7,315,pickup truck_small,A6,4,canadian_gov
+Chevrolet,Colorado Zr2 4Wd,2020,gasoline,3.6,14.1,331,pickup truck_small,A8,6,canadian_gov
+Chevrolet,Cruze Hatchback,2020,gasoline,1.4,7.3,172,compact,AS6,4,canadian_gov
+Chevrolet,Cruze Hatchback Premier,2020,gasoline,1.4,7.5,176,compact,AS6,4,canadian_gov
+Chrysler,Pacifica,2020,gasoline,3.6,10.9,257,minivan,A9,6,canadian_gov
+Chrysler,Pacifica (Stop-Start),2020,gasoline,3.6,10.6,249,minivan,A9,6,canadian_gov
+Dodge,Challenger Gt,2020,gasoline,3.6,11.0,258,mid-size,A8,6,canadian_gov
+Dodge,Viper,2020,gasoline,8.4,16.6,387,two-seater,M6,10,canadian_gov
+Fiat,124 Spider,2020,gasoline,1.4,8.0,187,two-seater,A6,4,canadian_gov
+Ford,Escape Ffv,2020,gasoline,2.5,9.7,229,suv_small,AS6,4,canadian_gov
+Ford,Escape Ffv,2020,ethanol,2.5,13.3,219,suv_small,AS6,4,canadian_gov
+Ford,F-150 (Lt Tire Pkg),2020,gasoline,2.7,11.2,263,pickup truck_standard,AS6,6,canadian_gov
+Ford,F-150 4X4 (Lt Tire Pkg),2020,gasoline,2.7,12.5,293,pickup truck_standard,AS6,6,canadian_gov
+Ford,F-150 Ffv 4X4 (Lt Tire Pkg),2020,gasoline,5.0,14.1,330,pickup truck_standard,AS6,8,canadian_gov
+Ford,F-150 Ffv 4X4 (Lt Tire Pkg),2020,ethanol,5.0,18.6,306,pickup truck_standard,AS6,8,canadian_gov
+Ford,Focus (Start/Stop),2020,gasoline,1.0,7.5,176,compact,AS6,3,canadian_gov
+Ford,Gt,2020,gasoline,3.5,17.3,406,two-seater,AM7,6,canadian_gov
+Ford,Mustang (Performance Pkg),2020,gasoline,2.3,10.2,239,subcompact,AS6,4,canadian_gov
+Genesis,G80 Awd,2020,gasoline,3.8,12.1,286,full-size,AS8,6,canadian_gov
+Genesis,G90 Awd,2020,gasoline,3.3,11.9,279,full-size,AS8,6,canadian_gov
+Honda,Civic Hatchback,2020,gasoline,1.5,6.9,162,full-size,AV,4,canadian_gov
+Hyundai,Ioniq,2020,gasoline,1.6,4.4,103,full-size,AM6,4,canadian_gov
+Hyundai,Ioniq Blue,2020,gasoline,1.6,4.1,96,full-size,AM6,4,canadian_gov
+Hyundai,Sonata Hybrid Se,2020,gasoline,2.0,5.7,137,mid-size,AS6,4,canadian_gov
+Infiniti,Q60S Red Sport Awd,2020,gasoline,3.0,11.0,259,subcompact,AS7,6,canadian_gov
+Infiniti,Qx30,2020,gasoline,2.0,8.5,200,compact,AM7,4,canadian_gov
+Infiniti,Qx30 Awd,2020,gasoline,2.0,9.4,221,compact,AM7,4,canadian_gov
+Jaguar,F-Pace 35T,2020,gasoline,3.0,11.8,277,suv_small,AS8,6,canadian_gov
+Jaguar,F-Type R Convertible Awd,2020,gasoline,5.0,13.3,311,two-seater,AS8,8,canadian_gov
+Jaguar,F-Type R Coupe Awd,2020,gasoline,5.0,13.3,311,two-seater,AS6,8,canadian_gov
+Jaguar,Xe 20D Awd,2020,diesel,2.0,6.9,186,compact,AS8,4,canadian_gov
+Jaguar,Xe 35T Awd,2020,gasoline,3.0,10.2,238,compact,AS8,6,canadian_gov
+Jaguar,Xf 20D Awd,2020,diesel,2.0,6.9,186,mid-size,AS8,4,canadian_gov
+Jaguar,Xf 35T Awd,2020,gasoline,3.0,10.4,243,mid-size,AS8,6,canadian_gov
+Jaguar,Xjl Portfolio 3.0 Awd,2020,gasoline,3.0,11.9,280,full-size,AS8,6,canadian_gov
+Jaguar,Xjr  Lwb,2020,gasoline,5.0,13.3,313,full-size,AS8,8,canadian_gov
+Jeep,Cherokee 4X4 Active Drive I,2020,gasoline,2.4,10.0,235,suv_small,A9,4,canadian_gov
+Jeep,Cherokee 4X4 Active Drive Lock,2020,gasoline,2.4,10.9,256,suv_small,A9,4,canadian_gov
+Jeep,Grand Cherokee Srt8,2020,gasoline,6.4,15.7,368,suv_standard,A8,8,canadian_gov
+Jeep,New Compass,2020,gasoline,2.4,9.3,218,suv_small,A6,4,canadian_gov
+Jeep,New Compass 4X4,2020,gasoline,2.4,9.5,222,suv_small,A9,4,canadian_gov
+Kia,Forte (Mpi),2020,gasoline,2.0,7.2,170,mid-size,AS6,4,canadian_gov
+Kia,Forte (Gdi),2020,gasoline,2.0,8.3,198,mid-size,AS6,4,canadian_gov
+Kia,Niro,2020,gasoline,1.6,4.8,114,station wagon_small,AM6,4,canadian_gov
+Kia,Niro Fe,2020,gasoline,1.6,4.7,110,station wagon_small,AM6,4,canadian_gov
+Kia,Niro Touring,2020,gasoline,1.6,5.4,129,station wagon_small,AM6,4,canadian_gov
+Kia,Optima Fe,2020,gasoline,2.4,8.0,190,full-size,AS6,4,canadian_gov
+Kia,Optima Turbo,2020,gasoline,2.0,9.4,224,full-size,AS6,4,canadian_gov
+Kia,Sorento Awd Fe,2020,gasoline,3.3,11.4,270,suv_small,AS6,6,canadian_gov
+Kia,Soul Turbo,2020,gasoline,1.6,8.5,199,station wagon_small,AM7,4,canadian_gov
+Lamborghini,Aventador Coupe Lp 740,2020,gasoline,6.5,19.7,461,two-seater,AM7,12,canadian_gov
+Lamborghini,Aventador Roadster Lp 740,2020,gasoline,6.5,19.7,461,two-seater,AM7,12,canadian_gov
+Land Rover,Range Rover Evoque Convertible,2020,gasoline,2.0,10.4,243,suv_small,AS9,4,canadian_gov
+Lincoln,Continental Awd,2020,gasoline,2.7,12.0,281,full-size,AS6,6,canadian_gov
+Lincoln,Mkc Awd (Start/Stop),2020,gasoline,2.0,10.8,254,suv_small,AS6,4,canadian_gov
+Maserati,Levante,2020,gasoline,3.0,14.7,340,suv_standard,AS8,6,canadian_gov
+Maserati,Levante S,2020,gasoline,3.0,14.7,346,suv_standard,AS8,6,canadian_gov
+Mercedes-Benz,Amg C 63 Cabriolet,2020,gasoline,4.0,12.2,291,subcompact,AS7,8,canadian_gov
+Mercedes-Benz,Amg C 63 Coupe,2020,gasoline,4.0,12.1,285,subcompact,AS7,8,canadian_gov
+Mercedes-Benz,Amg C 63 S Cabriolet,2020,gasoline,4.0,12.2,291,subcompact,AS7,8,canadian_gov
+Mercedes-Benz,Amg C 63 S Coupe,2020,gasoline,4.0,12.1,285,subcompact,AS7,8,canadian_gov
+Mercedes-Benz,Amg Gla 45 4Matic,2020,gasoline,2.0,10.0,233,suv_small,AS7,4,canadian_gov
+Mercedes-Benz,Amg Glc 43 4Matic Coupe,2020,gasoline,3.0,14.6,353,suv_small,A9,6,canadian_gov
+Mercedes-Benz,Amg Gle 43 4Matic,2020,gasoline,3.0,12.0,281,suv_standard,A9,6,canadian_gov
+Mercedes-Benz,Amg Gle 43 4Matic Coupe,2020,gasoline,3.0,12.0,281,suv_standard,A9,6,canadian_gov
+Mercedes-Benz,Amg Gle 63 S 4Matic Coupe,2020,gasoline,5.5,15.2,363,suv_standard,AS7,8,canadian_gov
+Mercedes-Benz,Amg Gls 63,2020,gasoline,5.5,16.3,369,suv_standard,AS7,8,canadian_gov
+Mercedes-Benz,Amg Gt Coupe,2020,gasoline,4.0,12.8,303,two-seater,AS7,8,canadian_gov
+Mercedes-Benz,Amg Gt S Coupe,2020,gasoline,4.0,12.8,303,two-seater,AS7,8,canadian_gov
+Mercedes-Benz,Amg S 63 4Matic,2020,gasoline,5.5,13.2,313,full-size,AS7,8,canadian_gov
+Mercedes-Benz,Amg S 63 Cabriolet,2020,gasoline,5.5,13.8,322,compact,AS7,8,canadian_gov
+Mercedes-Benz,Amg S 65 Cabriolet,2020,gasoline,6.0,14.3,348,compact,AS7,12,canadian_gov
+Mercedes-Benz,Amg Slc 43,2020,gasoline,3.0,10.1,234,two-seater,A9,6,canadian_gov
+Mercedes-Benz,C 300 4Matic Cabriolet,2020,gasoline,2.0,9.5,222,subcompact,A9,4,canadian_gov
+Mercedes-Benz,C 300 4Matic Coupe,2020,gasoline,2.0,9.3,218,subcompact,AS7,4,canadian_gov
+Mercedes-Benz,Gla 250 4Matic,2020,ethanol,2.0,12.0,128,suv_small,AS7,4,canadian_gov
+Mercedes-Benz,Glc 300 4Matic,2020,gasoline,2.0,10.0,233,suv_small,A9,4,canadian_gov
+Mercedes-Benz,Gls 450 4Matic,2020,gasoline,3.0,13.0,306,suv_standard,A9,6,canadian_gov
+Mercedes-Benz,Gls 550 4Matic,2020,gasoline,4.7,15.0,347,suv_standard,A9,8,canadian_gov
+Mercedes-Benz,S 550 4Matic Cabriolet,2020,gasoline,4.7,11.8,276,compact,A9,8,canadian_gov
+Mercedes-Benz,Sl 450,2020,gasoline,3.0,10.1,237,two-seater,A9,6,canadian_gov
+Mercedes-Benz,Slc 300,2020,gasoline,2.0,8.5,200,two-seater,A9,4,canadian_gov
+Mini,Cooper Clubman All4,2020,gasoline,1.5,9.1,213,mid-size,AS8,3,canadian_gov
+Mini,Cooper Countryman All4,2020,gasoline,1.5,9.2,215,mid-size,AS8,3,canadian_gov
+Mini,Cooper S Clubman All4,2020,gasoline,2.0,9.0,210,mid-size,AS8,4,canadian_gov
+Mini,Cooper S Countryman  All4,2020,gasoline,2.0,9.1,213,mid-size,AS8,4,canadian_gov
+Mini,John Cooper Works 3 Door,2020,gasoline,2.0,8.3,196,subcompact,AS6,4,canadian_gov
+Mini,John Cooper Works Clubman All4,2020,gasoline,2.0,9.0,210,mid-size,AS8,4,canadian_gov
+Mitsubishi,Mirage G4,2020,gasoline,1.2,6.4,149,compact,AV,3,canadian_gov
+Nissan,Qashqai,2020,gasoline,2.0,8.1,191,station wagon_small,AV,4,canadian_gov
+Nissan,Qashqai Awd,2020,gasoline,2.0,8.4,197,station wagon_small,AV,4,canadian_gov
+Nissan,Sentra (Turbo),2020,gasoline,1.6,8.2,193,mid-size,AV7,4,canadian_gov
+Nissan,Sentra Nismo,2020,gasoline,1.6,8.7,205,mid-size,AV7,4,canadian_gov
+Nissan,Titan 4Wd Pro-4X,2020,gasoline,5.6,14.2,333,pickup truck_standard,AS7,8,canadian_gov
+Porsche,Cayenne Platinum,2020,gasoline,3.6,12.1,281,suv_standard,A8,6,canadian_gov
+Porsche,Macan,2020,gasoline,2.0,10.6,248,suv_small,A7,4,canadian_gov
+Porsche,Macan Gts,2020,gasoline,3.0,12.3,287,suv_small,A7,6,canadian_gov
+Rolls-Royce,Dawn,2020,gasoline,6.6,16.7,390,compact,AS8,12,canadian_gov
+Subaru,Crosstrek Awd,2020,gasoline,2.0,8.2,193,suv_small,AV6,4,canadian_gov
+Subaru,Impreza 4-Door Awd,2020,gasoline,2.0,7.5,174,mid-size,AV7,4,canadian_gov
+Subaru,Impreza 5-Door Awd,2020,gasoline,2.0,7.5,176,station wagon_small,AV7,4,canadian_gov
+Subaru,Wrx Awd,2020,gasoline,2.0,11.2,255,compact,AV8,4,canadian_gov
+Toyota,86,2020,gasoline,2.0,8.7,204,minicompact,AS6,4,canadian_gov
+Toyota,Corolla Im,2020,gasoline,1.8,7.5,176,mid-size,AV7,4,canadian_gov
+Toyota,Highlander Awd (Start/Stop System),2020,gasoline,3.5,10.6,247,suv_standard,AS8,6,canadian_gov
+Toyota,Highlander Awd Le,2020,gasoline,3.5,10.4,242,suv_standard,AS8,6,canadian_gov
+Volkswagen,Golf Alltrack,2020,gasoline,1.8,9.4,220,station wagon_small,AM6,4,canadian_gov
+Volkswagen,Golf Sportwagen,2020,gasoline,1.8,8.2,192,station wagon_small,AS6,4,canadian_gov
+Volkswagen,Golf Sportwagen 4Motion,2020,gasoline,1.8,9.4,220,station wagon_small,AM6,4,canadian_gov
+Volvo,S60 Inscription T5,2020,gasoline,2.0,8.4,198,compact,AS8,4,canadian_gov
+Volvo,S90 T5,2020,gasoline,2.0,8.7,204,mid-size,AS8,4,canadian_gov
+Volvo,S90 T6 Awd,2020,gasoline,2.0,9.4,219,mid-size,AS8,4,canadian_gov
+Volvo,V90 T5,2020,gasoline,2.0,8.7,204,station wagon_mid-size,AS8,4,canadian_gov
+Volvo,V90 T6 Awd,2020,gasoline,2.0,9.4,219,station wagon_mid-size,AS8,4,canadian_gov
+Volvo,V90 Cc T6 Awd,2020,gasoline,2.0,9.4,221,station wagon_mid-size,AS8,4,canadian_gov
+Acura,Tlx A-Spec,2020,gasoline,2.4,8.9,209,compact,AM8,4,canadian_gov
+Acura,Tlx Sh-Awd A-Spec,2020,gasoline,3.5,10.3,240,compact,AS9,6,canadian_gov
+Alfa Romeo,4C Coupe,2020,gasoline,1.8,8.4,197,two-seater,AM6,4,canadian_gov
+Alfa Romeo,Stelvio Awd,2020,gasoline,2.0,9.6,226,suv_small,A8,4,canadian_gov
+Alfa Romeo,Stelvio Quadrifoglio,2020,gasoline,2.9,12.4,292,suv_small,A8,6,canadian_gov
+Aston Martin,Db11 V8,2020,gasoline,4.0,11.5,271,minicompact,A8,8,canadian_gov
+Audi,A5 Sportback Quattro,2020,gasoline,2.0,8.7,203,mid-size,AM7,4,canadian_gov
+Audi,R8 Quattro,2020,gasoline,5.2,14.5,338,two-seater,AM7,10,canadian_gov
+Audi,Rs 3,2020,gasoline,2.5,10.5,248,subcompact,AM7,5,canadian_gov
+Audi,S5 Sportback,2020,gasoline,3.0,9.9,232,mid-size,AM8,6,canadian_gov
+Audi,Tt Rs,2020,gasoline,2.5,10.5,245,subcompact,AM7,5,canadian_gov
+Audi,Tts Coupe,2020,gasoline,2.0,9.5,222,subcompact,AM6,4,canadian_gov
+Bentley,Continental Supersports,2020,gasoline,6.0,16.6,389,compact,AS8,12,canadian_gov
+Bmw,640I Xdrive Gran Turismo,2020,gasoline,3.0,10.3,241,full-size,AS8,6,canadian_gov
+Bmw,750I Xdrive Swb,2020,gasoline,4.4,12.1,283,full-size,AS8,8,canadian_gov
+Bmw,M550I Xdrive,2020,gasoline,4.4,12.1,283,mid-size,AS8,8,canadian_gov
+Bmw,X2 Xdrive28I,2020,gasoline,2.0,9.5,222,suv_small,AS8,4,canadian_gov
+Bmw,X3 Xdrive30I,2020,gasoline,2.0,9.5,223,suv_small,AS8,4,canadian_gov
+Bmw,X3 M40I,2020,gasoline,3.0,10.3,241,suv_small,AS8,6,canadian_gov
+Bugatti,Chiron,2020,gasoline,8.0,22.2,522,two-seater,AM7,16,canadian_gov
+Buick,Encore (Sidi With Stop/Start),2020,gasoline,1.4,7.9,185,suv_small,AS6,4,canadian_gov
+Buick,Encore Awd (Sidi With Stop/Start),2020,gasoline,1.4,8.3,196,suv_small,AS6,4,canadian_gov
+Chevrolet,Cruze Hatchback Diesel,2020,diesel,1.6,6.6,178,mid-size,A9,4,canadian_gov
+Chevrolet,Equinox,2020,diesel,1.6,7.4,198,suv_small,A6,4,canadian_gov
+Chevrolet,Equinox Awd,2020,diesel,1.6,7.4,198,suv_small,A6,4,canadian_gov
+Chevrolet,Silverado Eassist,2020,gasoline,5.3,11.8,278,pickup truck_standard,A8,8,canadian_gov
+Dodge,Challenger Gt Awd,2020,gasoline,3.6,11.0,258,mid-size,A8,6,canadian_gov
+Dodge,Challenger Gt Awd Ffv,2020,gasoline,3.6,11.0,258,mid-size,A8,6,canadian_gov
+Dodge,Challenger Gt Awd Ffv,2020,ethanol,3.6,15.0,248,mid-size,A8,6,canadian_gov
+Dodge,Challenger Srt Demon,2020,gasoline,6.2,14.5,339,mid-size,A8,8,canadian_gov
+Dodge,Durango Awd Srt,2020,gasoline,6.4,15.6,363,suv_standard,A8,8,canadian_gov
+Fiat,500,2020,gasoline,1.4,8.7,202,minicompact,A6,4,canadian_gov
+Fiat,500 Abarth,2020,gasoline,1.4,8.7,202,minicompact,A6,4,canadian_gov
+Ford,Ecosport,2020,gasoline,1.0,8.4,195,suv_small,AS6,3,canadian_gov
+Ford,Ecosport Awd,2020,gasoline,2.0,9.3,217,suv_small,AS6,4,canadian_gov
+Ford,F-150,2020,diesel,3.0,9.5,256,pickup truck_standard,AS10,6,canadian_gov
+Ford,F-150 (Lt Tire Pkg),2020,diesel,3.0,9.7,260,pickup truck_standard,AS10,6,canadian_gov
+Ford,F-150 Ffv (Lt Tire Pkg),2020,gasoline,3.3,11.2,263,pickup truck_standard,AS6,6,canadian_gov
+Ford,F-150 Ffv (Lt Tire Pkg),2020,ethanol,3.3,14.9,248,pickup truck_standard,AS6,6,canadian_gov
+Ford,F-150 4X4,2020,diesel,3.0,10.7,288,pickup truck_standard,AS10,6,canadian_gov
+Ford,F-150 4X4 (Lt Tire Pkg),2020,diesel,3.0,10.7,288,pickup truck_standard,AS10,6,canadian_gov
+Ford,F-150 4X4 Xl/Xlt,2020,diesel,3.0,9.9,266,pickup truck_standard,AS10,6,canadian_gov
+Ford,F-150 Raptor 4Wd,2020,gasoline,3.5,14.5,339,pickup truck_standard,AS10,6,canadian_gov
+Gmc,Sierra Eassist,2020,gasoline,5.3,11.8,278,pickup truck_standard,A8,8,canadian_gov
+Gmc,Terrain,2020,diesel,1.6,7.4,198,suv_small,A6,4,canadian_gov
+Gmc,Terrain Awd,2020,diesel,1.6,7.4,198,suv_small,A6,4,canadian_gov
+Honda,Accord Sport/Touring,2020,gasoline,2.0,9.1,211,mid-size,AS10,4,canadian_gov
+Honda,Civic Coupe Si,2020,gasoline,1.5,7.4,173,compact,M6,4,canadian_gov
+Honda,Civic Hatchback Sport,2020,gasoline,1.5,7.3,170,full-size,AV7,4,canadian_gov
+Honda,Civic Sedan Si,2020,gasoline,1.5,7.4,173,mid-size,M6,4,canadian_gov
+Honda,Civic Type R,2020,gasoline,2.0,9.6,224,full-size,M6,4,canadian_gov
+Honda,Odyssey Touring,2020,gasoline,3.5,10.6,247,minivan,AS10,6,canadian_gov
+Hyundai,Kona,2020,gasoline,2.0,7.9,186,suv_small,AS6,4,canadian_gov
+Hyundai,Kona Awd,2020,gasoline,1.6,8.6,201,suv_small,AM7,4,canadian_gov
+Hyundai,Santa Fe Sport Ultimate Awd,2020,gasoline,2.0,11.2,264,suv_small,AS6,4,canadian_gov
+Infiniti,Q50 Awd Red Sport,2020,gasoline,3.0,11.1,260,mid-size,AS7,6,canadian_gov
+Infiniti,Q60 Awd Red Sport,2020,gasoline,3.0,11.0,259,subcompact,AS7,6,canadian_gov
+Jaguar,F-Pace 20D,2020,diesel,2.0,8.1,218,suv_small,AS8,4,canadian_gov
+Jaguar,F-Pace 25T,2020,gasoline,2.0,9.9,227,suv_small,AS8,4,canadian_gov
+Jaguar,F-Type Convertible R-Dynamic,2020,gasoline,3.0,10.8,253,two-seater,AS8,6,canadian_gov
+Jaguar,F-Type Convertible R-Dynamic Awd,2020,gasoline,3.0,11.3,265,two-seater,AS8,6,canadian_gov
+Jaguar,F-Type Coupe R-Dynamic,2020,gasoline,3.0,10.8,253,two-seater,AS8,6,canadian_gov
+Jaguar,F-Type Coupe R-Dynamic Awd,2020,gasoline,3.0,11.3,265,two-seater,AS8,6,canadian_gov
+Jaguar,Xe 25T Awd,2020,gasoline,2.0,8.5,200,compact,AS8,4,canadian_gov
+Jaguar,Xf 25T Awd,2020,gasoline,2.0,8.8,207,mid-size,AS8,4,canadian_gov
+Jaguar,Xj R-Sport Awd,2020,gasoline,3.0,11.8,276,full-size,AS8,6,canadian_gov
+Jaguar,Xjl Portfolio Awd,2020,gasoline,3.0,11.9,280,full-size,AS8,6,canadian_gov
+Jeep,Cherokee 4X4 Active Drive I Ffv,2020,gasoline,2.4,10.0,235,suv_small,A9,4,canadian_gov
+Jeep,Cherokee 4X4 Active Drive I Ffv,2020,ethanol,2.4,14.0,231,suv_small,A9,4,canadian_gov
+Jeep,Grand Cherokee 4X4,2020,diesel,3.0,10.0,268,suv_standard,A8,6,canadian_gov
+Jeep,Grand Cherokee 4X4 Srt,2020,gasoline,6.4,15.7,368,suv_standard,A8,8,canadian_gov
+Jeep,Grand Cherokee 4X4 Trackhawk,2020,gasoline,6.2,17.7,413,suv_standard,A8,8,canadian_gov
+Jeep,New Wrangler 4X4,2020,gasoline,2.0,10.0,233,suv_small,A8,4,canadian_gov
+Jeep,New Wrangler Unlimited 4X4,2020,gasoline,2.0,10.5,245,suv_small,A8,4,canadian_gov
+Jeep,Wrangler Jk 4X4,2020,gasoline,3.6,12.8,299,suv_small,A5,6,canadian_gov
+Jeep,Wrangler Jk Unlimited 4X4,2020,gasoline,3.6,13.4,313,suv_small,A5,6,canadian_gov
+Kia,Stinger Awd,2020,gasoline,3.3,11.3,265,mid-size,AS8,6,canadian_gov
+Lamborghini,Aventador S Coupe,2020,gasoline,6.5,19.4,454,two-seater,AM7,12,canadian_gov
+Lamborghini,Aventador S Roadster,2020,gasoline,6.5,19.8,464,two-seater,AM7,12,canadian_gov
+Lamborghini,Huracan Awd,2020,gasoline,5.2,15.0,349,two-seater,AM7,10,canadian_gov
+Lamborghini,Huracan Spyder Awd,2020,gasoline,5.2,15.0,350,two-seater,AM7,10,canadian_gov
+Land Rover,Range Rover Velar,2020,diesel,2.0,8.5,229,suv_small,AS8,4,canadian_gov
+Land Rover,Range Rover Velar,2020,gasoline,3.0,11.6,273,suv_small,AS8,6,canadian_gov
+Lexus,Is 300,2020,gasoline,2.0,9.1,214,compact,AS8,4,canadian_gov
+Lexus,Lc 500,2020,gasoline,5.0,12.2,286,subcompact,AS10,8,canadian_gov
+Lexus,Lc 500H,2020,gasoline,3.5,8.0,187,subcompact,AV10,6,canadian_gov
+Lexus,Ls 500,2020,gasoline,3.4,10.2,240,mid-size,AS10,6,canadian_gov
+Lexus,Ls 500 Awd,2020,gasoline,3.4,11.0,259,mid-size,AS10,6,canadian_gov
+Lexus,Ls 500H,2020,gasoline,3.5,8.4,195,mid-size,AV10,6,canadian_gov
+Lexus,Ls 500H Awd,2020,gasoline,3.5,9.1,211,mid-size,AV10,6,canadian_gov
+Lexus,Nx 300 Awd,2020,gasoline,2.0,9.7,226,suv_small,AS6,4,canadian_gov
+Lexus,Nx 300 Awd F Sport,2020,gasoline,2.0,9.9,232,suv_small,AS6,4,canadian_gov
+Lexus,Rx 350 L Awd,2020,gasoline,3.5,11.1,268,suv_small,AS8,6,canadian_gov
+Mazda,Cx-5 ,2020,gasoline,2.0,8.8,206,suv_small,M6,4,canadian_gov
+Mazda,Cx-5 (Cylinder Deactivation),2020,gasoline,2.5,8.5,201,suv_small,AS6,4,canadian_gov
+Mazda,Cx-5 4Wd (Cylinder Deactivation),2020,gasoline,2.5,9.0,208,suv_small,AS6,4,canadian_gov
+Mazda,Mazda6 Turbo,2020,gasoline,2.5,8.9,208,mid-size,AS6,4,canadian_gov
+Mercedes-Benz,Amg C 43 4Matic,2020,gasoline,3.0,10.4,244,compact,A9,6,canadian_gov
+Mercedes-Benz,Amg C 43 4Matic Cabriolet,2020,gasoline,3.0,11.0,256,subcompact,A9,6,canadian_gov
+Mercedes-Benz,Amg C 43 4Matic Coupe,2020,gasoline,3.0,10.5,245,subcompact,A9,6,canadian_gov
+Mercedes-Benz,Amg Cla 45 4Matic,2020,gasoline,2.0,9.2,217,compact,AM7,4,canadian_gov
+Mercedes-Benz,Amg E 43 4Matic,2020,gasoline,3.0,11.1,258,mid-size,A9,6,canadian_gov
+Mercedes-Benz,Amg Glc 43 4Matic,2020,gasoline,3.0,11.8,277,suv_small,A9,6,canadian_gov
+Mercedes-Benz,Amg Gls 63 4Matic,2020,gasoline,5.5,15.7,367,suv_standard,A7,8,canadian_gov
+Mercedes-Benz,Amg Gt Roadster,2020,gasoline,4.0,13.0,304,two-seater,AM7,8,canadian_gov
+Mercedes-Benz,Amg Gt C Coupe,2020,gasoline,4.0,13.8,322,two-seater,AM7,8,canadian_gov
+Mercedes-Benz,Amg Gt C Roadster,2020,gasoline,4.0,13.8,322,two-seater,AM7,8,canadian_gov
+Mercedes-Benz,Amg Gt R Coupe,2020,gasoline,4.0,13.9,324,two-seater,AM7,8,canadian_gov
+Mercedes-Benz,Amg S 63 4Matic Cabriolet,2020,gasoline,4.0,13.1,306,subcompact,A9,8,canadian_gov
+Mercedes-Benz,Amg S 63 4Matic Coupe,2020,gasoline,4.0,11.6,271,compact,A9,8,canadian_gov
+Mercedes-Benz,C 300 4Matic Wagon,2020,gasoline,2.0,9.5,222,station wagon_mid-size,A9,4,canadian_gov
+Mercedes-Benz,E 400 4Matic Cabriolet,2020,gasoline,3.0,10.8,251,subcompact,A9,6,canadian_gov
+Mercedes-Benz,Glc 300 4Matic Coupe,2020,gasoline,2.0,10.0,235,suv_small,A9,4,canadian_gov
+Mercedes-Benz,Maybach S 650,2020,gasoline,6.0,15.1,355,full-size,A9,12,canadian_gov
+Mercedes-Benz,S 450 4Matic Swb,2020,gasoline,3.0,10.9,255,mid-size,A9,6,canadian_gov
+Mercedes-Benz,S 560 Cabriolet,2020,gasoline,4.0,11.8,276,subcompact,A9,8,canadian_gov
+Mercedes-Benz,S 560 4Matic,2020,gasoline,4.0,11.3,265,full-size,A9,8,canadian_gov
+Mercedes-Benz,S 560 4Matic Swb,2020,gasoline,4.0,11.2,261,mid-size,A9,8,canadian_gov
+Mercedes-Benz,S 560 4Matic Coupe,2020,gasoline,4.0,11.4,269,compact,A9,8,canadian_gov
+Mitsubishi,Eclipse Cross,2020,gasoline,1.5,8.9,208,suv_small,AV8,4,canadian_gov
+Mitsubishi,Eclipse Cross 4Wd,2020,gasoline,1.5,9.3,216,suv_small,AV8,4,canadian_gov
+Nissan,Kicks,2020,gasoline,1.6,7.2,169,mid-size,AV,4,canadian_gov
+Porsche,911 Targa 4 Gts,2020,gasoline,3.0,10.8,251,minicompact,AM7,6,canadian_gov
+Porsche,911 Turbo S Exclusive,2020,gasoline,3.8,12.3,285,minicompact,AM7,6,canadian_gov
+Porsche,Macan Turbo Kit,2020,gasoline,3.6,12.3,286,suv_small,A7,6,canadian_gov
+Porsche,Panamera 4 Executive,2020,gasoline,3.0,10.1,235,full-size,AM8,6,canadian_gov
+Porsche,Panamera 4 St,2020,gasoline,3.0,10.4,242,full-size,AM8,6,canadian_gov
+Porsche,Panamera 4S St,2020,gasoline,2.9,10.7,249,full-size,AM8,6,canadian_gov
+Porsche,Panamera Turbo St,2020,gasoline,4.0,11.9,279,full-size,AM8,8,canadian_gov
+Subaru,Brz Ts,2020,gasoline,2.0,10.2,239,minicompact,M6,4,canadian_gov
+Subaru,Wrx Sti Awd,2020,gasoline,2.5,12.5,291,compact,M6,4,canadian_gov
+Subaru,Wrx Sti Awd Type Ra,2020,gasoline,2.5,12.8,296,compact,M6,4,canadian_gov
+Toyota,Camry Le/Se,2020,gasoline,2.5,7.3,172,mid-size,AS8,4,canadian_gov
+Toyota,Camry Xle/Xse,2020,gasoline,2.5,7.4,173,mid-size,AS8,4,canadian_gov
+Toyota,Camry Xse,2020,gasoline,3.5,9.2,215,mid-size,AS8,6,canadian_gov
+Toyota,C-Hr,2020,gasoline,2.0,8.2,189,compact,AV7,4,canadian_gov
+Volkswagen,Atlas,2020,gasoline,2.0,10.0,233,suv_small,AS8,4,canadian_gov
+Volkswagen,Atlas 4Motion,2020,gasoline,3.6,12.1,282,suv_small,AS8,6,canadian_gov
+Volkswagen,Beetle Dune Convertible,2020,gasoline,2.0,8.1,189,subcompact,AS6,4,canadian_gov
+Volvo,S90 T5 Awd,2020,gasoline,2.0,8.8,206,mid-size,AS8,4,canadian_gov
+Volvo,V90 Cc T5 Awd,2020,gasoline,2.0,9.2,214,station wagon_mid-size,AS8,4,canadian_gov
+Acura,Mdx Sh-Awd A-Spec,2020,gasoline,3.5,11.0,258,suv_small,AS9,6,canadian_gov
+Acura,Rdx Awd A-Spec,2020,gasoline,2.0,10.3,242,suv_small,AS10,4,canadian_gov
+Alfa Romeo,Stelvio,2020,gasoline,2.0,9.3,218,suv_small,A8,4,canadian_gov
+Alfa Romeo,Stelvio Awd Quadrifoglio,2020,gasoline,2.9,12.4,292,suv_small,A8,6,canadian_gov
+Aston Martin,Db11 Amr,2020,gasoline,5.2,13.3,312,minicompact,A8,12,canadian_gov
+Aston Martin,Dbs Superleggera,2020,gasoline,5.2,13.8,324,minicompact,A8,12,canadian_gov
+Aston Martin,Rapide Amr,2020,gasoline,6.0,14.1,332,subcompact,A8,12,canadian_gov
+Aston Martin,Vanquish Zagato,2020,gasoline,6.0,14.7,346,minicompact,A8,12,canadian_gov
+Aston Martin,Vantage V8,2020,gasoline,4.0,11.2,264,two-seater,A8,8,canadian_gov
+Audi,Q8,2020,gasoline,3.0,12.5,294,suv_standard,AS8,6,canadian_gov
+Audi,Rs 5 Coupe,2020,gasoline,2.9,11.3,262,subcompact,AS8,6,canadian_gov
+Audi,Rs 5 Sportback,2020,gasoline,2.9,11.5,268,mid-size,AS8,6,canadian_gov
+Audi,Tt Rs Coupe,2020,gasoline,2.5,10.3,241,subcompact,AM7,5,canadian_gov
+Bmw,M2 Competition,2020,gasoline,3.0,12.6,294,subcompact,AM7,6,canadian_gov
+Bmw,M240I Coupe M Performance,2020,gasoline,3.0,9.7,227,subcompact,AS8,6,canadian_gov
+Bmw,M240I Xdrive Coupe M Performance,2020,gasoline,3.0,9.8,229,subcompact,AS8,6,canadian_gov
+Bmw,M4 Cabriolet Competition,2020,gasoline,3.0,12.7,299,subcompact,AM7,6,canadian_gov
+Bmw,M4 Coupe Competition,2020,gasoline,3.0,12.6,294,compact,AM7,6,canadian_gov
+Bmw,M4 Cs,2020,gasoline,3.0,12.6,294,compact,AM7,6,canadian_gov
+Bmw,M5 Competition,2020,gasoline,4.4,13.9,324,mid-size,AS8,8,canadian_gov
+Bmw,M760Li Xdrive,2020,gasoline,6.6,15.1,355,full-size,AS8,12,canadian_gov
+Bmw,M850I Xdrive Cabriolet,2020,gasoline,4.4,11.6,270,subcompact,AS8,8,canadian_gov
+Bmw,M850I Xdrive Coupe,2020,gasoline,4.4,11.5,269,subcompact,AS8,8,canadian_gov
+Bmw,X4 Xdrive30I,2020,gasoline,2.0,9.6,223,suv_small,AS8,4,canadian_gov
+Bmw,X5 Xdrive40I,2020,gasoline,3.0,10.5,245,suv_standard,AS8,6,canadian_gov
+Bmw,X7 Xdrive40I,2020,gasoline,3.0,10.8,254,suv_standard,AS8,6,canadian_gov
+Bmw,X7 Xdrive50I,2020,gasoline,4.4,12.6,294,suv_standard,AS8,8,canadian_gov
+Cadillac,Xt4,2020,gasoline,2.0,8.9,209,suv_small,AS9,4,canadian_gov
+Cadillac,Xt4 Awd,2020,gasoline,2.0,9.7,227,suv_small,AS9,4,canadian_gov
+Chevrolet,Blazer,2020,gasoline,2.5,9.9,232,suv_small,A9,4,canadian_gov
+Chevrolet,Blazer Awd,2020,gasoline,3.6,11.3,265,suv_small,A9,6,canadian_gov
+Chevrolet,Corvette Zr1,2020,gasoline,6.2,16.1,381,two-seater,AS8,8,canadian_gov
+Chevrolet,Silverado 4Wd Trail Boss,2020,gasoline,4.3,14.8,347,pickup truck_standard,A6,6,canadian_gov
+Chevrolet,Silverado Ld,2020,gasoline,5.3,13.5,317,pickup truck_standard,A6,8,canadian_gov
+Chevrolet,Silverado Ld 4Wd,2020,gasoline,5.3,13.8,325,pickup truck_standard,A6,8,canadian_gov
+Dodge,Challenger Srt Hellcat Redeye,2020,gasoline,6.2,14.5,339,mid-size,A8,8,canadian_gov
+Ford,F-150 4X4 Limited,2020,gasoline,3.5,12.6,296,pickup truck_standard,AS10,6,canadian_gov
+Ford,Mustang Bullitt,2020,gasoline,5.0,13.3,311,subcompact,M6,8,canadian_gov
+Ford,Ranger 4Wd,2020,gasoline,2.3,10.9,256,pickup truck_standard,AS10,4,canadian_gov
+Genesis,G70,2020,gasoline,2.0,10.9,255,compact,M6,4,canadian_gov
+Genesis,G70 Awd,2020,gasoline,2.0,10.3,241,compact,AS8,4,canadian_gov
+Gmc,Sierra 4Wd At4,2020,gasoline,5.3,13.7,320,pickup truck_standard,A8,8,canadian_gov
+Gmc,Sierra Ltd,2020,gasoline,5.3,13.5,317,pickup truck_standard,A6,8,canadian_gov
+Gmc,Sierra Ltd 4Wd,2020,gasoline,5.3,13.8,325,pickup truck_standard,A6,8,canadian_gov
+Honda,Insight Ex,2020,gasoline,1.5,4.9,114,mid-size,AV,4,canadian_gov
+Honda,Insight Touring,2020,gasoline,1.5,4.9,114,mid-size,AV,4,canadian_gov
+Honda,Passport Awd,2020,gasoline,3.5,11.3,265,suv_small,A9,6,canadian_gov
+Hyundai,Santa Fe Xl,2020,gasoline,3.3,11.5,268,suv_small,AS6,6,canadian_gov
+Hyundai,Santa Fe Xl Awd,2020,gasoline,3.3,11.7,276,suv_small,AS6,6,canadian_gov
+Hyundai,Santa Fe Xl Ultimate Awd,2020,gasoline,3.3,12.6,297,suv_small,AS6,6,canadian_gov
+Hyundai,Sonata Se,2020,gasoline,2.4,8.1,190,full-size,AS6,4,canadian_gov
+Hyundai,Veloster N,2020,gasoline,2.0,9.5,226,compact,M6,4,canadian_gov
+Jaguar,E-Pace P250,2020,gasoline,2.0,9.8,231,suv_small,AS9,4,canadian_gov
+Jeep,Grand Cherokee 4X4 Ecodiesel,2020,diesel,3.0,10.0,268,suv_standard,A8,6,canadian_gov
+Jeep,Renegade 4X4 Trailhawk,2020,gasoline,1.3,9.9,230,suv_small,A9,4,canadian_gov
+Jeep,Wrangler Jl 4X4,2020,gasoline,2.0,10.0,233,suv_small,A8,4,canadian_gov
+Jeep,Wrangler Jl Unlimited 4X4,2020,gasoline,2.0,10.5,245,suv_small,A8,4,canadian_gov
+Lamborghini,Huracan Coupe,2020,gasoline,5.2,15.9,366,two-seater,AM7,10,canadian_gov
+Lamborghini,Huracan Coupe Awd,2020,gasoline,5.2,15.7,370,two-seater,AM7,10,canadian_gov
+Lamborghini,Huracan Performante Coupe,2020,gasoline,5.2,15.7,370,two-seater,AM7,10,canadian_gov
+Lamborghini,Huracan Performante Spyder,2020,gasoline,5.2,15.7,370,two-seater,AM7,10,canadian_gov
+Lamborghini,Urus,2020,gasoline,4.0,16.9,384,suv_standard,AS8,8,canadian_gov
+Land Rover,Discovery,2020,gasoline,3.0,13.3,311,suv_standard,AS8,6,canadian_gov
+Land Rover,Discovery Td6 Diesel,2020,diesel,3.0,10.4,279,suv_standard,AS8,6,canadian_gov
+Land Rover,Range Rover 3.0,2020,gasoline,3.0,12.4,291,suv_standard,AS8,6,canadian_gov
+Land Rover,Range Rover 5.0 Supercharged,2020,gasoline,5.0,13.0,305,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover Svautobiography Lwb,2020,gasoline,5.0,15.5,365,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover Sport 3.0,2020,gasoline,3.0,12.4,291,suv_standard,AS8,6,canadian_gov
+Land Rover,Range Rover Velar D180,2020,diesel,2.0,8.5,229,suv_small,AS8,4,canadian_gov
+Land Rover,Range Rover Velar P300,2020,gasoline,2.0,10.6,248,suv_small,AS8,4,canadian_gov
+Land Rover,Range Rover Velar P380,2020,gasoline,3.0,11.6,273,suv_small,AS8,6,canadian_gov
+Lexus,Es 350 F Sport,2020,gasoline,3.5,9.4,219,mid-size,AS8,6,canadian_gov
+Lexus,Rx 450H L Awd,2020,gasoline,3.5,8.1,190,suv_standard,AV6,6,canadian_gov
+Lexus,Ux 200,2020,gasoline,2.0,7.2,168,mid-size,AS10,4,canadian_gov
+Lexus,Ux 250H,2020,gasoline,2.0,5.6,130,compact,AV6,4,canadian_gov
+Lexus,Ux 250H Awd,2020,gasoline,2.0,6.0,140,compact,AV6,4,canadian_gov
+Lincoln,Nautilus,2020,gasoline,2.0,10.7,250,suv_small,AS8,4,canadian_gov
+Maserati,Levante Gts,2020,gasoline,3.8,15.3,360,suv_standard,AS8,8,canadian_gov
+Maserati,Levante Trofeo,2020,gasoline,3.8,15.3,360,suv_standard,AS8,8,canadian_gov
+Mazda,Cx-5 Turbo 4Wd,2020,gasoline,2.5,9.8,230,suv_small,AS6,4,canadian_gov
+Mazda,Cx-5 Diesel 4Wd,2020,diesel,2.2,8.4,227,suv_small,AS6,4,canadian_gov
+Mazda,Mazda3 4-Door (Cylinder Deactivation),2020,gasoline,2.5,7.8,183,compact,AS6,4,canadian_gov
+Mazda,Mazda3 4-Door 4Wd,2020,gasoline,2.5,8.2,192,compact,AS6,4,canadian_gov
+Mazda,Mazda3 5-Door 4Wd,2020,gasoline,2.5,8.7,204,mid-size,AS6,4,canadian_gov
+Mercedes-Benz,A 220,2020,gasoline,2.0,8.4,195,subcompact,AM7,4,canadian_gov
+Mercedes-Benz,A 220 4Matic,2020,gasoline,2.0,8.5,199,subcompact,AM7,4,canadian_gov
+Mercedes-Benz,A 250,2020,gasoline,2.0,8.3,192,station wagon_small,AM7,4,canadian_gov
+Mercedes-Benz,A 250 4Matic,2020,gasoline,2.0,8.6,201,station wagon_small,AM7,4,canadian_gov
+Mercedes-Benz,Amg C 43 4Matic Wagon,2020,gasoline,3.0,10.8,255,station wagon_small,A9,6,canadian_gov
+Mercedes-Benz,Amg Cls 53 4Matic+,2020,gasoline,3.0,10.7,235,compact,A9,6,canadian_gov
+Mercedes-Benz,Amg E 53 4Matic+,2020,gasoline,3.0,9.9,232,mid-size,A9,6,canadian_gov
+Mercedes-Benz,Amg E 53 4Matic+ Cabriolet,2020,gasoline,3.0,10.9,245,subcompact,A9,6,canadian_gov
+Mercedes-Benz,Amg E 53 4Matic+ Coupe,2020,gasoline,3.0,10.6,237,subcompact,A9,6,canadian_gov
+Mercedes-Benz,Amg E 53 4Matic+ Wagon,2020,gasoline,3.0,10.2,239,station wagon_mid-size,A9,6,canadian_gov
+Mercedes-Benz,Amg E 63 S 4Matic+,2020,gasoline,4.0,13.5,318,mid-size,A9,8,canadian_gov
+Mercedes-Benz,Amg E 63 S 4Matic+ Wagon,2020,gasoline,4.0,12.7,299,station wagon_mid-size,A9,8,canadian_gov
+Mercedes-Benz,Amg Glc 63 S 4Matic+,2020,gasoline,4.0,13.2,309,suv_small,A9,8,canadian_gov
+Mercedes-Benz,Amg Glc 63 S 4Matic+ Coupe,2020,gasoline,4.0,13.2,309,suv_small,A9,8,canadian_gov
+Mercedes-Benz,Amg Gt 53 4Matic+ Coupe,2020,gasoline,3.0,11.2,264,compact,A9,6,canadian_gov
+Mercedes-Benz,Amg Gt 63 4Matic+ Coupe,2020,gasoline,4.0,13.7,323,compact,A9,8,canadian_gov
+Mercedes-Benz,Amg Gt 63 S 4Matic+ Coupe,2020,gasoline,4.0,13.7,324,compact,A9,8,canadian_gov
+Mercedes-Benz,Amg S 63 4Matic+,2020,gasoline,4.0,11.8,275,full-size,A9,8,canadian_gov
+Mercedes-Benz,Amg S 63 4Matic+ Cabriolet,2020,gasoline,4.0,13.1,306,subcompact,A9,8,canadian_gov
+Mercedes-Benz,Amg S 63 4Matic+ Coupe,2020,gasoline,4.0,11.6,271,compact,A9,8,canadian_gov
+Mercedes-Benz,Cls 450 4Matic,2020,gasoline,3.0,9.8,213,compact,A9,6,canadian_gov
+Mercedes-Benz,E 450 4Matic,2020,gasoline,3.0,10.3,244,mid-size,A9,6,canadian_gov
+Mercedes-Benz,E 450 4Matic Cabriolet,2020,gasoline,3.0,11.6,271,subcompact,A9,6,canadian_gov
+Mercedes-Benz,E 450 4Matic Coupe,2020,gasoline,3.0,11.0,257,subcompact,A9,6,canadian_gov
+Mercedes-Benz,E 450 4Matic Wagon,2020,gasoline,3.0,10.8,254,station wagon_mid-size,A9,6,canadian_gov
+Mercedes-Benz,Maybach S 560 4Matic,2020,gasoline,4.0,12.2,286,full-size,A9,8,canadian_gov
+Mercedes-Benz,Metris Cargo Lwb,2020,gasoline,2.0,10.5,248,special purpose vehicle,A7,4,canadian_gov
+Nissan,Altima Sr/Platinum,2020,gasoline,2.0,8.1,190,mid-size,AV,4,canadian_gov
+Nissan,Altima Awd,2020,gasoline,2.5,7.9,186,mid-size,AV,4,canadian_gov
+Nissan,Altima Awd Sr/Platinum,2020,gasoline,2.5,8.1,190,mid-size,AV,4,canadian_gov
+Porsche,911 Carrera T,2020,gasoline,3.0,10.6,248,minicompact,AM7,6,canadian_gov
+Porsche,911 Gt2 Rs,2020,gasoline,3.8,13.5,315,two-seater,AM7,6,canadian_gov
+Porsche,911 Gt3 Rs,2020,gasoline,4.0,14.4,335,two-seater,AM7,6,canadian_gov
+Porsche,911 Gt3 Touring,2020,gasoline,4.0,14.1,334,two-seater,M6,6,canadian_gov
+Porsche,911 Speedster,2020,gasoline,4.0,15.1,350,two-seater,M6,6,canadian_gov
+Porsche,911 Turbo S Exclusive Cabriolet,2020,gasoline,3.8,12.7,297,minicompact,AM7,6,canadian_gov
+Porsche,Panamera Gts St,2020,gasoline,4.0,13.4,313,full-size,AM8,8,canadian_gov
+Ram,1500 Etorque,2020,gasoline,3.6,10.8,253,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 Hfe Etorque,2020,gasoline,3.6,10.4,246,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 4X4 Etorque,2020,gasoline,3.6,11.1,260,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 Classic Ecodiesel,2020,diesel,3.0,10.4,278,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 Classic Ffv,2020,gasoline,3.6,11.9,280,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 Classic Ffv,2020,ethanol,3.6,17.0,283,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 Classic,2020,gasoline,5.7,14.8,346,pickup truck_standard,A6,8,canadian_gov
+Ram,1500 Classic 4X4 Ecodiesel,2020,diesel,3.0,10.8,289,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 Classic 4X4 Ffv,2020,gasoline,3.6,12.6,294,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 Classic 4X4 Ffv,2020,ethanol,3.6,18.0,300,pickup truck_standard,A8,6,canadian_gov
+Ram,1500 Classic 4X4,2020,gasoline,5.7,16.3,382,pickup truck_standard,A6,8,canadian_gov
+Rolls-Royce,Cullinan,2020,gasoline,6.7,16.3,382,station wagon_mid-size,AS8,12,canadian_gov
+Subaru,Ascent Awd,2020,gasoline,2.4,10.4,244,suv_standard,AV8,4,canadian_gov
+Toyota,Corolla Le Eco,2020,gasoline,1.8,6.9,163,mid-size,AV,4,canadian_gov
+Toyota,Corolla Hatchback,2020,gasoline,2.0,6.7,157,compact,AV10,4,canadian_gov
+Toyota,Prius Awd,2020,gasoline,1.8,4.7,109,mid-size,AV,4,canadian_gov
+Volkswagen,Arteon 4Motion,2020,gasoline,2.0,10.4,244,full-size,AS8,4,canadian_gov
+Volvo,Xc40 T5 Awd,2020,gasoline,2.0,9.0,211,suv_small,AS8,4,canadian_gov
+Acura,Tlx Sh-Awd A-Spec/Limited Edition,2020,gasoline,3.5,10.3,240,compact,AS9,6,canadian_gov
+Audi,A6 Allroad,2020,gasoline,3.0,10.6,247,mid-size,AM7,6,canadian_gov
+Audi,R8 Coupe,2020,gasoline,5.2,14.9,347,two-seater,AM7,10,canadian_gov
+Bmw,330I Xdrive Sedan,2020,gasoline,2.0,8.3,195,compact,AS8,4,canadian_gov
+Bmw,430I Coupe,2020,gasoline,2.0,8.7,204,compact,AS8,4,canadian_gov
+Bmw,530I Xdrive Sedan,2020,gasoline,2.0,8.8,206,mid-size,AS8,4,canadian_gov
+Bmw,540I Xdrive Sedan,2020,gasoline,3.0,9.5,222,mid-size,AS8,6,canadian_gov
+Bmw,M340I Xdrive Sedan,2020,gasoline,3.0,10.0,233,compact,AS8,6,canadian_gov
+Bmw,M550I Xdrive Sedan,2020,gasoline,4.4,11.7,273,mid-size,AS8,8,canadian_gov
+Bmw,M760I Xdrive Sedan,2020,gasoline,6.6,15.1,354,full-size,AS8,12,canadian_gov
+Bmw,M8 Cabriolet,2020,gasoline,4.4,13.8,322,subcompact,AS8,8,canadian_gov
+Bmw,M8 Cabriolet Competition,2020,gasoline,4.4,13.8,322,subcompact,AS8,8,canadian_gov
+Bmw,M8 Coupe,2020,gasoline,4.4,13.8,322,subcompact,AS8,8,canadian_gov
+Bmw,M8 Coupe Competition,2020,gasoline,4.4,13.8,322,subcompact,AS8,8,canadian_gov
+Bmw,M8 Gran Coupe,2020,gasoline,4.4,13.8,322,mid-size,AS8,8,canadian_gov
+Bmw,M8 Gran Coupe Competition,2020,gasoline,4.4,13.8,322,mid-size,AS8,8,canadian_gov
+Bmw,M850I Xdrive Gran Coupe,2020,gasoline,4.4,12.4,290,mid-size,AS8,8,canadian_gov
+Bmw,X2 M35I,2020,gasoline,2.0,9.0,210,suv_small,AS8,4,canadian_gov
+Bmw,X3 M,2020,gasoline,3.0,14.6,339,suv_small,AS8,6,canadian_gov
+Bmw,X3 M Competition,2020,gasoline,3.0,14.6,339,suv_small,AS8,6,canadian_gov
+Bmw,X4 M,2020,gasoline,3.0,14.6,339,suv_small,AS8,6,canadian_gov
+Bmw,X4 M Competition,2020,gasoline,3.0,14.6,339,suv_small,AS8,6,canadian_gov
+Bmw,X5 M50I,2020,gasoline,4.4,12.8,302,suv_standard,AS8,8,canadian_gov
+Bmw,X6 Xdrive40I,2020,gasoline,3.0,10.5,245,suv_standard,AS8,6,canadian_gov
+Bmw,X6 M50I,2020,gasoline,4.4,12.8,302,suv_standard,AS8,8,canadian_gov
+Bmw,X7 M50I,2020,gasoline,4.4,13.6,318,suv_standard,AS8,8,canadian_gov
+Bmw,Z4 Sdrive30I,2020,gasoline,2.0,8.5,200,two-seater,AS8,4,canadian_gov
+Bmw,Z4 M40I,2020,gasoline,3.0,9.3,216,two-seater,AS8,6,canadian_gov
+Buick,Encore Gx,2020,gasoline,1.2,8.4,198,suv_small,AV,3,canadian_gov
+Buick,Encore Gx Awd,2020,gasoline,1.3,8.5,199,suv_small,A9,3,canadian_gov
+Cadillac,Ct4,2020,gasoline,2.0,8.7,203,compact,AS8,4,canadian_gov
+Cadillac,Ct4 Awd,2020,gasoline,2.0,9.1,213,compact,AS8,4,canadian_gov
+Cadillac,Ct4-V,2020,gasoline,2.7,10.0,234,compact,AS10,4,canadian_gov
+Cadillac,Ct4-V Awd,2020,gasoline,2.7,10.2,238,compact,AS10,4,canadian_gov
+Cadillac,Ct5,2020,gasoline,2.0,9.0,209,mid-size,AS10,4,canadian_gov
+Cadillac,Ct5 Awd,2020,gasoline,2.0,9.5,221,mid-size,AS10,4,canadian_gov
+Cadillac,Ct5-V,2020,gasoline,3.0,11.3,263,mid-size,AS10,6,canadian_gov
+Cadillac,Ct5-V Awd,2020,gasoline,3.0,11.8,276,mid-size,AS10,6,canadian_gov
+Cadillac,Xt6 Awd,2020,gasoline,3.6,11.8,277,suv_small,AS9,6,canadian_gov
+Chevrolet,Silverado Wt,2020,gasoline,2.7,11.7,275,pickup truck_standard,A8,4,canadian_gov
+Chevrolet,Silverado,2020,diesel,3.0,8.9,238,pickup truck_standard,A10,6,canadian_gov
+Chevrolet,Silverado Wt 4Wd,2020,gasoline,2.7,12.0,280,pickup truck_standard,A8,4,canadian_gov
+Chevrolet,Silverado 4Wd,2020,diesel,3.0,9.4,252,pickup truck_standard,A10,6,canadian_gov
+Chevrolet,Silverado 4Wd Custom Trail Boss,2020,gasoline,4.3,14.8,349,pickup truck_standard,A6,6,canadian_gov
+Chevrolet,Silverado 4Wd Lt Trail Boss,2020,gasoline,5.3,13.1,307,pickup truck_standard,A10,8,canadian_gov
+Chrysler,Voyager (Stop-Start),2020,gasoline,3.6,10.6,249,minivan,A9,6,canadian_gov
+Dodge,Challenger Awd,2020,gasoline,3.6,11.0,258,mid-size,A8,6,canadian_gov
+Dodge,Challenger Widebody (Mds),2020,gasoline,6.4,13.0,305,mid-size,A8,8,canadian_gov
+Dodge,Challenger Srt Hellcat Widebody,2020,gasoline,6.2,15.3,358,mid-size,A8,8,canadian_gov
+Dodge,Charger Widebody (Mds),2020,gasoline,6.4,13.0,305,full-size,A8,8,canadian_gov
+Dodge,Charger Srt Hellcat Widebody,2020,gasoline,6.2,15.6,368,full-size,A8,8,canadian_gov
+Dodge,Grand Caravan,2020,gasoline,3.6,11.8,276,minivan,A6,6,canadian_gov
+Ford,Escape Hybrid,2020,gasoline,2.5,5.8,136,suv_small,AV,4,canadian_gov
+Ford,Escape Hybrid Awd,2020,gasoline,2.5,5.9,139,suv_small,AV,4,canadian_gov
+Ford,Explorer Hybrid Awd,2020,gasoline,3.3,9.6,225,suv_standard,AS10,6,canadian_gov
+Ford,Mustang Convertible (Performance Pkg),2020,gasoline,2.3,10.4,244,subcompact,AS10,4,canadian_gov
+Ford,Shelby Gt500 Mustang,2020,gasoline,5.2,16.7,392,subcompact,AM7,8,canadian_gov
+Ford,T-150 Wagon Ffv 4Wd,2020,gasoline,3.5,15.0,352,van_passenger,AS10,6,canadian_gov
+Ford,T-150 Wagon Ffv 4Wd,2020,ethanol,3.5,19.8,328,van_passenger,AS10,6,canadian_gov
+Ford,Transit Connect Van Lwb,2020,gasoline,2.0,9.3,219,special purpose vehicle,AS8,4,canadian_gov
+Gmc,Sierra Wt,2020,gasoline,2.7,11.7,275,pickup truck_standard,A8,4,canadian_gov
+Gmc,Sierra,2020,diesel,3.0,9.1,245,pickup truck_standard,A10,6,canadian_gov
+Gmc,Sierra Wt 4Wd,2020,gasoline,2.7,12.0,280,pickup truck_standard,A8,4,canadian_gov
+Gmc,Sierra 4Wd,2020,diesel,3.0,9.9,265,pickup truck_standard,A10,6,canadian_gov
+Gmc,Sierra 4Wd At4,2020,diesel,3.0,9.9,265,pickup truck_standard,A10,6,canadian_gov
+Honda,Insight Ex/Touring,2020,gasoline,1.5,4.9,115,mid-size,AV,4,canadian_gov
+Hyundai,Palisade,2020,gasoline,3.8,10.5,250,suv_standard,AS8,6,canadian_gov
+Hyundai,Palisade Awd,2020,gasoline,3.8,11.1,265,suv_standard,AS8,6,canadian_gov
+Hyundai,Venue,2020,gasoline,1.6,7.5,178,mid-size,AV,4,canadian_gov
+Jaguar,E-Pace P300,2020,gasoline,2.0,10.1,236,suv_small,AS9,4,canadian_gov
+Jaguar,F-Pace 30T,2020,gasoline,2.0,9.9,232,suv_small,AS8,4,canadian_gov
+Jaguar,F-Pace S,2020,gasoline,3.0,11.8,277,suv_small,AS8,6,canadian_gov
+Jaguar,F-Pace Svr,2020,gasoline,5.0,12.9,303,suv_small,AS8,8,canadian_gov
+Jaguar,F-Type P300 Convertible,2020,gasoline,2.0,9.2,215,two-seater,AS8,4,canadian_gov
+Jaguar,F-Type Svr Awd Convertible,2020,gasoline,5.0,12.7,299,two-seater,AS8,8,canadian_gov
+Jaguar,F-Type P300 Coupe,2020,gasoline,2.0,9.2,215,two-seater,AS8,4,canadian_gov
+Jaguar,F-Type Svr Awd Coupe,2020,gasoline,5.0,12.7,299,two-seater,AS8,8,canadian_gov
+Jaguar,Xe P250 Awd,2020,gasoline,2.0,8.5,200,compact,AS8,4,canadian_gov
+Jaguar,Xe P300 Awd,2020,gasoline,2.0,9.4,220,compact,AS8,4,canadian_gov
+Jaguar,Xf 30T Awd,2020,gasoline,2.0,9.2,217,mid-size,AS8,4,canadian_gov
+Jaguar,Xf S Awd,2020,gasoline,3.0,10.4,243,mid-size,AS8,6,canadian_gov
+Jeep,Gladiator 4X4,2020,gasoline,3.6,12.3,290,pickup truck_standard,A8,6,canadian_gov
+Jeep,Wrangler 4X4 Etorque,2020,gasoline,3.6,11.0,259,suv_small,A8,6,canadian_gov
+Jeep,Wrangler Unlimited 4X4 Etorque,2020,gasoline,2.0,10.9,257,suv_small,A8,4,canadian_gov
+Jeep,Wrangler Unlimited 4X4 Ecodiesel,2020,diesel,3.0,9.5,255,suv_small,A8,6,canadian_gov
+Kia,Telluride Awd,2020,gasoline,3.8,11.2,264,suv_small,AS8,6,canadian_gov
+Land Rover,Discovery Sport P250,2020,gasoline,2.0,11.3,266,suv_small,AS9,4,canadian_gov
+Land Rover,Discovery Sport P290,2020,gasoline,2.0,11.1,262,suv_small,AS9,4,canadian_gov
+Land Rover,Range Rover 5.0 Supercharged Lwb,2020,gasoline,5.0,13.0,305,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover Svautobiography Dynamic,2020,gasoline,5.0,15.1,354,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover Sport Svr,2020,gasoline,5.0,14.3,336,suv_standard,AS8,8,canadian_gov
+Land Rover,Range Rover Evoque P250,2020,gasoline,2.0,10.4,245,suv_small,AS9,4,canadian_gov
+Land Rover,Range Rover Evoque P300,2020,gasoline,2.0,10.3,242,suv_small,AS9,4,canadian_gov
+Land Rover,Range Rover Velar P250,2020,gasoline,2.0,10.2,238,suv_small,AS8,4,canadian_gov
+Land Rover,Range Rover Velar P340,2020,gasoline,3.0,11.6,273,suv_small,AS8,6,canadian_gov
+Land Rover,Range Rover Velar Svautobiography Dynamic,2020,gasoline,5.0,13.5,318,suv_small,AS8,8,canadian_gov
+Lincoln,Aviator,2020,gasoline,3.0,11.9,280,suv_standard,AS10,6,canadian_gov
+Lincoln,Corsair Awd,2020,gasoline,2.0,9.8,229,suv_small,AS8,4,canadian_gov
+Lincoln,Nautilus Awd,2020,gasoline,2.0,10.7,250,suv_small,AS8,4,canadian_gov
+Maserati,Ghibli S Q4,2020,gasoline,3.0,12.6,295,mid-size,AS8,6,canadian_gov
+Maserati,Quattroporte S Q4,2020,gasoline,3.0,12.8,301,full-size,AS8,6,canadian_gov
+Mazda,Cx-3 (Sil),2020,gasoline,2.0,8.0,186,compact,M6,4,canadian_gov
+Mazda,Cx-30,2020,gasoline,2.0,8.1,189,suv_small,AS6,4,canadian_gov
+Mazda,Cx-30 4Wd,2020,gasoline,2.0,8.6,202,suv_small,AS6,4,canadian_gov
+Mazda,Cx-30 4Wd (Cylinder Deactivation),2020,gasoline,2.5,8.6,200,suv_small,AS6,4,canadian_gov
+Nissan,Sentra Sr,2020,gasoline,2.0,7.3,171,mid-size,AV,4,canadian_gov
+Rolls-Royce,Cullinan Black Badge,2020,gasoline,6.7,16.5,386,station wagon_mid-size,AS8,12,canadian_gov
+Toyota,Camry Trd,2020,gasoline,3.5,9.4,220,mid-size,AS8,6,canadian_gov
+Toyota,Camry Awd Le/Se,2020,gasoline,2.5,8.2,190,mid-size,AS8,4,canadian_gov
+Toyota,Camry Awd Xle/Xse,2020,gasoline,2.5,8.4,197,mid-size,AS8,4,canadian_gov
+Toyota,Corolla Xle,2020,gasoline,1.8,7.3,170,compact,AV,4,canadian_gov
+Toyota,Corolla Xse,2020,gasoline,2.0,7.0,164,compact,AV10,4,canadian_gov
+Toyota,Corolla Hybrid,2020,gasoline,1.8,4.5,106,compact,AV,4,canadian_gov
+Toyota,Gr Supra,2020,gasoline,3.0,8.9,208,two-seater,AS8,6,canadian_gov
+Toyota,Highlander Hybrid Awd Limited/Platinum,2020,gasoline,2.5,6.7,156,suv_standard,AV,4,canadian_gov
+Toyota,Rav4 Awd Trd Off-Road,2020,gasoline,2.5,8.6,200,suv_small,AS8,4,canadian_gov
+Toyota,Tacoma 4Wd D-Cab Trd Off-Road/Pro,2020,gasoline,3.5,12.9,300,pickup truck_small,M6,6,canadian_gov
+Volkswagen,Atlas Cross Sport 4Motion,2020,gasoline,2.0,11.7,273,suv_small,AS8,4,canadian_gov
+Volvo,Xc40 T4 Awd,2020,gasoline,2.0,9.0,210,suv_small,AS8,4,canadian_gov

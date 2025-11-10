@@ -1,0 +1,38 @@
+# Python
+ __pycache__/
+ *.py[cod]
+ *$py.class
+ *.so
+ .Python
+ env/
+ venv/
+ ecotrack_env/
+ ENV/
+
+ # Database
+ *.db
+ *.sqlite
+ *.sqlite3
+
+ # Datasets (large files)
+ datasets/
+ *.csv
+ *.xlsx
+ *.xls
+
+ # IDE
+ .vscode/settings.json
+ .idea/
+
+ # Logs
+ *.log
+ 
+ # OS
+ .DS_Store
+ Thumbs.db
+
+ # Generated files
+ processed_vehicles.*
+ synthetic_trips.csv
+ test_users.csv
+ *.json
